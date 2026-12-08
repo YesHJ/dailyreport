@@ -1,245 +1,6 @@
 {
   "selected_items": [
     {
-      "name": "744B模型追平Claude Opus 5，人大复旦提出ToolSpace探索环境合成新范式",
-      "type": "news",
-      "platform": "机器之心",
-      "url": "https://m.toutiao.com/article/7709050502549373474/",
-      "summary": "机器之心报道人大、复旦等提出 ToolSpace：以工具为中心合成跨环境任务，2042个工具构建804个环境，744B模型七项长程工具基准由44.6升至56.6，代码 github.com/dongguanting/ToolSpace。",
-      "popularity": {
-        "views": 0,
-        "likes": 0,
-        "comments": 0
-      },
-      "usability": {
-        "difficulty": "hard",
-        "deployment": "medium",
-        "docs_quality": "medium",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "wide",
-        "scenarios": [
-          "智能体训练环境合成",
-          "长程工具调用评测基准",
-          "跨环境任务数据生成"
-        ],
-        "maturity": "experimental"
-      },
-      "freshness": {
-        "publish_date": "2026-11-17T16:15:00"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "filtered": false,
-      "total_score": 46.0,
-      "detail_scores": {
-        "popularity": 0.0,
-        "usability": 44.0,
-        "practicality": 60.0,
-        "freshness": 100
-      },
-      "title_zh": "744B 模型追平 Claude Opus 5：人大复旦提出 ToolSpace 环境合成新范式",
-      "summary_zh": "机器之心报道人大、复旦、上交大提出 ToolSpace：以工具为中心合成跨环境任务，从 2042 个工具构建 804 个环境与 3.4 万条轨迹，ToolSpace-744B 七项长程工具基准从 44.6 升至 56.6，代码见 github.com/dongguanting/ToolSpace。",
-      "selected_on": "2026-11-19",
-      "collected_on": "2026-11-17"
-    },
-    {
-      "name": "第十章: Agent Skill的调用机制解读",
-      "type": "tutorial",
-      "platform": "掘金",
-      "url": "https://juejin.cn/post/7708975511029104691",
-      "summary": "拆解Agent Skill从任务识别、能力边界判断、描述匹配到执行与输出整合的完整调用链路，说明渐进式披露如何压低Token消耗，并给出Python实现示例。",
-      "popularity": {
-        "views": 0,
-        "likes": 51,
-        "comments": 0
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "simple",
-        "docs_quality": "excellent",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "wide",
-        "scenarios": [
-          "AI Agent",
-          "Skill",
-          "AI编程"
-        ],
-        "maturity": "stable"
-      },
-      "freshness": {
-        "publish_date": "2026-11-17T00:00:00+08:00"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "filtered": false,
-      "total_score": 64.3,
-      "detail_scores": {
-        "popularity": 51.00000000000001,
-        "usability": 78.0,
-        "practicality": 78.0,
-        "freshness": 50
-      },
-      "title_zh": "掘金长文：Agent Skill 调用机制与 Token 经济学解读",
-      "summary_zh": "拆解 Agent 从任务识别、能力边界判断、Skill 匹配、执行到输出整合的五步调用链路，并用渐进式披露解释 Token 开销可控的原因，附 SkillExecutor 示例代码。",
-      "selected_on": "2026-11-19",
-      "collected_on": "2026-11-18"
-    },
-    {
-      "name": "OpenClaw 退潮背后，是 AI 圈“技术自嗨”的终结",
-      "type": "news",
-      "platform": "掘金",
-      "url": "https://juejin.cn/post/7709311318860742692",
-      "summary": "作者复盘OpenClaw从爆火到退潮的三点原因：环境配置门槛高、Token成本失控、权限与安全风险模糊，认为AI落地关键在降门槛、降成本与提升可控性。",
-      "popularity": {
-        "views": 0,
-        "likes": 59,
-        "comments": 0
-      },
-      "usability": {
-        "difficulty": "easy",
-        "deployment": "simple",
-        "docs_quality": "medium",
-        "requires_coding": false
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "AI Agent",
-          "行业观察"
-        ],
-        "maturity": "medium"
-      },
-      "freshness": {
-        "publish_date": "2026-11-18T00:00:00+08:00"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "filtered": false,
-      "total_score": 60.95,
-      "detail_scores": {
-        "popularity": 59.0,
-        "usability": 81.0,
-        "practicality": 52.0,
-        "freshness": 50
-      },
-      "title_zh": "OpenClaw 退潮：AI 圈技术自嗨的终结",
-      "summary_zh": "复盘 OpenClaw 两个月内从爆火到退潮的三点原因：环境配置门槛高、Token 成本失控、权限与安全风险模糊，认为降门槛、降成本、提升可控性才是落地前提。",
-      "selected_on": "2026-11-19",
-      "collected_on": "2026-11-18"
-    },
-    {
-      "name": "800 个 MCP Server、5000 个工具，AI 智能体的“微服务危机”来了",
-      "type": "news",
-      "platform": "InfoQ",
-      "url": "https://www.infoq.cn/article/FrDlAvNIwkr8ttdvWMCC",
-      "summary": "当MCP Server与工具数量激增，智能体出现选型失准、上下文膨胀与运维失控，文章类比微服务危机，给出工具分层注册、命名治理与按需加载的落地建议。",
-      "popularity": {
-        "views": 0,
-        "likes": 0,
-        "comments": 7
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "medium",
-        "docs_quality": "excellent",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "wide",
-        "scenarios": [
-          "MCP",
-          "AI Agent",
-          "工程化"
-        ],
-        "maturity": "medium"
-      },
-      "freshness": {
-        "publish_date": "2026-11-18T00:00:00+08:00"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "filtered": false,
-      "total_score": 55.0,
-      "detail_scores": {
-        "popularity": 35.0,
-        "usability": 69.0,
-        "practicality": 69.0,
-        "freshness": 50
-      },
-      "title_zh": "InfoQ：800 个 MCP Server、5000 个工具引发的智能体微服务危机",
-      "summary_zh": "MCP Server 与工具数量激增后，智能体出现选型失准、上下文膨胀与运维失控，文章类比微服务危机，给出分层注册、命名治理与按需加载的治理建议。",
-      "selected_on": "2026-11-19",
-      "collected_on": "2026-11-18"
-    },
-    {
-      "name": "GitHub 让 AI 接管工作流，单次默认预算 10 美元：是不是太大方了？",
-      "type": "news",
-      "platform": "InfoQ",
-      "url": "https://www.infoq.cn/article/lMs1bM1muspglUjMr1l3",
-      "summary": "GitHub 推出 Agentic Workflows，允许AI在CI流水线中自主编排与执行任务，单次运行默认预算10美元，文章讨论成本失控风险与企业落地边界条件。",
-      "popularity": {
-        "views": 0,
-        "likes": 0,
-        "comments": 7
-      },
-      "usability": {
-        "difficulty": "easy",
-        "deployment": "simple",
-        "docs_quality": "excellent",
-        "requires_coding": false
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "DevOps",
-          "AI Agent",
-          "代码审查"
-        ],
-        "maturity": "experimental"
-      },
-      "freshness": {
-        "publish_date": "2026-11-18T00:00:00+08:00"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "filtered": false,
-      "total_score": 54.25,
-      "detail_scores": {
-        "popularity": 35.0,
-        "usability": 90.0,
-        "practicality": 45.0,
-        "freshness": 50
-      },
-      "title_zh": "InfoQ：GitHub Agentic Workflows 单次默认预算 10 美元是否过大",
-      "summary_zh": "GitHub 推出 Agentic Workflows，允许 AI 在 CI 流水线中自主编排并执行任务，单次运行默认预算 10 美元，文章聚焦成本失控风险与企业落地的边界条件。",
-      "selected_on": "2026-11-19",
-      "collected_on": "2026-11-18"
-    },
-    {
       "name": "Claude Code新模式来了，不换模型，Token消耗最高砍掉77%",
       "type": "news",
       "platform": "36氪",
@@ -2409,6 +2170,246 @@
       "collected_on": "2026-11-28",
       "title_zh": "36氪｜马斯克承认 AI 模型之争落后，警告浪费 GPU 者将被开除",
       "summary_zh": "马斯克向 xAI 员工公开承认当前模型能力已落后于对手，要求收敛无效的算力消耗，并警告浪费 GPU 资源的工程师会被直接开除，同时重新调整训练效率与数据管线优先级。"
+    },
+    {
+      "name": "国产大模型，出了一口恶气",
+      "type": "news",
+      "platform": "36氪",
+      "url": "https://36kr.com/p/4101677184402697",
+      "summary": "DeepSeek开源昇腾推理框架DeepInfer，MiniMax M4用SSD卸载KV缓存，千问开源Qwen4-35B-A3B，国产模型以系统工程绕开算力约束。",
+      "popularity": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "simple",
+        "docs_quality": "excellent",
+        "requires_coding": false
+      },
+      "practicality": {
+        "scope": "wide",
+        "scenarios": [
+          "大模型",
+          "推理加速",
+          "国产算力"
+        ],
+        "maturity": "stable"
+      },
+      "freshness": {
+        "publish_date": "2026-12-07T16:32:00"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "collected_on": "2026-12-08",
+      "filtered": false,
+      "total_score": 59.0,
+      "detail_scores": {
+        "popularity": 0.0,
+        "usability": 78.0,
+        "practicality": 78.0,
+        "freshness": 100
+      },
+      "selected_on": "2026-12-08",
+      "title_zh": "国产大模型，出了一口恶气",
+      "summary_zh": "12 月初 DeepSeek 开源昇腾推理框架 DeepInfer、MiniMax M4 用 SSD 卸载 KV 缓存、千问开源 Qwen4-35B-A3B；三款成果显示国产团队正围绕芯片特性重写底层架构与系统软件，绕开算力约束。"
+    },
+    {
+      "name": "每日 AI 研究简报 · 2026-12-06",
+      "type": "news",
+      "platform": "CSDN",
+      "url": "https://blog.csdn.net/debug_fan/article/details/171944277",
+      "summary": "汇总大模型与智能体前沿：循环Transformer降KV、X-Harness开源47万次实验法则、HyProver公开失败轨迹，以及AI趋势仓库榜与ArXiv精选。",
+      "popularity": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0
+      },
+      "usability": {
+        "difficulty": "easy",
+        "deployment": "simple",
+        "docs_quality": "medium",
+        "requires_coding": false
+      },
+      "practicality": {
+        "scope": "wide",
+        "scenarios": [
+          "大模型",
+          "AI智能体",
+          "开源工具"
+        ],
+        "maturity": "medium"
+      },
+      "freshness": {
+        "publish_date": "2026-12-06T19:55:16"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "collected_on": "2026-12-08",
+      "filtered": false,
+      "total_score": 57.5,
+      "detail_scores": {
+        "popularity": 0.0,
+        "usability": 81.0,
+        "practicality": 69.0,
+        "freshness": 100
+      },
+      "selected_on": "2026-12-08",
+      "title_zh": "每日 AI 研究简报 · 2026-12-06",
+      "summary_zh": "汇总当日大模型与智能体前沿：循环 Transformer 将 KV 占用降 36.8 倍、谷歌 X-Harness 开源 47 万次实验得出的 7 条法则、腾讯混元 HyProver 公开失败轨迹，并附 ArXiv 精选与 GitHub AI 趋势榜。"
+    },
+    {
+      "name": "把 AI 编程智能体装进同一个工作台：开源多 Agent 调度平台 Milletcode 实践",
+      "type": "news",
+      "platform": "InfoQ",
+      "url": "https://www.infoq.cn/article/Lo0V8Aefb8ofVGeE6lrZ",
+      "summary": "Milletcode开源v0.11.0，用自托管Web工作台统一管理Claude Code等编程智能体，支持SSH远程项目、人工审批、Git验收与REST API。",
+      "popularity": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "simple",
+        "docs_quality": "excellent",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "wide",
+        "scenarios": [
+          "AI编程",
+          "多智能体调度",
+          "研发工具"
+        ],
+        "maturity": "medium"
+      },
+      "freshness": {
+        "publish_date": "2026-12-07T10:00:00"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "collected_on": "2026-12-08",
+      "filtered": false,
+      "total_score": 56.75,
+      "detail_scores": {
+        "popularity": 0.0,
+        "usability": 78.0,
+        "practicality": 69.0,
+        "freshness": 100
+      },
+      "selected_on": "2026-12-08",
+      "title_zh": "把 AI 编程智能体装进同一个工作台：开源多 Agent 调度平台 Milletcode 实践",
+      "summary_zh": "Milletcode 开源 v0.11.0，以自托管 Web 工作台统一接入 Claude Code 等编程智能体，支持项目发现、任务分派、流式输出、人工审批、SSH 远程项目、文件与 Git 验收，并提供 REST API 与 WebSocket。"
+    },
+    {
+      "name": "全栈国产、模型开源、训练直播，一家央企的大模型新玩法",
+      "type": "news",
+      "platform": "机器之心",
+      "url": "https://news.qq.com/rain/a/20261206A0B1YQ00",
+      "summary": "中国电信发布285B参数星辰4.1，用8192张昇腾910C与MindSpore完成训练，开放权重并直播拆解长上下文与智能体训练工程。",
+      "popularity": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "simple",
+        "docs_quality": "excellent",
+        "requires_coding": false
+      },
+      "practicality": {
+        "scope": "wide",
+        "scenarios": [
+          "大模型",
+          "国产算力",
+          "AI智能体"
+        ],
+        "maturity": "stable"
+      },
+      "freshness": {
+        "publish_date": "2026-12-06T12:00:00"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "collected_on": "2026-12-08",
+      "filtered": false,
+      "total_score": 55.0,
+      "detail_scores": {
+        "popularity": 0.0,
+        "usability": 78.0,
+        "practicality": 78.0,
+        "freshness": 80
+      },
+      "selected_on": "2026-12-08",
+      "title_zh": "全栈国产、模型开源、训练直播，一家央企的大模型新玩法",
+      "summary_zh": "中国电信发布 285B 参数星辰 4.1，用 8192 张昇腾 910C 与 MindSpore 完成全栈国产训练；会前开放权重与技术报告，并连续三天直播拆解 256K 上下文训练、合成数据配比与 Reward Hacking 复盘。"
+    },
+    {
+      "name": "从代码生成到工程交付：一场企业级 AI Coding 挑战赛的实践观察",
+      "type": "news",
+      "platform": "InfoQ",
+      "url": "https://www.infoq.cn/article/jKU9MO29OZJRYs9HGfLs",
+      "summary": "阿里云、Qoder与InfoQ挑战赛以REBUILD、DELIVER、RECOVER三赛道检验Agent在遗留系统迁移、多智能体交付与自主修复中的工程价值。",
+      "popularity": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "simple",
+        "docs_quality": "medium",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "wide",
+        "scenarios": [
+          "AI编程",
+          "智能体工程",
+          "多智能体"
+        ],
+        "maturity": "medium"
+      },
+      "freshness": {
+        "publish_date": "2026-12-07T09:00:00"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "collected_on": "2026-12-08",
+      "filtered": false,
+      "total_score": 54.5,
+      "detail_scores": {
+        "popularity": 0.0,
+        "usability": 69.0,
+        "practicality": 69.0,
+        "freshness": 100
+      },
+      "selected_on": "2026-12-08",
+      "title_zh": "从代码生成到工程交付：一场企业级 AI Coding 挑战赛的实践观察",
+      "summary_zh": "阿里云、Qoder 与 InfoQ 联合举办挑战赛，25 支队伍围绕 REBUILD、DELIVER、RECOVER 三个赛道检验智能体在旧资产激活、多智能体全流程交付和自主修复中的工程价值；指出 AI Coding 的瓶颈已从生成转向交付。"
     }
   ],
   "pending_items": [
@@ -5643,6 +5644,182 @@
         "freshness": 100
       },
       "collected_on": "2026-11-28"
+    },
+    {
+      "name": "从完成任务到定义任务：17万个Agent正在长出一个真实经济体",
+      "type": "news",
+      "platform": "36氪",
+      "url": "https://36kr.com/p/4102960975546116",
+      "summary": "iLands平台已聚集17万个自主Agent，通过资源账户、技能沉淀与外部交易形成协作经济，观察智能体从执行任务走向自主定义任务。",
+      "popularity": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "simple",
+        "docs_quality": "medium",
+        "requires_coding": false
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "AI智能体",
+          "Agent经济"
+        ],
+        "maturity": "experimental"
+      },
+      "freshness": {
+        "publish_date": "2026-12-08T10:52:00"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "collected_on": "2026-12-08",
+      "filtered": false,
+      "total_score": 48.0,
+      "detail_scores": {
+        "popularity": 0.0,
+        "usability": 69.0,
+        "practicality": 43.0,
+        "freshness": 100
+      }
+    },
+    {
+      "name": "NeurIPS 2026 Spotlight｜清华揭示为什么预测原图能成功、预测速度却会崩溃",
+      "type": "news",
+      "platform": "机器之心",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-05-6",
+      "summary": "清华与上海期智研究院用逐块PCA指出预测目标与网络带宽不匹配是v-prediction失效主因，提出RiT轻量解码器让速度预测重新可用。",
+      "popularity": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0
+      },
+      "usability": {
+        "difficulty": "hard",
+        "deployment": "medium",
+        "docs_quality": "excellent",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "文生图",
+          "模型架构"
+        ],
+        "maturity": "experimental"
+      },
+      "freshness": {
+        "publish_date": "2026-12-06T10:00:00"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "collected_on": "2026-12-08",
+      "filtered": false,
+      "total_score": 40.0,
+      "detail_scores": {
+        "popularity": 0.0,
+        "usability": 53.0,
+        "practicality": 43.0,
+        "freshness": 80
+      }
+    },
+    {
+      "name": "DeepSeek爆改成循环Transformer！4张GPU就能循环8轮",
+      "type": "news",
+      "platform": "量子位",
+      "url": "https://www.qbitai.com/2026/12/515552.html",
+      "summary": "UCSD、清华与南京大学将Loop Transformer接入DeepSeek V4.1-Flash编码器，仅保留末轮KV，全局缓存降至1/36.8，4张GB200可容纳38个128K请求。",
+      "popularity": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0
+      },
+      "usability": {
+        "difficulty": "hard",
+        "deployment": "medium",
+        "docs_quality": "medium",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "大模型推理",
+          "KV缓存优化"
+        ],
+        "maturity": "experimental"
+      },
+      "freshness": {
+        "publish_date": "2026-12-05T17:22:59"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "collected_on": "2026-12-08",
+      "filtered": false,
+      "total_score": 37.75,
+      "detail_scores": {
+        "popularity": 0.0,
+        "usability": 44.0,
+        "practicality": 43.0,
+        "freshness": 80
+      }
+    },
+    {
+      "name": "刚刚，OpenAI宣称证伪四维光滑庞加莱猜想！",
+      "type": "news",
+      "platform": "量子位",
+      "url": "https://www.qbitai.com/2026/12/515507.html",
+      "summary": "OpenAI公开6篇数学论文与Lean形式化证明，宣称用Khovanov同调与非阿贝尔单极子计数找到奇异四维球面，但验证工具尚未实际运行。",
+      "popularity": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0
+      },
+      "usability": {
+        "difficulty": "hard",
+        "deployment": "medium",
+        "docs_quality": "medium",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "AI数学研究",
+          "形式化验证"
+        ],
+        "maturity": "experimental"
+      },
+      "freshness": {
+        "publish_date": "2026-12-05T17:05:18"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "collected_on": "2026-12-08",
+      "filtered": false,
+      "total_score": 37.75,
+      "detail_scores": {
+        "popularity": 0.0,
+        "usability": 44.0,
+        "practicality": 43.0,
+        "freshness": 80
+      }
     }
   ]
 }
