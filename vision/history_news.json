@@ -1,985 +1,6 @@
 {
   "selected_items": [
     {
-      "name": "谷歌上线其最强机器人模型 入驻奔驰生产线 分拣成功率96%",
-      "type": "news",
-      "platform": "财联社",
-      "url": "https://m.163.com/dy/article/LBESKLLT0550B1DU.html",
-      "summary": "11月10日谷歌DeepMind发布Gemini Robotics 2.5，定位迄今最强VLA机器人模型。Apptronik Apollo 2人形机器人在奔驰匈牙利与德国工厂产线自主分拣金属支架，成功率96%；200余项真实任务中成功率最高提升100%、速度提升30%，目前仅对机器人合作伙伴开放，仍处PoC阶段。",
-      "popularity": {
-        "views": 0,
-        "likes": 0,
-        "comments": 0
-      },
-      "usability": {
-        "difficulty": "hard",
-        "deployment": "medium",
-        "docs_quality": "medium",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "机器视觉",
-          "工业机器人",
-          "智能制造"
-        ],
-        "maturity": "experimental"
-      },
-      "freshness": {
-        "publish_date": "2026-11-11T08:25:00"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "filtered": false,
-      "total_score": 38.25,
-      "detail_scores": {
-        "popularity": 0.0,
-        "usability": 44.0,
-        "practicality": 45.0,
-        "freshness": 80
-      },
-      "_source": "pending",
-      "collected_on": "2026-11-11",
-      "selected_on": "2026-11-16",
-      "title_zh": "谷歌上线其最强机器人模型 入驻奔驰生产线 分拣成功率96%",
-      "summary_zh": "11月10日谷歌DeepMind发布Gemini Robotics 2.5，定位迄今最强VLA机器人模型。Apptronik Apollo 2人形机器人在奔驰匈牙利与德国工厂产线自主分拣金属支架，成功率96%；200余项真实任务中成功率最高提升100%、速度提升30%，目前仅对机器人合作伙伴开放，仍处PoC阶段。"
-    },
-    {
-      "name": "VLM记忆机制最新综述，从When、Where、What、How四个维度看懂记忆",
-      "type": "news",
-      "platform": "机器之心",
-      "url": "https://m.163.com/dy/article/LBS3RIBP0511AQHO.html",
-      "summary": "来自Duke、Google、USC、宾大、UNC等八家机构的综述《Memory in Vision-Language Models: Taxonomy, Mechanisms, and Applications》按When/Where/What/How四个维度系统梳理视觉语言模型的记忆机制，覆盖300余篇论文、近70个基准、8种记忆形态与8类应用场景，并给出统一评估视角；论文发布于Preprints，配套项目仓库Awesome-Memory-in-VLM已开源。",
-      "popularity": {
-        "views": 0,
-        "likes": 0,
-        "comments": 0
-      },
-      "usability": {
-        "difficulty": "easy",
-        "deployment": "simple",
-        "docs_quality": "medium",
-        "requires_coding": false
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "VLM",
-          "模型记忆机制",
-          "综述与基准"
-        ],
-        "maturity": "stable"
-      },
-      "freshness": {
-        "publish_date": "2026-11-16T14:07:00"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "collected_on": "2026-11-16",
-      "filtered": false,
-      "total_score": 56.0,
-      "detail_scores": {
-        "popularity": 0.0,
-        "usability": 81.0,
-        "practicality": 63.0,
-        "freshness": 100
-      },
-      "title_zh": "VLM记忆机制最新综述：从 When、Where、What、How 四个维度看懂记忆",
-      "summary_zh": "Duke、Google、USC、宾大、UNC 等八家机构联合发布综述《Memory in Vision-Language Models: Taxonomy, Mechanisms, and Applications》，按 When/Where/What/How 四维梳理视觉语言模型的记忆机制，汇总 300 余篇论文、近 70 个基准、8 种记忆形态与 8 类应用场景；论文见 https://www.preprints.org/manuscript/202607.1539 ，清单仓库 https://github.com/Xzcv-hub/Awesome-Memory-in-VLM 。",
-      "selected_on": "2026-11-17"
-    },
-    {
-      "name": "提速2.48倍且画质不掉线，AI视频“降本增效”有了新解法",
-      "type": "news",
-      "platform": "量子位",
-      "url": "https://www.qbitai.com/2026/11/510369.html",
-      "summary": "是石科技介绍多模态模型服务的工程化降本路径：history-cache-residual自适应加速在不损画质的前提下端到端平均提速2.48倍（对比Dense基线）；结合SGLang的缓存与显存管理，以及免训练的模态自适应token压缩（基于AudioCLIP），在WorldSense上提速1.33倍，VideoMME、DailyOmni等基准同步验证；并配套全模态Context Engine与API、任务编排、模型路由的服务架构。",
-      "popularity": {
-        "views": 0,
-        "likes": 0,
-        "comments": 0
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "simple",
-        "docs_quality": "medium",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "多模态推理加速",
-          "模型部署",
-          "视频生成"
-        ],
-        "maturity": "stable"
-      },
-      "freshness": {
-        "publish_date": "2026-11-16T11:07:39"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "collected_on": "2026-11-16",
-      "filtered": false,
-      "total_score": 53.0,
-      "detail_scores": {
-        "popularity": 0.0,
-        "usability": 69.0,
-        "practicality": 63.0,
-        "freshness": 100
-      },
-      "title_zh": "提速2.48倍且画质不掉线：AI视频「降本增效」的多模态推理新解法",
-      "summary_zh": "是石科技分享多模态模型服务的工程化降本方案：history-cache-residual 自适应加速在画质不掉线的前提下端到端平均提速 2.48 倍（对比 Dense 基线）；结合 SGLang 缓存与显存管理、免训练的模态自适应 token 压缩（基于 AudioCLIP），在 WorldSense 上提速 1.33 倍，VideoMME、DailyOmni 同步验证；并配套全模态 Context Engine 与 API/任务编排/模型路由的服务架构。",
-      "selected_on": "2026-11-17"
-    },
-    {
-      "name": "车没拍到的死角也能看，英伟达祭出首个能模拟不同激光雷达传感器扫描的模型",
-      "type": "news",
-      "platform": "新智元",
-      "url": "https://www.aiera.com.cn/asi-item.html?id=ae5ef3ed",
-      "summary": "NVIDIA Research推出LidarVerse，称首个能够模拟不同激光雷达传感器扫描模式的模型：面向新视角的场景重建与生成，可把自动驾驶已记录的点云数据「重放」成不同传感器型号、不同安装位姿与扫描线配置下的观测，从而复用既有采集数据、补齐车辆未拍到的死角，降低跨硬件采集成本。",
-      "popularity": {
-        "views": 2880,
-        "likes": 0,
-        "comments": 0
-      },
-      "usability": {
-        "difficulty": "hard",
-        "deployment": "medium",
-        "docs_quality": "medium",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "3D视觉",
-          "自动驾驶",
-          "点云传感器仿真"
-        ],
-        "maturity": "experimental"
-      },
-      "freshness": {
-        "publish_date": "2026-11-17T01:40:00"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "collected_on": "2026-11-16",
-      "filtered": false,
-      "total_score": 50.89,
-      "detail_scores": {
-        "popularity": 28.799999999999997,
-        "usability": 44.0,
-        "practicality": 45.0,
-        "freshness": 100
-      },
-      "title_zh": "英伟达首个可模拟不同激光雷达扫描的模型 LidarVerse：车没拍到的死角也能看",
-      "summary_zh": "NVIDIA Research 推出 LidarVerse，称为首个能模拟不同激光雷达传感器扫描模式的模型：面向新视角的场景重建与生成，可把自动驾驶已记录的数据「重放」成不同传感器型号、安装位姿与扫描线配置下的观测，用于补齐车辆未拍到的死角、复用存量采集数据并降低跨硬件实采成本。",
-      "selected_on": "2026-11-17"
-    },
-    {
-      "name": "00后爆改机械臂，狂揽全国总冠军！15战队上海鏖战48h结果出炉",
-      "type": "news",
-      "platform": "新智元",
-      "url": "https://www.aiera.com.cn/asi-item.html?id=tge67720",
-      "summary": "首届蚂蚁灵波具身大模型挑战赛落幕：吸引13个国家、648家高校与企业的1855支战队报名，15支队伍在上海48小时真机黑客松中基于开源LingBot-VLA 2.0与松灵双臂机器人，同时挑战果蔬分拣、透明亚克力盒收纳、双臂协同清扫三个任务，完整走通现场数采、微调与部署。冠军TARS以82.50分压线夺冠（自采100条真机数据拟合重力下坠补偿表）；亚军EVA靠RSI数据回流飞轮迭代7轮、补采705条数据把真机得分从10%拉到74.77分；季军SST仅额外采13条数据，用视频倒放+DeepSeek指令解析+SAM3掩码屏蔽背景进入前三。",
-      "popularity": {
-        "views": 0,
-        "likes": 0,
-        "comments": 0
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "medium",
-        "docs_quality": "medium",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "VLA",
-          "真机部署",
-          "数据回流"
-        ],
-        "maturity": "medium"
-      },
-      "freshness": {
-        "publish_date": "2026-11-16T20:16:00"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "collected_on": "2026-11-16",
-      "filtered": false,
-      "total_score": 48.5,
-      "detail_scores": {
-        "popularity": 0.0,
-        "usability": 60.0,
-        "practicality": 54.0,
-        "freshness": 100
-      },
-      "title_zh": "00后爆改机械臂夺全国总冠军：15战队上海48小时真机鏖战 LingBot-VLA 2.0",
-      "summary_zh": "首届蚂蚁灵波具身大模型挑战赛收官：13 个国家、648 家高校与企业的 1855 支战队报名，15 支队伍在上海用 48 小时基于开源 LingBot-VLA 2.0 与松灵双臂真机完成数采—微调—部署全流程，同一大脑挑战果蔬分拣、透明盒收纳、双臂清扫三个任务。冠军 TARS 82.50 分（自采 100 条真机数据拟合重力下坠补偿表）；亚军 EVA 用 RSI 数据回流迭代 7 轮、补采 705 条把得分从 10% 拉到 74.77 分；季军 SST 仅补采 13 条数据，用视频倒放+DeepSeek 指令解析+SAM3 掩码抑制背景进入前三。",
-      "selected_on": "2026-11-17"
-    },
-    {
-      "name": "产业观察：星尘智能发布CoMind，机器人实现共享视野！",
-      "type": "news",
-      "platform": "维科网",
-      "url": "https://robot.ofweek.com/2026-11/ART-8321205-12003-30711974.html",
-      "summary": "星尘智能11月13日发布CoMind（Be My Eye），被称为首个主动式共享视野、任务策展的多机器人VLA框架：去中心化但每台机器人从自身多路相机画面中挑出真正影响队友决策的信息压缩后传输，并引入动作级反向传播，让接收方的执行误差回传优化发送方编码器。实测完全遮挡的隔墙跟随成功率从0%提升到100%，盲盒置物从38.9%提升到88.9%，传输token量约为朴素方案的1/5（带宽下降80%），基于Lumo-1/Lumo-2具身OS与绳驱本体。",
-      "popularity": {
-        "views": 0,
-        "likes": 0,
-        "comments": 0
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "medium",
-        "docs_quality": "medium",
-        "requires_coding": false
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "VLA",
-          "多机协同",
-          "视觉共享"
-        ],
-        "maturity": "experimental"
-      },
-      "freshness": {
-        "publish_date": "2026-11-16T16:19:00"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "collected_on": "2026-11-16",
-      "filtered": false,
-      "total_score": 46.25,
-      "detail_scores": {
-        "popularity": 0.0,
-        "usability": 60.0,
-        "practicality": 45.0,
-        "freshness": 100
-      },
-      "title_zh": "产业观察：星尘智能发布 CoMind，机器人实现「共享视野」",
-      "summary_zh": "星尘智能 11 月 13 日发布 CoMind（Be My Eye），被称为首个主动共享视野、任务策展的多机器人 VLA 框架：不设总指挥，每台机器人从自身多路相机画面中挑出真正影响队友决策的信息压缩后传输，并用动作级反向传播让接收方的执行误差回传优化发送方编码器。隔墙跟随成功率 0%→100%，盲盒置物 38.9%→88.9%，传输 token 约为朴素方案的 1/5（带宽下降 80%），基于 Lumo-1/Lumo-2 具身 OS 与绳驱本体。",
-      "selected_on": "2026-11-17"
-    },
-    {
-      "name": "Weitu AI打造能记忆会思考的流式多模态大脑",
-      "type": "news",
-      "platform": "机器之心",
-      "url": "https://tech.sina.cn/2026-11-16/detail-iniyxcic1243968.d.html",
-      "summary": "Weitu AI 发布面向持续视频流的流式多模态视频大脑，采用 Dual Sparse Memory 与 Long-term Memory 双记忆机制，可长时间在线感知并回溯历史画面。OVBench 得分 69.9（对比 Gemini 3.1 Pro 58.8），Meta S-EMBER 基准 58.23（对比 54.41），主要落地方向为 AI 眼镜与工业检修等持续视觉感知场景。",
-      "popularity": {
-        "views": 0,
-        "likes": 0,
-        "comments": 0
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "medium",
-        "docs_quality": "medium",
-        "requires_coding": false
-      },
-      "practicality": {
-        "scope": "wide",
-        "scenarios": [
-          "视频理解",
-          "工业检修",
-          "边缘/端侧持续感知",
-          "多模态大模型"
-        ],
-        "maturity": "medium"
-      },
-      "freshness": {
-        "publish_date": "2026-11-16 13:30:00"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "filtered": false,
-      "total_score": 52.75,
-      "detail_scores": {
-        "popularity": 0.0,
-        "usability": 60.0,
-        "practicality": 71.0,
-        "freshness": 100
-      },
-      "title_zh": "Weitu AI 发布流式多模态视频大脑：能记忆、会思考",
-      "summary_zh": "Weitu AI 推出面向持续视频流的流式多模态大脑，用 Dual Sparse Memory + Long-term Memory 双记忆机制做长时在线感知与历史回溯；OVBench 69.9（Gemini 3.1 Pro 58.8）、Meta S-EMBER 58.23（54.41），主打 AI 眼镜与工业检修等需要不间断视觉感知的场景。",
-      "collected_on": "2026-11-18",
-      "selected_on": "2026-11-18"
-    },
-    {
-      "name": "最强GPT-6 Astra只对26.7%：Einsia AI发布Visual Cipher Bench长程视觉推理基准",
-      "type": "news",
-      "platform": "机器之心",
-      "url": "https://www.163.com/dy/article/LBV43V8I0511AQHO.html",
-      "summary": "Einsia AI 发布长程视觉推理基准 Visual Cipher Bench：40 道题、67 张纯黑白线稿，题干不含任何文字，要求模型从图像中自行发现规则并多步推理。8 个前沿模型共作答 3480 次，GPT-6 Astra max 正确率仅 26.7%，DeepSeek V4.1 Flash、Qwen3.8 Max、Kimi K3.1 Pro 得 0 分；给一句话提示规则后准确率从 12.2% 升至 51.1%。",
-      "popularity": {
-        "views": 0,
-        "likes": 0,
-        "comments": 0
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "simple",
-        "docs_quality": "excellent",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "视觉推理评测",
-          "VLM",
-          "基准与数据集"
-        ],
-        "maturity": "experimental"
-      },
-      "freshness": {
-        "publish_date": "2026-11-17 18:15:06"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "filtered": false,
-      "total_score": 50.75,
-      "detail_scores": {
-        "popularity": 0.0,
-        "usability": 78.0,
-        "practicality": 45.0,
-        "freshness": 100
-      },
-      "title_zh": "Einsia AI 发布 Visual Cipher Bench：最强 GPT-6 Astra 仅得 26.7%",
-      "summary_zh": "长程视觉推理基准 Visual Cipher Bench 共 40 题、67 张纯黑白线稿且题干无文字，要求模型自行从图像发现规则再多步推理；8 个前沿模型作答 3480 次，GPT-6 Astra max 正确率仅 26.7%，DeepSeek V4.1 Flash、Qwen3.8 Max、Kimi K3.1 Pro 全部 0 题，给一句规则提示后从 12.2% 升至 51.1%。",
-      "collected_on": "2026-11-18",
-      "selected_on": "2026-11-18"
-    },
-    {
-      "name": "杨哲轩谈数据编译、模型能力与机器人如何重新进入真实世界",
-      "type": "news",
-      "platform": "36氪",
-      "url": "https://www.163.com/dy/article/LBSB0U2A05118DFD.html",
-      "summary": "智域基石杨哲轩提出「数据编译」：头戴设备采集的连续视频与 IMU 数据只记录发生了什么，需经质检、底座重构、结构化标注等五环节管线，补齐动力学、空间关系与接触关系，才能变成可训练、可评测的操作级数据资产；并谈到制造业质检是同类结构化数据的高需求场景。",
-      "popularity": {
-        "views": 0,
-        "likes": 0,
-        "comments": 0
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "medium",
-        "docs_quality": "medium",
-        "requires_coding": false
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "具身数据采集与标注",
-          "视频+IMU多模态数据",
-          "工业质检",
-          "模型训练数据管线"
-        ],
-        "maturity": "medium"
-      },
-      "freshness": {
-        "publish_date": "2026-11-16 16:12:35"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "filtered": false,
-      "total_score": 49.0,
-      "detail_scores": {
-        "popularity": 0.0,
-        "usability": 60.0,
-        "practicality": 56.0,
-        "freshness": 100
-      },
-      "title_zh": "杨哲轩谈“数据编译”：机器人如何重新进入真实世界",
-      "summary_zh": "智域基石杨哲轩提出把头戴设备采集的连续视频与 IMU 数据“编译”成可训练、可评测、可查询的操作级数据资产：五环节管线含数据质检（丢帧、IMU 漂移、关键动作遮挡筛除）、底座重构与动力学/空间/接触关系补全；并指出制造业质检是同类结构化视觉数据的高需求场景。",
-      "collected_on": "2026-11-18",
-      "selected_on": "2026-11-18"
-    },
-    {
-      "name": "并购完成，李飞飞正式率队加入AMD",
-      "type": "news",
-      "platform": "量子位",
-      "url": "https://www.qbitai.com/2026/11/510695.html",
-      "summary": "AMD 完成对 World Labs 的 82 亿美元股票收购（46 天交割），李飞飞出任 AMD 执行副总裁兼首席科学家，团队作为独立前沿研究组织继续做基础模型研发。World Labs 主打 Atlas 世界模型与相机可控视频生成（60 秒、1440p），此前已收购 Scenix 做实景转仿真数据，指向三维视觉重建与机器人 sim2real 零样本迁移。",
-      "popularity": {
-        "views": 0,
-        "likes": 0,
-        "comments": 0
-      },
-      "usability": {
-        "difficulty": "hard",
-        "deployment": "medium",
-        "docs_quality": "medium",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "wide",
-        "scenarios": [
-          "三维视觉与空间智能",
-          "世界模型",
-          "sim2real仿真数据",
-          "算力与部署"
-        ],
-        "maturity": "experimental"
-      },
-      "freshness": {
-        "publish_date": "2026-11-17 22:15:20"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "filtered": false,
-      "total_score": 46.5,
-      "detail_scores": {
-        "popularity": 0.0,
-        "usability": 44.0,
-        "practicality": 62.0,
-        "freshness": 100
-      },
-      "title_zh": "AMD 完成 82 亿美元收购 World Labs，李飞飞率队加入",
-      "summary_zh": "AMD 宣布以 82 亿美元股票、46 天完成对李飞飞联合创办的空间智能公司 World Labs 的收购，李飞飞任执行副总裁兼首席科学家并保留独立前沿研究组织；World Labs 主打 Atlas 世界模型与相机可控视频生成（60 秒 / 1440p），并已收购 Scenix 做实景转仿真数据，指向三维视觉重建与机器人 sim2real 零样本迁移。",
-      "collected_on": "2026-11-18",
-      "selected_on": "2026-11-18"
-    },
-    {
-      "name": "MMLab@NTU提出原生具身模型NEO-VLA：从像素直出动作",
-      "type": "news",
-      "platform": "机器之心",
-      "url": "https://www.163.com/dy/article/LBRRFTM90511AQHO.html",
-      "summary": "MMLab@NTU 提出原生 VLA 模型 NEO-VLA：去掉独立视觉编码器，直接从像素预测动作，2B 主干配合动作专家读取多层 KV、流匹配一次生成 30 步动作块。冻结主干在 LIBERO 达 90.9%，完整模型平均 97.4；用 223 万条轨迹（约 1 万小时）训练，单张 RTX 3090 BF16 推理约 0.26 秒/动作块，代码、权重与数据集已开源。",
-      "popularity": {
-        "views": 0,
-        "likes": 0,
-        "comments": 0
-      },
-      "usability": {
-        "difficulty": "hard",
-        "deployment": "medium",
-        "docs_quality": "excellent",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "VLA",
-          "机器人操作",
-          "视觉模型训练与部署",
-          "开源权重"
-        ],
-        "maturity": "experimental"
-      },
-      "freshness": {
-        "publish_date": "2026-11-16 11:41:16"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "filtered": false,
-      "total_score": 45.0,
-      "detail_scores": {
-        "popularity": 0.0,
-        "usability": 53.0,
-        "practicality": 47.0,
-        "freshness": 100
-      },
-      "title_zh": "MMLab@NTU 提出原生具身模型 NEO-VLA：从像素直出动作",
-      "summary_zh": "MMLab@NTU 开源原生 VLA 模型 NEO-VLA：去掉独立视觉编码器，直接从像素预测动作，2B 主干 + 动作专家读取多层 KV、流匹配一次生成 30 步动作块；冻结主干 LIBERO 90.9%（Qwen3-VL 79.5%、Gemma-3 84.5%），完整模型 LIBERO 均分 97.4、RoboTwin 2.0 Clean 75.78；训练用 9 类数据集 223 万条轨迹（约 1 万小时），单张 RTX 3090 BF16 约 0.26 秒出一个动作块，代码、权重与数据集公开（arXiv 2611.06918，EvolvingLMMs-Lab/NEO VLAKit）。",
-      "collected_on": "2026-11-16",
-      "selected_on": "2026-11-18"
-    },
-    {
-      "name": "机器之心：浙大×宇树开源 500 万条机器人动作预训练数据集 Movens-5M",
-      "type": "news",
-      "platform": "机器之心",
-      "url": "https://www.163.com/dy/article/LC0V9FEE0511AQHO.html",
-      "summary": "浙江大学与宇树科技具身智能联合实验室等团队从海量互联网人类视频构建并开源预训练数据集 Movens-5M，含 1500 万条人体动作、500 万条经仿真执行验证的机器人动作，总时长超 1 万小时，覆盖 297 种动作、16 类场景。流水线分片段生成、质量筛选、语义标注、动作恢复（视频估计人体三维姿态）、物理精修五阶段，并将文字、语音、音乐、视频示范与动作多模态对齐。基于该数据训练的 Movens-Zero 在宇树 G1 上完成真机演示；数据从 1% 扩到 100% 时文字-动作匹配 R@3 由 12.72% 升至 62.57%，视频动作误差 MPJPE 由 132.82mm 降至 40.90mm。数据集已上传 HuggingFace（wendell0218/Movens-5M），附项目主页、论文与配套测试集 Movens-Intent。",
-      "popularity": {
-        "views": 9000,
-        "likes": 240,
-        "comments": 30
-      },
-      "usability": {
-        "difficulty": "easy",
-        "deployment": "simple",
-        "docs_quality": "excellent",
-        "requires_coding": false
-      },
-      "practicality": {
-        "scope": "wide",
-        "scenarios": [
-          "机器人视觉数据训练",
-          "视频到动作的数据流水线",
-          "具身模型开源复现"
-        ],
-        "maturity": "stable"
-      },
-      "freshness": {
-        "publish_date": "2026-11-18 11:23:49"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "metadata": {
-        "publish_source": "机器之心",
-        "popularity_basis": "按平台推荐位/转载规模给出的保守估计值（未公开精确阅读数）"
-      },
-      "collected_on": "2026-11-18",
-      "filtered": false,
-      "total_score": 92.0,
-      "detail_scores": {
-        "popularity": 100,
-        "usability": 90.0,
-        "practicality": 78.0,
-        "freshness": 100
-      },
-      "title_zh": "浙大×宇树开源 Movens-5M：500 万条经验证机器人动作数据验证具身规模效应",
-      "summary_zh": "浙江大学与宇树科技具身智能联合实验室等团队开源 Movens-5M，从海量互联网人类视频构建数据集，含 1500 万条人体动作、500 万条经仿真执行验证的机器人动作，总时长超 1 万小时，覆盖 297 种动作与 16 类场景。流水线分片段生成、质量筛选、语义标注、动作恢复（视频估计人体三维姿态）、物理精修五阶段，并把文字、语音、音乐、视频示范与动作做多模态对齐。基于其训练的 Movens-Zero 在宇树 G1 上完成真机演示：数据比例从 1% 增至 100% 时文字-动作匹配 R@3 由 12.72% 升至 62.57%，视频动作误差 MPJPE 由 132.82mm 降至 40.90mm。数据集已上架 HuggingFace（wendell0218/Movens-5M），另附项目主页、论文与配套测试集 Movens-Intent。",
-      "selected_on": "2026-11-19"
-    },
-    {
-      "name": "量子位：首届蚂蚁灵波具身大模型挑战赛收官，15 支队伍 48 小时真机比拼 LingBot-VLA 2.0",
-      "type": "news",
-      "platform": "量子位",
-      "url": "https://www.qbitai.com/2026/11/510610.html",
-      "summary": "量子位报道：首届蚂蚁灵波具身大模型挑战赛决赛以开源模型 LingBot-VLA 2.0 为统一底座，全球 1855 支队伍中晋级的 15 队在 48 小时内完成数据采集、模型调优与真机部署，同一套模型需完成摆水果、化妆品入位、双臂清桌三项任务。冠军 TARS 队（82.5 分、8 万元奖金）用多模态模型识别干扰物并按背景色抹除图像干扰，第三项任务改为自采“抓簸箕后沿”数据，并把单步训练耗时从约 15.6 秒压到 3.4 秒；亚军 EVA 队做 7 轮失败数据回流、额外采集 700 余条示范，训练提速 2.7 倍；SST 队用 DeepSeek 解析指令 + SAM 3 分割目标、倒放视频补齐标注，微调 SAM 3 约 1 小时，并采取“生成 50 步只执行 16 步”的重推理策略。赛事同期发布蚂蚁灵波开发者生态计划（20 位 MVP、40 位 Developer Expert）。",
-      "popularity": {
-        "views": 10000,
-        "likes": 300,
-        "comments": 60
-      },
-      "usability": {
-        "difficulty": "easy",
-        "deployment": "simple",
-        "docs_quality": "excellent",
-        "requires_coding": false
-      },
-      "practicality": {
-        "scope": "wide",
-        "scenarios": [
-          "VLA 模型微调",
-          "视觉数据增强与标注",
-          "真机部署与训练加速"
-        ],
-        "maturity": "medium"
-      },
-      "freshness": {
-        "publish_date": "2026-11-17 12:35:03"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "metadata": {
-        "publish_source": "量子位",
-        "popularity_basis": "按平台推荐位/转载规模给出的保守估计值（未公开精确阅读数）"
-      },
-      "collected_on": "2026-11-18",
-      "filtered": false,
-      "total_score": 89.75,
-      "detail_scores": {
-        "popularity": 100,
-        "usability": 90.0,
-        "practicality": 69.0,
-        "freshness": 100
-      },
-      "title_zh": "首届蚂蚁灵波具身大模型挑战赛收官：48 小时真机比拼 LingBot-VLA 2.0",
-      "summary_zh": "以开源模型 LingBot-VLA 2.0 为统一底座，全球 1855 支队伍中晋级的 15 队在 48 小时内完成数据采集、模型调优与真机部署，且三项任务（摆水果、化妆品入位、双臂清桌）必须共用同一套模型。冠军 TARS（82.5 分、8 万元）先用多模态模型识别干扰物并按背景色抹除图像干扰，第三项任务改为自采“抓簸箕后沿”数据，并把单步训练耗时从约 15.6 秒压到 3.4 秒；亚军 EVA 做了 7 轮失败数据回流、额外采集 700 余条示范，训练提速 2.7 倍；SST 用 DeepSeek 解析指令 + SAM 3 分割目标、靠倒放视频补齐标注（SAM 3 微调约 1 小时），并采用“生成 50 步只执行 16 步”的重推理策略。对 VLA 数据工程与真机部署落地节奏参考价值较高。",
-      "selected_on": "2026-11-19"
-    },
-    {
-      "name": "OFweek：华为云 CloudRoboWM1.2 具身世界模型，国产昇腾算力训练并开放权重与推理代码",
-      "type": "news",
-      "platform": "维科网",
-      "url": "https://robot.ofweek.com/2026-11/ART-8321205-11000-30712372.html",
-      "summary": "OFweek 机器人网报道：华为云具身世界模型 CloudRoboWM1.2 把竞争重点推向工程化。其 PPA 多模态世界表征统一编码 RGB 视频、深度、点云与语义信息，DualAct 实现原生动作生成，训练侧采用多粒度监督自适应预训练，并在昇腾算力上完成训练；评测基于 RoboTwin2.0、LiberoPro2.0 等基准。官方同时开放模型权重与推理代码，意味着国内团队可在国产算力链路上复现与二次开发，对视觉模型训练部署的算力选型与工程路径有直接参考价值。",
-      "popularity": {
-        "views": 7000,
-        "likes": 180,
-        "comments": 30
-      },
-      "usability": {
-        "difficulty": "easy",
-        "deployment": "simple",
-        "docs_quality": "excellent",
-        "requires_coding": false
-      },
-      "practicality": {
-        "scope": "wide",
-        "scenarios": [
-          "具身世界模型",
-          "多模态视觉表征",
-          "国产算力训练与推理部署"
-        ],
-        "maturity": "medium"
-      },
-      "freshness": {
-        "publish_date": "2026-11-18 15:41:00"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "metadata": {
-        "publish_source": "维科网",
-        "popularity_basis": "按平台推荐位/转载规模给出的保守估计值（未公开精确阅读数）"
-      },
-      "collected_on": "2026-11-18",
-      "filtered": false,
-      "total_score": 89.75,
-      "detail_scores": {
-        "popularity": 100,
-        "usability": 90.0,
-        "practicality": 69.0,
-        "freshness": 100
-      },
-      "title_zh": "华为云 CloudRoboWM1.2：昇腾算力训练的具身世界模型，开放权重与推理代码",
-      "summary_zh": "OFweek 机器人网报道，华为云具身世界模型 CloudRoboWM1.2 把竞争重心推向工程化：其 PPA 多模态世界表征统一编码 RGB 视频、深度、点云与语义信息，DualAct 负责原生动作生成，训练侧采用多粒度监督自适应预训练，全流程在昇腾算力上完成，评测基于 RoboTwin2.0、LiberoPro2.0 等基准。官方同时开放模型权重与推理代码，国内团队可在国产算力链路上复现与二次开发，对视觉/具身模型的训练算力选型与部署路径有直接参考意义。",
-      "selected_on": "2026-11-19"
-    },
-    {
-      "name": "电子发烧友：盟拓智能 AI 视觉检测在 MLED 量产的工程化落地，误报率低于 100ppm",
-      "type": "news",
-      "platform": "电子发烧友",
-      "url": "https://www.eet-china.com/mp/a540044.html",
-      "summary": "电子发烧友芯语专栏（JMInsights 集摩咨询）：盟拓智能董事长唐阳树将分享 AI 视觉检测在 Mini/Micro LED 量产中的落地。其视觉检修一体化平台 ideaPi 把缺陷检测、尺寸测量与 AI 分析整合进同一闭环，在直显检测环节提供多 FOV 高像素点亮成像与固定相机快速成像两套方案，通过多相机协同与融合校正实现单次拍摄整版检测；针对基板翘曲与柔性变形，系统实时抓取形变数据并自动重构图像平整度，把全板检测时间从 4—5 分钟压缩至 60 秒以内；新一代 AI 检测平台将误报率控制在 100ppm 以下，实践中最优接近零误报，直接决定 AOI 能否替代人工复判。",
-      "popularity": {
-        "views": 5000,
-        "likes": 140,
-        "comments": 15
-      },
-      "usability": {
-        "difficulty": "easy",
-        "deployment": "simple",
-        "docs_quality": "medium",
-        "requires_coding": false
-      },
-      "practicality": {
-        "scope": "wide",
-        "scenarios": [
-          "工业缺陷检测",
-          "AOI 产线部署",
-          "多相机成像与良率管控"
-        ],
-        "maturity": "stable"
-      },
-      "freshness": {
-        "publish_date": "2026-11-18 09:36:00"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "metadata": {
-        "publish_source": "电子发烧友",
-        "popularity_basis": "按平台推荐位/转载规模给出的保守估计值（未公开精确阅读数）"
-      },
-      "collected_on": "2026-11-18",
-      "filtered": false,
-      "total_score": 89.75,
-      "detail_scores": {
-        "popularity": 100,
-        "usability": 81.0,
-        "practicality": 78.0,
-        "freshness": 100
-      },
-      "title_zh": "盟拓智能：AI 视觉检测落地 MLED 量产，全板检测 60 秒内、误报率低于 100ppm",
-      "summary_zh": "电子发烧友芯语专栏（JMInsights 集摩咨询）介绍盟拓智能的视觉检修一体化平台 ideaPi，把缺陷检测、尺寸测量与 AI 分析整合进同一闭环，支持高密度元件与大幅面基板分析。直显检测提供多 FOV 高像素点亮成像与固定相机快速成像两套方案，通过多相机协同与融合校正实现单次拍摄整版检测；针对基板翘曲与柔性变形，系统实时抓取形变数据并自动重构图像平整度，把全板检测时间从 4—5 分钟压缩至 60 秒以内；新一代 AI 检测平台将误报率控制在 100ppm 以下、最优接近零误报——这是 AOI 能否真正替代人工复判的关键指标。",
-      "selected_on": "2026-11-19"
-    },
-    {
-      "name": "量子位：光轮智能推出 RoboFinals RL Envs，物理 AI 强化学习仿真环境上线",
-      "type": "news",
-      "platform": "量子位",
-      "url": "https://www.qbitai.com/2026/11/510561.html",
-      "summary": "量子位报道：光轮智能发布 RoboFinals RL Envs，把物理 AI 的强化学习训练搬进仿真环境，面向机器人与具身智能任务提供可复用的仿真训练与评测接口，用于在部署前大规模验证策略。对视觉团队的价值在于：可用较低成本生成带视觉观测的交互轨迹，缓解真机数据稀缺与采集成本高的问题；但该方案更偏仿真基础设施，任务覆盖与真实场景迁移效果仍需自行验证。",
-      "popularity": {
-        "views": 6000,
-        "likes": 150,
-        "comments": 20
-      },
-      "usability": {
-        "difficulty": "easy",
-        "deployment": "simple",
-        "docs_quality": "medium",
-        "requires_coding": false
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "具身仿真训练",
-          "强化学习环境",
-          "视觉数据合成"
-        ],
-        "maturity": "medium"
-      },
-      "freshness": {
-        "publish_date": "2026-11-17 10:03:22"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "metadata": {
-        "publish_source": "量子位",
-        "popularity_basis": "按平台推荐位/转载规模给出的保守估计值（未公开精确阅读数）"
-      },
-      "collected_on": "2026-11-18",
-      "filtered": false,
-      "total_score": 83.75,
-      "detail_scores": {
-        "popularity": 100,
-        "usability": 81.0,
-        "practicality": 54.0,
-        "freshness": 100
-      },
-      "title_zh": "光轮智能推出 RoboFinals RL Envs，把物理 AI 的强化学习搬进仿真环境",
-      "summary_zh": "量子位报道，光轮智能发布 RoboFinals RL Envs，为机器人与具身智能任务提供可复用的仿真训练与评测接口，用于在真机部署前大规模验证策略。对视觉侧的价值在于可用较低成本生成带视觉观测的交互轨迹，缓解真机数据稀缺与采集成本高的问题；不过其定位偏仿真基础设施，任务覆盖度与 sim-to-real 迁移效果仍需结合自己的本体与场景实测验证。",
-      "selected_on": "2026-11-19"
-    },
-    {
-      "name": "SenseNova U1 Pro Design Arena 全球评测",
-      "type": "article",
-      "platform": "量子位",
-      "url": "https://www.qbitai.com/2026/11/511179.html",
-      "summary": "商汤发布 SenseNova U1 Pro，在 Design Arena 图片生成与编辑评测中位列中国第一、全球第六，展现视觉生成模型的工业级设计能力。",
-      "popularity": {
-        "views": 5000,
-        "likes": 120,
-        "comments": 15
-      },
-      "usability": {
-        "difficulty": "easy",
-        "deployment": "cloud",
-        "docs_quality": "medium",
-        "requires_coding": false
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "视觉生成",
-          "设计辅助"
-        ],
-        "maturity": "emerging"
-      },
-      "freshness": {
-        "publish_date": "2026-11-19T16:10:19"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "filtered": false,
-      "total_score": 79.5,
-      "detail_scores": {
-        "popularity": 100,
-        "usability": 69.0,
-        "practicality": 49.0,
-        "freshness": 100
-      },
-      "collected_on": "2026-11-19",
-      "title_zh": "SenseNova U1 Pro Design Arena 全球评测：图片生成中国第一",
-      "summary_zh": "商汤发布 SenseNova U1 Pro，在 Design Arena 图片生成与编辑评测中位列中国第一、全球第六，展现视觉生成模型的工业级设计能力。",
-      "selected_on": "2026-11-20"
-    },
-    {
-      "name": "可灵 Kling Image 4.0 原生8K视觉生成",
-      "type": "article",
-      "platform": "量子位",
-      "url": "https://www.qbitai.com/2026/11/511092.html",
-      "summary": "快手可灵发布 Kling Image 4.0，支持原生 8K 分辨率、15K token 长指令，实现理解与生成统一的视觉架构，AA 文生图评测全球第七、国产第一。",
-      "popularity": {
-        "views": 6000,
-        "likes": 150,
-        "comments": 20
-      },
-      "usability": {
-        "difficulty": "easy",
-        "deployment": "cloud",
-        "docs_quality": "medium",
-        "requires_coding": false
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "视觉生成",
-          "图像编辑"
-        ],
-        "maturity": "emerging"
-      },
-      "freshness": {
-        "publish_date": "2026-11-19T15:01:05"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "filtered": false,
-      "total_score": 79.5,
-      "detail_scores": {
-        "popularity": 100,
-        "usability": 69.0,
-        "practicality": 49.0,
-        "freshness": 100
-      },
-      "collected_on": "2026-11-19",
-      "title_zh": "可灵 Kling Image 4.0 原生8K视觉生成：国产文生图第一",
-      "summary_zh": "快手可灵发布 Kling Image 4.0，支持原生 8K 分辨率、15K token 长指令，实现理解与生成统一的视觉架构，AA 文生图评测全球第七、国产第一。",
-      "selected_on": "2026-11-20"
-    },
-    {
-      "name": "特斯拉公开Optimus机器人训练秘籍：世界模型实现“策略在环”闭环",
-      "type": "news",
-      "platform": "维科网",
-      "url": "https://robot.ofweek.com/2026-11/ART-8321205-8140-30711861.html",
-      "summary": "特斯拉在CoRL 2026披露Optimus的世界模型已实现「策略在环实时控制」：策略网络直接输出各关节动作，世界模型实时推演下一帧观测画面形成闭环，强调「追求物理准确而非画面好看」，目标是把FSD与Optimus长尾场景的成功与失败忠实复现，用作离线评估与训练场，缓解真机数据不足与策略评估慢的瓶颈。文中同时提醒：展台上的Optimus V2.5仍依赖遥操作，特斯拉尚未发布完整技术报告，闭环时长与动作精度未披露。",
-      "popularity": {
-        "views": 0,
-        "likes": 0,
-        "comments": 0
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "medium",
-        "docs_quality": "medium",
-        "requires_coding": false
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "世界模型",
-          "机器人训练",
-          "视觉仿真"
-        ],
-        "maturity": "experimental"
-      },
-      "freshness": {
-        "publish_date": "2026-11-16T11:55:00"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "collected_on": "2026-11-16",
-      "filtered": false,
-      "total_score": 42.25,
-      "detail_scores": {
-        "popularity": 0.0,
-        "usability": 60.0,
-        "practicality": 45.0,
-        "freshness": 80
-      },
-      "_source": "pending"
-    },
-    {
-      "name": "不靠外部裁判，统一多模态模型学会自己「看图改图」：修复成功率提升到3倍，GenEval 0.72→0.84",
-      "type": "news",
-      "platform": "机器之心",
-      "url": "https://www.renzhiwake.com/news/news-c985cda4da97",
-      "summary": "统一多模态模型用自我校验替代外部裁判奖励，自主完成「看图—改图—再核对」闭环，图像修复成功率提升到原来的3倍，GenEval从0.72升至0.84。对缺陷图复现、数据增广与图像编辑流水线有直接参考价值。",
-      "popularity": {
-        "views": 0,
-        "likes": 1,
-        "comments": 0
-      },
-      "usability": {
-        "difficulty": "hard",
-        "deployment": "medium",
-        "docs_quality": "medium",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "机器视觉",
-          "图像生成与编辑"
-        ],
-        "maturity": "experimental"
-      },
-      "freshness": {
-        "publish_date": "2026-11-11T08:34:00"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "filtered": false,
-      "total_score": 34.05,
-      "detail_scores": {
-        "popularity": 1.0,
-        "usability": 44.0,
-        "practicality": 43.0,
-        "freshness": 60
-      },
-      "collected_on": "2026-11-11",
-      "selected_on": null,
-      "_source": "pending"
-    },
-    {
       "name": "火山引擎上线豆包实时音视频通话模型 SeedRealtime 1.0 API",
       "type": "news",
       "platform": "36氪",
@@ -2443,7 +1464,488 @@
       "title_zh": "用代码拓展视频生成能力边界：可灵联合北大、南大提出 Coda-DaVinci",
       "summary_zh": "机器之心报道，可灵联合北京大学、南京大学提出 Coda-DaVinci，把代码作为视频生成的可控中间表示，构建 Code2Video 任务自适应框架；视频任务保持率 VTR 达 91.42%，物理合理性评分从 47.16 提升至 60.77，代码已在 GitHub（FrankYang-17/Coda）开源，为视频生成的可控性与评测提供了新范式。",
       "selected_on": "2026-11-27"
+    },
+    {
+      "name": "Halcon深度学习目标检测中的方向识别实战指南",
+      "url": "https://blog.csdn.net/weixin_29062823/article/details/168514509",
+      "date": "2026-10-23T10:09:21.427955",
+      "platform": "CSDN",
+      "type": "tutorial"
+    },
+    {
+      "name": "YOLO26与Qwen3-VL-Seg构建工业质检闭环系统，突破99%准确率瓶颈",
+      "url": "https://blog.csdn.net/weixin_29056701/article/details/163455617",
+      "date": "2026-10-23T10:09:21.427955",
+      "platform": "CSDN",
+      "type": "tutorial"
+    },
+    {
+      "name": "爱集微：视觉检测标准打底，AI智能打开工业质检新空间（“灵枢”AI工业视觉平台发布）",
+      "url": "https://www.laoyaoba.com/xqxq/wenchang-20261005074136985789610/",
+      "date": "2026-10-23T10:09:21.427955",
+      "platform": "爱集微",
+      "type": "news"
+    },
+    {
+      "name": "宇树科技王兴兴：行业竞争惨烈，当前VLA数据质量不够，更看好世界模型方向",
+      "url": "https://baijiahao.baidu.com/s?id=1879751396801917608&wfr=spider&for=pc",
+      "date": "2026-10-23T10:09:21.427955",
+      "platform": "百家号",
+      "type": "news"
+    },
+    {
+      "name": "曲维自动化申请基于机器视觉的烘缸表面缺陷在线检测与精准标识方法及系统专利",
+      "url": "https://c.m.163.com/news/a/L9MDPCA60519QIKK.html",
+      "date": "2026-10-23T10:09:21.427955",
+      "platform": "金融界/网易",
+      "type": "news"
+    },
+    {
+      "name": "“AI+视觉”智能化曲轴表面缺陷检测（广西工信厅典型应用场景）",
+      "url": "http://gxt.gxzf.gov.cn/wzsy/zwdt/gxdt/t28201687.shtml",
+      "date": "2026-10-24T08:15:19.910928",
+      "platform": "广西工信厅",
+      "type": "news"
+    },
+    {
+      "name": "阿丘科技携AQ-VLM工业视觉大模型亮相德国VISION 2026",
+      "url": "https://www.elecfans.com/d/8785776.html",
+      "date": "2026-10-24T08:15:19.910928",
+      "platform": "电子发烧友",
+      "type": "news"
+    },
+    {
+      "name": "全视觉取得钢板表面缺陷视觉检测装置专利",
+      "url": "https://c.m.163.com/news/a/L9UL33J60519QIKK.html",
+      "date": "2026-10-24T08:15:19.910928",
+      "platform": "金融界",
+      "type": "news"
+    },
+    {
+      "name": "YOLO精准定位+云端大模型诊断：工业质检的协同范式",
+      "url": "https://cloud.tencent.com/developer/article/2665944",
+      "date": "2026-10-24T08:15:19.910928",
+      "platform": "腾讯云开发者社区",
+      "type": "tutorial"
+    },
+    {
+      "name": "中科慧远亮相WAIC2026：AI重构工业质检，发布L1-L4分级体系",
+      "url": "https://baijiahao.baidu.com/s?id=1871212725357181284&wfr=spider&for=pc",
+      "date": "2026-10-24T08:15:19.910928",
+      "platform": "雷锋网",
+      "type": "news"
+    },
+    {
+      "name": "首个轮胎AI质检智能体发布，缺陷检出率近100%",
+      "url": "https://m.lenovo.com.cn/wiki/article-48746.html",
+      "date": "2026-10-25T07:32:56.011927",
+      "platform": "联想",
+      "type": "news"
+    },
+    {
+      "name": "海康机器人全阵容登陆德国VISION 2026，2D/3D视觉与智能相机新品亮相",
+      "url": "https://www.chinaagv.com/news/detail/202610/37345.html",
+      "date": "2026-10-25T07:32:56.011927",
+      "platform": "海康机器人",
+      "type": "news"
+    },
+    {
+      "name": "国产大模型落地工业质检，机器视觉缺陷检出率突破99.7%",
+      "url": "https://news.sohu.com/a/1085576931_122955102",
+      "date": "2026-10-25T07:32:56.011927",
+      "platform": "搜狐",
+      "type": "news"
+    },
+    {
+      "name": "YOLO + 视觉大模型级联质检架构：误报率从25%压到3%",
+      "url": "https://xunsdai.blog.csdn.net/article/details/166467878",
+      "date": "2026-10-25T07:32:56.011927",
+      "platform": "CSDN",
+      "type": "tutorial"
+    },
+    {
+      "name": "具身智能大脑路线之争：世界模型、VLA与类脑架构的公司分布",
+      "url": "https://www.ithome.com/1/016/522.htm",
+      "date": "2026-10-25T07:32:56.011927",
+      "platform": "IT之家",
+      "type": "news"
+    },
+    {
+      "name": "具身智能VLA模型：数据配方与训练全阶段梳理",
+      "type": "news",
+      "platform": "CSDN",
+      "url": "https://damodev.csdn.net/6b16b1a2e5f4ca4eff969b5c.html",
+      "summary": "系统梳理VLA真机、示教、人类视频、仿真与VLM五类数据配方，以及预训练、SFT、DPO、RL、Sim2Real和在线适配的完整训练链路。",
+      "popularity": {
+        "views": 202,
+        "likes": 0,
+        "comments": 0
+      },
+      "usability": {
+        "difficulty": "easy",
+        "deployment": "simple",
+        "docs_quality": "medium",
+        "requires_coding": false
+      },
+      "practicality": {
+        "scope": "wide",
+        "scenarios": [
+          "VLA",
+          "视觉模型训练",
+          "机器人"
+        ],
+        "maturity": "stable"
+      },
+      "freshness": {
+        "publish_date": "2026-12-07T21:16:11"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "collected_on": "2026-12-08",
+      "filtered": false,
+      "total_score": 60.36,
+      "detail_scores": {
+        "popularity": 2.02,
+        "usability": 81.0,
+        "practicality": 78.0,
+        "freshness": 100
+      },
+      "selected_on": "2026-12-08",
+      "title_zh": "具身智能 VLA 模型：数据配方与训练全阶段梳理",
+      "summary_zh": "文章梳理 VLA 的真机轨迹、示教、人类视频、仿真和 VLM 五类数据，以及预训练、SFT、DPO、强化学习、Sim2Real 与在线适配的完整训练链路。"
+    },
+    {
+      "name": "OmAI正式发布面向物理AI的VLX-Decide决策模型，构建完整端侧通用大脑底座",
+      "type": "news",
+      "platform": "量子位",
+      "url": "https://www.qbitai.com/2026/12/515914.html",
+      "summary": "OmAI发布端侧多模态决策模型VLX-Decide，用直接打分把延迟从2000毫秒压到97毫秒，MADI基准85.9分登顶，27B与2B权重已开源。",
+      "popularity": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "simple",
+        "docs_quality": "medium",
+        "requires_coding": false
+      },
+      "practicality": {
+        "scope": "wide",
+        "scenarios": [
+          "机器人",
+          "视觉语言模型",
+          "端侧部署"
+        ],
+        "maturity": "stable"
+      },
+      "freshness": {
+        "publish_date": "2026-12-08T10:50:12"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "collected_on": "2026-12-08",
+      "filtered": false,
+      "total_score": 56.75,
+      "detail_scores": {
+        "popularity": 0.0,
+        "usability": 69.0,
+        "practicality": 78.0,
+        "freshness": 100
+      },
+      "selected_on": "2026-12-08",
+      "title_zh": "OmAI 发布端侧多模态决策模型 VLX-Decide",
+      "summary_zh": "VLX-Decide 采用直接打分机制把端侧决策延迟从 2000 毫秒以上降至 97 毫秒，在 MADI 基准获 85.9 分；27B 与 2B 版本已开源。"
+    },
+    {
+      "name": "大模型公司杀入，具身大脑的剧本变了",
+      "type": "news",
+      "platform": "36氪",
+      "url": "https://36kr.com/p/4102859468965378",
+      "summary": "文章梳理VLA、世界模型与通用多模态模型在机器人大脑层的路线之争，指出评测、接触仿真和自进化是落地三大缺口。",
+      "popularity": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "medium",
+        "docs_quality": "medium",
+        "requires_coding": false
+      },
+      "practicality": {
+        "scope": "wide",
+        "scenarios": [
+          "VLA",
+          "视觉感知",
+          "机器人"
+        ],
+        "maturity": "medium"
+      },
+      "freshness": {
+        "publish_date": "2026-12-08T08:49:00"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "collected_on": "2026-12-08",
+      "filtered": false,
+      "total_score": 52.25,
+      "detail_scores": {
+        "popularity": 0.0,
+        "usability": 60.0,
+        "practicality": 69.0,
+        "freshness": 100
+      },
+      "selected_on": "2026-12-08",
+      "title_zh": "大模型公司杀入，具身大脑的剧本变了",
+      "summary_zh": "文章比较 VLA、世界模型与通用多模态模型在机器人大脑层的路线，指出评测、接触仿真和自进化仍是规模化落地的关键缺口。"
+    },
+    {
+      "name": "DeepSeek、MiniMax、Kimi跑步入局，为何基模厂商全都盯上了机器人？",
+      "type": "news",
+      "platform": "36氪",
+      "url": "https://36kr.com/p/4099276800857734",
+      "summary": "通用多模态模型开始直接参与机器人动作生成；苹果HALO用30万小时仿真数据训练，360次真机任务成功率达91%，冲击VLA真机数据壁垒。",
+      "popularity": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "medium",
+        "docs_quality": "medium",
+        "requires_coding": false
+      },
+      "practicality": {
+        "scope": "wide",
+        "scenarios": [
+          "VLA",
+          "视觉语言模型",
+          "机器人训练"
+        ],
+        "maturity": "medium"
+      },
+      "freshness": {
+        "publish_date": "2026-12-07T09:17:00"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "collected_on": "2026-12-08",
+      "filtered": false,
+      "total_score": 52.25,
+      "detail_scores": {
+        "popularity": 0.0,
+        "usability": 60.0,
+        "practicality": 69.0,
+        "freshness": 100
+      },
+      "selected_on": "2026-12-08",
+      "title_zh": "DeepSeek、MiniMax、Kimi 入局，基模厂商为何盯上机器人？",
+      "summary_zh": "通用多模态模型开始直接参与机器人动作生成；苹果 HALO 用 30 万小时程序化仿真数据训练，在 360 次真机任务中取得 91% 成功率，冲击 VLA 数据壁垒。"
+    },
+    {
+      "name": "通用大模型开始操控机器人，专有模型还有必要吗？",
+      "type": "news",
+      "platform": "36氪",
+      "url": "https://36kr.com/p/4101890328123267",
+      "summary": "对比GPT-6 Astra与VLA模型π0.5在RoboLab-120的抓取表现：成功率74.8%对28.0%，但单次推理耗时相差约395倍。",
+      "popularity": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "medium",
+        "docs_quality": "medium",
+        "requires_coding": false
+      },
+      "practicality": {
+        "scope": "wide",
+        "scenarios": [
+          "VLA",
+          "机器人",
+          "视觉感知"
+        ],
+        "maturity": "medium"
+      },
+      "freshness": {
+        "publish_date": "2026-12-07T20:57:00"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "collected_on": "2026-12-08",
+      "filtered": false,
+      "total_score": 52.25,
+      "detail_scores": {
+        "popularity": 0.0,
+        "usability": 60.0,
+        "practicality": 69.0,
+        "freshness": 100
+      },
+      "selected_on": "2026-12-08",
+      "title_zh": "通用大模型开始操控机器人，专有模型还有必要吗？",
+      "summary_zh": "在 RoboLab-120 仿真测试中，Astra+Agentic Policy 达 74.8% 成功率、π0.5 仅 28.0%，但后者单次推理约快 395 倍，凸显通用模型与专用 VLA 的时延取舍。"
     }
   ],
-  "pending_items": []
+  "pending_items": [
+    {
+      "name": "每日 AI 研究简报 · 2026-12-06",
+      "type": "news",
+      "platform": "CSDN",
+      "url": "https://blog.csdn.net/debug_fan/article/details/171944277",
+      "summary": "简报收录谷歌X-Harness：47万次机器人实验、8大基准267任务，不改模型权重最高提升42.8个百分点，并给出VLM标2D点等7条法则。",
+      "popularity": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "simple",
+        "docs_quality": "medium",
+        "requires_coding": false
+      },
+      "practicality": {
+        "scope": "wide",
+        "scenarios": [
+          "VLA",
+          "视觉语言模型",
+          "机器人"
+        ],
+        "maturity": "medium"
+      },
+      "freshness": {
+        "publish_date": "2026-12-06T00:00:00"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "collected_on": "2026-12-08",
+      "filtered": false,
+      "total_score": 50.5,
+      "detail_scores": {
+        "popularity": 0.0,
+        "usability": 69.0,
+        "practicality": 69.0,
+        "freshness": 80
+      }
+    },
+    {
+      "name": "视频世界模型迁移出十指触觉能力！DexTacWAM拿下6项真机任务第一",
+      "type": "news",
+      "platform": "机器之心",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-07-3",
+      "summary": "研究把视频世界模型迁移到双手十指触觉建模，5:1触觉压缩后在单张RTX 4090上每动作块推理281.6毫秒，6项真机任务取得第一。",
+      "popularity": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0
+      },
+      "usability": {
+        "difficulty": "hard",
+        "deployment": "medium",
+        "docs_quality": "medium",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "机器人",
+          "触觉感知",
+          "世界模型"
+        ],
+        "maturity": "experimental"
+      },
+      "freshness": {
+        "publish_date": "2026-12-07T00:00:00"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "collected_on": "2026-12-08",
+      "filtered": false,
+      "total_score": 42.25,
+      "detail_scores": {
+        "popularity": 0.0,
+        "usability": 44.0,
+        "practicality": 45.0,
+        "freshness": 100
+      }
+    },
+    {
+      "name": "GPT-6 Astra挑战3D视觉最强方法！16项测试赢下15项",
+      "type": "news",
+      "platform": "机器之心",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-06-7",
+      "summary": "英伟达与高校提出Agentic Geometric Perception，让编程Agent按样本编写几何感知推理程序；16项基准设置中15项超过最强方法，光流误差降83%。",
+      "popularity": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0
+      },
+      "usability": {
+        "difficulty": "hard",
+        "deployment": "medium",
+        "docs_quality": "medium",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "wide",
+        "scenarios": [
+          "三维视觉",
+          "机器人",
+          "自动驾驶"
+        ],
+        "maturity": "experimental"
+      },
+      "freshness": {
+        "publish_date": "2026-12-06T00:00:00"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "collected_on": "2026-12-08",
+      "filtered": false,
+      "total_score": 42.0,
+      "detail_scores": {
+        "popularity": 0.0,
+        "usability": 44.0,
+        "practicality": 60.0,
+        "freshness": 80
+      }
+    }
+  ]
 }
