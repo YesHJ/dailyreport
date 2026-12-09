@@ -1,249 +1,6 @@
 {
   "selected_items": [
     {
-      "name": "火山引擎上线豆包实时音视频通话模型 SeedRealtime 1.0 API",
-      "type": "news",
-      "platform": "36氪",
-      "url": "https://m.163.com/dy/article/LC5P6HD905562DGT.html",
-      "summary": "据 36氪 消息，火山引擎正式上线豆包实时音视频通话模型 SeedRealtime 1.0 API：把声音、画面、时序与表达统一到同一个端到端模型，可在连续多模态信息流上实时交互，实现「边看、边听、边说」，适合视觉问答、远程巡检等实时视频理解场景。",
-      "popularity": {
-        "views": 3200,
-        "likes": 70,
-        "comments": 8
-      },
-      "usability": {
-        "difficulty": "easy",
-        "deployment": "cloud",
-        "docs_quality": "medium",
-        "requires_coding": false
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "实时视频理解",
-          "多模态API",
-          "视觉模型部署"
-        ],
-        "maturity": "stable"
-      },
-      "freshness": {
-        "publish_date": "2026-11-20T08:13:00"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "collected_on": "2026-11-20",
-      "filtered": false,
-      "total_score": 83.0,
-      "detail_scores": {
-        "popularity": 100,
-        "usability": 69.0,
-        "practicality": 63.0,
-        "freshness": 100
-      },
-      "selected_on": "2026-11-21",
-      "title_zh": "火山引擎上线豆包实时音视频通话模型 SeedRealtime 1.0 API",
-      "summary_zh": "据 36氪 消息，火山引擎正式上线豆包实时音视频通话模型 SeedRealtime 1.0 API，把声音、画面、时序与表达统一到同一个端到端模型，可在连续多模态信息流上实时交互，实现「边看、边听、边说」，适用于实时视频理解与视觉问答类场景。"
-    },
-    {
-      "name": "仅凭公寓内部照片画平面图，GPT-6.2 Astra 在 Blueprint-Bench 2 拿下第一",
-      "type": "news",
-      "platform": "新智元",
-      "url": "https://www.aiera.com.cn/asi-item.html?id=f49cbd6c",
-      "summary": "评测机构 Andon Labs 的 Blueprint-Bench 2 要求智能体只看在屋内拍摄的室内照片，推导出俯视平面图，考察三维空间理解。GPT-6.2 Astra 排名第一并超过人类基线，GPT-6.2 Sol 位列第三；OpenAI 总裁 Greg Brockman 发帖确认，但具体分数与人类基线数值尚未公布。",
-      "popularity": {
-        "views": 3900,
-        "likes": 88,
-        "comments": 9
-      },
-      "usability": {
-        "difficulty": "easy",
-        "deployment": "cloud",
-        "docs_quality": "medium",
-        "requires_coding": false
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "空间理解",
-          "三维推理",
-          "多模态评测基准"
-        ],
-        "maturity": "experimental"
-      },
-      "freshness": {
-        "publish_date": "2026-11-20T18:05:00"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "collected_on": "2026-11-20",
-      "filtered": false,
-      "total_score": 78.5,
-      "detail_scores": {
-        "popularity": 100,
-        "usability": 69.0,
-        "practicality": 45.0,
-        "freshness": 100
-      },
-      "selected_on": "2026-11-21",
-      "title_zh": "只看室内照片就能画平面图，GPT-6.2 Astra 登顶 Blueprint-Bench 2",
-      "summary_zh": "Andon Labs 的 Blueprint-Bench 2 要求智能体仅用屋内拍摄的室内照片推导出俯视平面图，考察三维空间理解。GPT-6.2 Astra 排名第一并超过人类基线，GPT-6.2 Sol 位列第三；OpenAI 总裁 Greg Brockman 发帖确认，但具体分数与人类基线数值尚未公布。"
-    },
-    {
-      "name": "GPT-6 掀了具身模型牌桌：通用大模型控机器人背后的视觉与3D轨迹数据缺口",
-      "type": "news",
-      "platform": "新智元",
-      "url": "https://m.163.com/dy/article/LC7AOOQ60511ABV6.html",
-      "summary": "新智元拆解 OpenAI 解散独立机器人团队一事：通用大模型已能直接操控机器人（Astra 仿真操作 74.8%、Fable 5.2 在 RoboDojo 自测 64.9%），但真正卡脖子的是从第一视角视频重建 3D 动作轨迹的数据管线——多路相机毫秒级对齐、毫米级手部姿态重建、跨本体关节换算，国内数据平台已把有效率做到 90% 以上并日吞吐上万小时。",
-      "popularity": {
-        "views": 4800,
-        "likes": 110,
-        "comments": 16
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "medium",
-        "docs_quality": "medium",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "large",
-        "scenarios": [
-          "具身智能",
-          "视觉数据管线",
-          "3D轨迹重建",
-          "VLA"
-        ],
-        "maturity": "emerging"
-      },
-      "freshness": {
-        "publish_date": "2026-11-20T22:39:00"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "collected_on": "2026-11-20",
-      "filtered": false,
-      "total_score": 77.0,
-      "detail_scores": {
-        "popularity": 100,
-        "usability": 60.0,
-        "practicality": 48.0,
-        "freshness": 100
-      },
-      "selected_on": "2026-11-21",
-      "title_zh": "GPT-6 掀了具身模型牌桌，缺口在视觉与 3D 轨迹数据",
-      "summary_zh": "新智元拆解 OpenAI 解散独立机器人团队：通用大模型已能直接操控机器人（Astra 仿真操作 74.8%、Fable 5.2 在 RoboDojo 自测 64.9%），真正卡脖子的是从第一视角视频重建 3D 动作轨迹的数据管线——多路相机毫秒级对齐、毫米级手部姿态重建、跨本体关节换算，国内数据平台已把有效率做到 90% 以上、日吞吐上万小时。"
-    },
-    {
-      "name": "昇腾算力训出双榜SOTA具身世界模型，华为云 CloudRobo-WM1.2 将开放权重与后训练代码",
-      "type": "news",
-      "platform": "量子位",
-      "url": "https://m.toutiao.com/article/7710155828661109248/",
-      "summary": "华为云发布昇腾原生具身世界模型 CloudRobo-WM1.2，采用 PPA（Perceive-Predict-Act）多模态世界表征与 DualAct 双路径动作架构，联合训练 RGB 视频、DINO 语义特征、深度与点云；在 RoboTwin 2.0、LIBERO-Pro 2.0 分别拿到 88.98%、81.73% 双榜第一，真机 5 种本体 13 项任务平均成功率高出第二名 23 个百分点，训练数据 2.75 万小时、20 个数据源、33 种本体，权重与推理/后训练代码计划 11 月 30 日开放。",
-      "popularity": {
-        "views": 6100,
-        "likes": 165,
-        "comments": 24
-      },
-      "usability": {
-        "difficulty": "hard",
-        "deployment": "medium",
-        "docs_quality": "medium",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "large",
-        "scenarios": [
-          "世界模型",
-          "具身智能",
-          "多模态感知",
-          "国产算力训练"
-        ],
-        "maturity": "stable"
-      },
-      "freshness": {
-        "publish_date": "2026-11-20T15:45:00"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "collected_on": "2026-11-20",
-      "filtered": false,
-      "total_score": 76.0,
-      "detail_scores": {
-        "popularity": 100,
-        "usability": 44.0,
-        "practicality": 60.0,
-        "freshness": 100
-      },
-      "selected_on": "2026-11-21",
-      "title_zh": "昇腾算力训出双榜 SOTA 具身世界模型 CloudRobo-WM1.2",
-      "summary_zh": "华为云发布昇腾原生具身世界模型 CloudRobo-WM1.2，用 PPA（Perceive-Predict-Act）多模态世界表征与 DualAct 双路径动作架构，联合训练 RGB 视频、DINO 语义特征、深度与点云；RoboTwin 2.0 拿到 88.98%、LIBERO-Pro 2.0 拿到 81.73% 均列第一，真机 5 种本体 13 项任务比第二名高 23 个百分点，训练数据 2.75 万小时、20 个数据源、33 种本体，权重与推理/后训练代码计划 11 月 30 日开放。"
-    },
-    {
-      "name": "全球首个原生3D动力学预测世界模型，RoboScience为机器人操作提供更精准的物体运动预测",
-      "type": "news",
-      "platform": "机器之心",
-      "url": "https://m.163.com/dy/article/LC6L3DE80511AQHO.html",
-      "summary": "RoboScience（机器科学）发布 WorldFlow，称是全球首个原生3D动力学预测世界模型：从多视角视觉观测出发预测物体在受力后的运动轨迹，训练覆盖17个数据源、144万样本，并推出 WorldFlowBench 评测，在 ADE/FDE 指标上领先，真机操作成功率从 11.1% 提升到 66.7%。",
-      "popularity": {
-        "views": 4200,
-        "likes": 96,
-        "comments": 12
-      },
-      "usability": {
-        "difficulty": "hard",
-        "deployment": "medium",
-        "docs_quality": "medium",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "世界模型",
-          "3D动力学预测",
-          "机器人操作",
-          "机器视觉"
-        ],
-        "maturity": "experimental"
-      },
-      "freshness": {
-        "publish_date": "2026-11-20T16:21:00"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "collected_on": "2026-11-20",
-      "filtered": false,
-      "total_score": 72.75,
-      "detail_scores": {
-        "popularity": 100,
-        "usability": 44.0,
-        "practicality": 47.0,
-        "freshness": 100
-      },
-      "selected_on": "2026-11-21",
-      "title_zh": "RoboScience 发布全球首个原生 3D 动力学预测世界模型 WorldFlow",
-      "summary_zh": "RoboScience（机器科学）推出 WorldFlow，宣称是全球首个原生 3D 动力学预测世界模型：从多视角视觉观测预测物体受力后的运动轨迹，训练覆盖 17 个数据源、144 万样本，并配套 WorldFlowBench 评测；ADE/FDE 指标领先，真机操作成功率从 11.1% 提升到 66.7%。"
-    },
-    {
       "name": "几乎跟播放一样快！苹果放出开放权重FastFrames，单卡每秒约28帧",
       "type": "news",
       "platform": "新智元",
@@ -1809,6 +1566,243 @@
       "selected_on": "2026-12-08",
       "title_zh": "通用大模型开始操控机器人，专有模型还有必要吗？",
       "summary_zh": "在 RoboLab-120 仿真测试中，Astra+Agentic Policy 达 74.8% 成功率、π0.5 仅 28.0%，但后者单次推理约快 395 倍，凸显通用模型与专用 VLA 的时延取舍。"
+    },
+    {
+      "name": "谷歌Nano Banana 3来了！反杀GPT，全球免费用",
+      "type": "news",
+      "platform": "新智元",
+      "url": "https://www.aiera.com.cn/asi-item.html?id=tg19de0f",
+      "summary": "谷歌 DeepMind 发布 Nano Banana 3 图像模型，支持一键拆分 3 至 6 层透明图层、像素级局部精修、可编辑 SVG、自然语言可控三维感知与 8K 放大，已接入 Gemini 及 Adobe、Figma 等工具。",
+      "popularity": {
+        "views": 2922,
+        "likes": 0,
+        "comments": 0
+      },
+      "usability": {
+        "difficulty": "easy",
+        "deployment": "simple",
+        "docs_quality": "medium",
+        "requires_coding": false
+      },
+      "practicality": {
+        "scope": "wide",
+        "scenarios": [
+          "图像编辑",
+          "视觉模型"
+        ],
+        "maturity": "stable"
+      },
+      "freshness": {
+        "publish_date": "2026-12-09T07:33:00"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "collected_on": "2026-12-09",
+      "filtered": false,
+      "total_score": 68.02,
+      "detail_scores": {
+        "popularity": 29.220000000000002,
+        "usability": 81.0,
+        "practicality": 76.0,
+        "freshness": 100
+      },
+      "selected_on": "2026-12-09",
+      "title_zh": "谷歌 Nano Banana 3 上线：拆图层、像素级精修与 8K 放大",
+      "summary_zh": "新一代图像模型支持一张图拆成 3 至 6 层独立透明 PNG，按 HEX 色号做局部换色，直出可编辑 SVG 并实时重算玻璃折射与投影；首次开放自然语言可控三维感知，最高 8K 放大，已接入 Gemini 与 Adobe、Figma 等设计工具。"
+    },
+    {
+      "name": "AI女主播活人感爆棚，这下真分不清了！最强国产实时视频模型开源",
+      "type": "news",
+      "platform": "新智元",
+      "url": "https://www.aiera.com.cn/asi-item.html?id=tgb1b4e6",
+      "summary": "生数科技开源 Vidu S3-Avatar 与 S3-Editing 实时视频双模型，基于 VLM 动作规划器与流式超分在消费级多卡上直出 1080P，StreamEval 四项第一，权重和代码全部开放。",
+      "popularity": {
+        "views": 3997,
+        "likes": 0,
+        "comments": 0
+      },
+      "usability": {
+        "difficulty": "easy",
+        "deployment": "medium",
+        "docs_quality": "medium",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "视频生成模型",
+          "实时视觉"
+        ],
+        "maturity": "experimental"
+      },
+      "freshness": {
+        "publish_date": "2026-12-08T21:06:00"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "collected_on": "2026-12-09",
+      "filtered": false,
+      "total_score": 60.74,
+      "detail_scores": {
+        "popularity": 39.97,
+        "usability": 72.0,
+        "practicality": 43.0,
+        "freshness": 100
+      },
+      "selected_on": "2026-12-09",
+      "title_zh": "生数科技开源 Vidu S3 实时视频双模型，消费级显卡直出 1080P",
+      "summary_zh": "Vidu S3-Avatar 与 S3-Editing 在 StreamEval 四项任务全部第一，用 VLM 动作规划器和状态机维持角色长程一致性，配合 Self-Replay Forcing 与单步流式超分实现 1080P 实时输出，权重、代码与技术报告均已公开。"
+    },
+    {
+      "name": "清华UniW(A)M：用MoE打通「世界模型」+「世界动作模型」",
+      "type": "news",
+      "platform": "新智元",
+      "url": "https://www.aiera.com.cn/asi-item.html?id=tge67c74",
+      "summary": "清华团队推出 UniW(A)M，用 MoE 与词元级路由把世界模型和四种世界动作模型统一到单一扩散 Transformer；叠衣服真机成功率 90%，三项任务平均 88.3%，强随机场景领先 π0.5 20.6 个百分点。",
+      "popularity": {
+        "views": 3870,
+        "likes": 0,
+        "comments": 0
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "medium",
+        "docs_quality": "medium",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "VLA",
+          "机器人视觉",
+          "世界模型"
+        ],
+        "maturity": "experimental"
+      },
+      "freshness": {
+        "publish_date": "2026-12-08T21:11:00"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "collected_on": "2026-12-09",
+      "filtered": false,
+      "total_score": 57.86,
+      "detail_scores": {
+        "popularity": 38.7,
+        "usability": 60.0,
+        "practicality": 45.0,
+        "freshness": 100
+      },
+      "selected_on": "2026-12-09",
+      "title_zh": "清华 UniW(A)M：用 MoE 统一世界模型与四种世界动作模型",
+      "summary_zh": "共享专家沉淀物理动态、词元级路由分工，使五种条件范式在同一扩散 Transformer 中互相促进；叠衣服真机成功率 90%，三项双臂任务平均 88.3%，强随机场景领先 π0.5 达 20.6 个百分点，可插拔路由实现无梯度适配。"
+    },
+    {
+      "name": "DeepSeek、MiniMax、Kimi跑步入局！为何基模厂商全都盯上了机器人？",
+      "type": "news",
+      "platform": "维科网",
+      "url": "https://znyj.ofweek.com/news/2026-12/ART-23013-8420-30715135.html",
+      "summary": "维科网分析通用大模型厂商密集布局具身智能：GPT-6 Astra 等模型凭视觉信息直接生成机器人动作，VLA 数据供给与泛化仍是卡点，合成数据与世界模型正改变训练数据配方。",
+      "popularity": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0
+      },
+      "usability": {
+        "difficulty": "easy",
+        "deployment": "simple",
+        "docs_quality": "medium",
+        "requires_coding": false
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "VLA",
+          "视觉语言模型",
+          "机器人视觉"
+        ],
+        "maturity": "medium"
+      },
+      "freshness": {
+        "publish_date": "2026-12-07T09:59:00"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "collected_on": "2026-12-09",
+      "filtered": false,
+      "total_score": 53.75,
+      "detail_scores": {
+        "popularity": 0.0,
+        "usability": 81.0,
+        "practicality": 54.0,
+        "freshness": 100
+      },
+      "selected_on": "2026-12-09",
+      "title_zh": "通用大模型扎堆机器人赛道，VLA 数据瓶颈仍待破解",
+      "summary_zh": "GPT-6 Astra 等通用模型已能凭视觉信息、机器人状态和控制接口直接生成动作，基模厂商正加速切入具身智能；但 VLA 的跨本体数据供给与泛化仍是卡点，合成数据和世界模型开始改变训练数据配方。"
+    },
+    {
+      "name": "阿里视频合体首作给我看爽了！HappyWan实测准SOTA，LibTV联合首发",
+      "type": "news",
+      "platform": "量子位",
+      "url": "https://www.qbitai.com/2026/12/515917.html",
+      "summary": "阿里 HappyHorse 与 Wan 团队合体推出视频生成模型 HappyWan，最长 45 秒直出、支持 70 个全模态参考，多角色镜头与广告生成实测接近 SOTA，刊例价 0.6 元每秒。",
+      "popularity": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0
+      },
+      "usability": {
+        "difficulty": "easy",
+        "deployment": "simple",
+        "docs_quality": "medium",
+        "requires_coding": false
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "视频生成模型",
+          "视觉模型应用"
+        ],
+        "maturity": "medium"
+      },
+      "freshness": {
+        "publish_date": "2026-12-08T10:51:50"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "collected_on": "2026-12-09",
+      "filtered": false,
+      "total_score": 53.25,
+      "detail_scores": {
+        "popularity": 0.0,
+        "usability": 81.0,
+        "practicality": 52.0,
+        "freshness": 100
+      },
+      "selected_on": "2026-12-09",
+      "title_zh": "阿里 HappyWan 实测：45 秒长视频与 70 个全模态参考",
+      "summary_zh": "阿里 HappyHorse 与 Wan 团队合并后首款视频模型支持 45 秒直出和最多 70 张图片、视频、音频参考，在多角色调度、复杂动作和品牌广告生成上接近 SOTA，刊例价 0.6 元每秒。"
     }
   ],
   "pending_items": [
@@ -1944,6 +1938,229 @@
         "popularity": 0.0,
         "usability": 44.0,
         "practicality": 60.0,
+        "freshness": 80
+      }
+    },
+    {
+      "name": "1万例未公开病例盲测第一！讯飞医疗影像大模型登顶哈佛ReXrank",
+      "type": "news",
+      "platform": "量子位",
+      "url": "https://www.qbitai.com/2026/12/515891.html",
+      "summary": "讯飞医疗影像大模型 XONE 在哈佛 ReXrank 胸片影像所见生成四个数据集均列第一，采用图像特征与临床推理对齐、跨模态训练和循证推理，已落地省级影像云的质控与报告生成。",
+      "popularity": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "medium",
+        "docs_quality": "medium",
+        "requires_coding": false
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "医学影像",
+          "视觉大模型"
+        ],
+        "maturity": "stable"
+      },
+      "freshness": {
+        "publish_date": "2026-12-08T09:01:02"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "collected_on": "2026-12-09",
+      "filtered": false,
+      "total_score": 50.25,
+      "detail_scores": {
+        "popularity": 0.0,
+        "usability": 60.0,
+        "practicality": 61.0,
+        "freshness": 100
+      }
+    },
+    {
+      "name": "复旦系物理AI公司极目天舒GEMTRIX获数千万元天使投资，纯视觉端侧大脑开辟规模化落地新路径",
+      "type": "news",
+      "platform": "36氪",
+      "url": "https://36kr.com/p/4103140252796417",
+      "summary": "复旦系极目天舒获数千万元天使轮，主推纯视觉端侧大脑：以单目摄像头为输入、双隐式共享表征，1.2 亿参数内核在 20W 以内端侧平台实时决策，感知硬件成本可降 60% 至 80%。",
+      "popularity": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "medium",
+        "docs_quality": "medium",
+        "requires_coding": false
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "机器视觉",
+          "机器人导航",
+          "端侧部署"
+        ],
+        "maturity": "medium"
+      },
+      "freshness": {
+        "publish_date": "2026-12-08T15:43:00"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "collected_on": "2026-12-09",
+      "filtered": false,
+      "total_score": 48.5,
+      "detail_scores": {
+        "popularity": 0.0,
+        "usability": 60.0,
+        "practicality": 54.0,
+        "freshness": 100
+      }
+    },
+    {
+      "name": "从looped到回环：脸谱心智发布回环模型基准LoopBench",
+      "type": "news",
+      "platform": "量子位",
+      "url": "https://www.qbitai.com/2026/12/515661.html",
+      "summary": "脸谱心智发布回环模型公开基准 LoopBench，统一回环模型命名与型号刻度，强制记录实际平均循环次数并做算力配平；首个大规模回环 DiT 视频生成模型 Dragon-1.0 即将发布。",
+      "popularity": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0
+      },
+      "usability": {
+        "difficulty": "easy",
+        "deployment": "simple",
+        "docs_quality": "medium",
+        "requires_coding": false
+      },
+      "practicality": {
+        "scope": "narrow",
+        "scenarios": [
+          "视频生成模型",
+          "模型评测"
+        ],
+        "maturity": "experimental"
+      },
+      "freshness": {
+        "publish_date": "2026-12-07T11:48:56"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "collected_on": "2026-12-09",
+      "filtered": false,
+      "total_score": 47.25,
+      "detail_scores": {
+        "popularity": 0.0,
+        "usability": 81.0,
+        "practicality": 28.0,
+        "freshness": 100
+      }
+    },
+    {
+      "name": "NeurIPS 2026 | 手机摄像头实时测心率，清华、微面科技等提出首个连续流式心跳状态空间模型 FacePhys",
+      "type": "news",
+      "platform": "机器之心",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-08-5",
+      "summary": "清华与微面科技提出连续流式心跳状态空间模型 FacePhys，用手机摄像头视频实时估计心率；状态空间对偶线性注意力配合时间归一化，在五个数据集上取得 SOTA，MMPD 心率误差降低 42.3%。",
+      "popularity": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "medium",
+        "docs_quality": "medium",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "视觉感知",
+          "视频理解",
+          "医疗影像"
+        ],
+        "maturity": "experimental"
+      },
+      "freshness": {
+        "publish_date": "2026-12-08T00:00:00"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "collected_on": "2026-12-09",
+      "filtered": false,
+      "total_score": 46.25,
+      "detail_scores": {
+        "popularity": 0.0,
+        "usability": 60.0,
+        "practicality": 45.0,
+        "freshness": 100
+      }
+    },
+    {
+      "name": "SLA：通过持续预训练扩展“空间-语言-动作”模型",
+      "type": "news",
+      "platform": "CSDN",
+      "url": "https://blog.csdn.net/yorkhunter/article/details/170817356",
+      "summary": "CSDN 博主解读 SLA 论文：以冻结 OmniVGGT 三维教师对齐 π₀.₅ 的视觉 token，将空间监督从后训练扩展到持续预训练；RoboTwin Clean2Random 成功率由 48.2% 提升至 72.3%。",
+      "popularity": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "medium",
+        "docs_quality": "medium",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "VLA",
+          "空间感知",
+          "机器人视觉"
+        ],
+        "maturity": "experimental"
+      },
+      "freshness": {
+        "publish_date": "2026-12-07T00:15:00"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "collected_on": "2026-12-09",
+      "filtered": false,
+      "total_score": 42.25,
+      "detail_scores": {
+        "popularity": 0.0,
+        "usability": 60.0,
+        "practicality": 45.0,
         "freshness": 80
       }
     }
