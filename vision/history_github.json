@@ -1,303 +1,6 @@
 {
   "selected_items": [
     {
-      "name": "shabreenyasmin446-a11y/uzhavan",
-      "type": "tool",
-      "platform": "GitHub",
-      "url": "https://github.com/shabreenyasmin446-a11y/uzhavan",
-      "summary": "Use this GitHub rUzhavan is a web-based crop assistance project with an image-based 目标检测 API built using FastAPI and YOLOv8 (语言: JavaScript)",
-      "popularity": {
-        "views": 25,
-        "likes": 25,
-        "comments": 0
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "simple",
-        "docs_quality": "excellent",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "目标检测"
-        ],
-        "maturity": "medium"
-      },
-      "freshness": {
-        "publish_date": "2026-11-07T10:52:40"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "metadata": {
-        "stars": 25,
-        "forks": 0,
-        "open_issues": 0,
-        "language": "JavaScript",
-        "license": "",
-        "topics": [],
-        "created_at": "2026-11-07T10:52:40Z",
-        "pushed_at": "2026-11-14T14:28:41Z"
-      },
-      "collected_on": "2026-11-15",
-      "filtered": false,
-      "total_score": 51.58,
-      "detail_scores": {
-        "popularity": 25.25,
-        "usability": 78.0,
-        "practicality": 50.0,
-        "freshness": 60
-      },
-      "title_zh": "uzhavan：基于 YOLOv8 + FastAPI 的农作物目标检测 Web 服务",
-      "summary_zh": "uzhavan 是网页版农作物辅助诊断项目，核心是基于图像的目标检测 API，用 YOLOv8 做推理、FastAPI 提供服务、JavaScript 实现前端，适合快速搭建检测类视觉原型，仓库 https://github.com/shabreenyasmin446-a11y/uzhavan。",
-      "selected_on": "2026-11-15"
-    },
-    {
-      "name": "nicklucenasantanalucenasant-maker/yapt-core",
-      "type": "tool",
-      "platform": "GitHub",
-      "url": "https://github.com/nicklucenasantanalucenasant-maker/yapt-core",
-      "summary": "YAPT 2026: Modern PyTorch 训练 框架 for Faster 深度学习 Workflows (语言: HTML) [标签: deep-learning, neptune-ai, pytorch, trainer]",
-      "popularity": {
-        "views": 53,
-        "likes": 53,
-        "comments": 0
-      },
-      "usability": {
-        "difficulty": "hard",
-        "deployment": "medium",
-        "docs_quality": "excellent",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "深度学习"
-        ],
-        "maturity": "medium"
-      },
-      "freshness": {
-        "publish_date": "2026-09-21T22:54:48"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "metadata": {
-        "stars": 53,
-        "forks": 0,
-        "open_issues": 0,
-        "language": "HTML",
-        "license": "",
-        "topics": [
-          "deep-learning",
-          "neptune-ai",
-          "pytorch",
-          "trainer"
-        ],
-        "created_at": "2026-09-21T22:54:48Z",
-        "pushed_at": "2026-11-15T13:32:26Z"
-      },
-      "collected_on": "2026-11-01",
-      "filtered": false,
-      "total_score": 45.81,
-      "detail_scores": {
-        "popularity": 53.53000000000001,
-        "usability": 53.0,
-        "practicality": 50.0,
-        "freshness": 20
-      },
-      "title_zh": "YAPT 2026：让深度学习流程更快的现代化 PyTorch 训练框架",
-      "summary_zh": "YAPT 2026 是轻量化的 PyTorch trainer 框架，集成 neptune-ai 实验跟踪，目标是压缩训练脚本样板、加快深度学习实验迭代节奏，最近一次推送 2026-11-15，仓库 https://github.com/nicklucenasantanalucenasant-maker/yapt-core。",
-      "selected_on": "2026-11-15"
-    },
-    {
-      "name": "llada60/3DHarnessBench",
-      "type": "tool",
-      "platform": "GitHub",
-      "url": "https://github.com/llada60/3DHarnessBench",
-      "summary": "三维HarnessBench: Probing Agentic 三维-to-Code Capabilities of Frontier 视觉语言模型s (语言: Python)",
-      "popularity": {
-        "views": 25,
-        "likes": 25,
-        "comments": 0
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "medium",
-        "docs_quality": "medium",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "视觉语言模型",
-          "三维视觉"
-        ],
-        "maturity": "medium"
-      },
-      "freshness": {
-        "publish_date": "2026-09-03T09:26:46"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "metadata": {
-        "stars": 25,
-        "forks": 0,
-        "open_issues": 0,
-        "language": "Python",
-        "license": "apache-2.0",
-        "topics": [],
-        "created_at": "2026-09-03T09:26:46Z",
-        "pushed_at": "2026-10-28T16:17:09Z"
-      },
-      "collected_on": "2026-11-01",
-      "filtered": false,
-      "total_score": 39.58,
-      "detail_scores": {
-        "popularity": 25.25,
-        "usability": 60.0,
-        "practicality": 52.0,
-        "freshness": 20
-      },
-      "title_zh": "3DHarnessBench：评测前沿视觉语言模型的三维到代码能力",
-      "summary_zh": "3DHarnessBench（三维 HarnessBench）用于探测前沿视觉语言模型的 3D-to-Code 智能体能力，提供评测 harness 与基准数据，Python 实现、Apache-2.0 许可，仓库 https://github.com/llada60/3DHarnessBench。",
-      "selected_on": "2026-11-15"
-    },
-    {
-      "name": "MicroKeen/Mklink-AI-Probe",
-      "type": "tool",
-      "platform": "GitHub",
-      "url": "https://github.com/MicroKeen/Mklink-AI-Probe",
-      "summary": "MKLink AI Probe is an all-in-one embedded debugging CLI for Cortex-M microcontrollers. It bridges the MKLink/MicroLink 硬件 probe with AI agents (Claude, OpenAI) to enable natural-language driven fir...",
-      "popularity": {
-        "views": 15,
-        "likes": 15,
-        "comments": 3
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "simple",
-        "docs_quality": "medium",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "工业检测",
-          "工业视觉"
-        ],
-        "maturity": "medium"
-      },
-      "freshness": {
-        "publish_date": "2026-08-31T01:49:31"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "metadata": {
-        "stars": 15,
-        "forks": 3,
-        "open_issues": 2,
-        "language": "Python",
-        "license": "mit",
-        "topics": [],
-        "created_at": "2026-08-31T01:49:31Z",
-        "pushed_at": "2026-10-30T17:06:15Z"
-      },
-      "collected_on": "2026-10-30",
-      "filtered": false,
-      "total_score": 43.3,
-      "detail_scores": {
-        "popularity": 30.15,
-        "usability": 69.0,
-        "practicality": 52.0,
-        "freshness": 20
-      },
-      "_source": "pending",
-      "title_zh": "MKLink-AI-Probe：面向 Cortex-M 单片机的 AI 驱动嵌入式调试 CLI",
-      "summary_zh": "MKLink AI Probe 是一体化嵌入式调试命令行工具，把 MKLink/MicroLink 硬件调试探针桥接给 Claude、OpenAI 等智能体，用自然语言完成固件烧录、日志读取与故障定位，Python + MIT 许可；属于硬件调试工具，与机器视觉直接关联较弱，仓库 https://github.com/MicroKeen/Mklink-AI-Probe。",
-      "selected_on": "2026-11-15"
-    },
-    {
-      "name": "GehaoZhang6/Grounded-Action-Model",
-      "type": "tool",
-      "platform": "GitHub",
-      "url": "https://github.com/GehaoZhang6/Grounded-Action-Model",
-      "summary": "Grounded Action 模型: 三维 Grounding as a Foundation for 机器人 (语言: Python) [标签: 3d-grounding, foundation-models, manipulation, robot-learning, robotics]",
-      "popularity": {
-        "views": 55,
-        "likes": 55,
-        "comments": 2
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "medium",
-        "docs_quality": "excellent",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "视觉语言模型",
-          "三维视觉",
-          "机器人视觉"
-        ],
-        "maturity": "medium"
-      },
-      "freshness": {
-        "publish_date": "2026-09-22T02:56:39"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "metadata": {
-        "stars": 55,
-        "forks": 2,
-        "open_issues": 1,
-        "language": "Python",
-        "license": "mit",
-        "topics": [
-          "3d-grounding",
-          "foundation-models",
-          "manipulation",
-          "robot-learning",
-          "robotics",
-          "vision-language-action"
-        ],
-        "created_at": "2026-09-22T02:56:39Z",
-        "pushed_at": "2026-11-05T03:59:38Z"
-      },
-      "filtered": false,
-      "total_score": 54.41,
-      "detail_scores": {
-        "popularity": 65.55,
-        "usability": 69.0,
-        "practicality": 54.0,
-        "freshness": 20
-      },
-      "collected_on": "2026-11-05",
-      "selected_on": "2026-11-16",
-      "title_zh": "Grounded Action Model：以三维 Grounding 为基座的机器人动作模型",
-      "summary_zh": "GitHub 自述为「三维 Grounding as a Foundation for 机器人」，把 3D grounding（物体与部位的空间定位）作为机器人动作模型的中间基座，再衔接操作策略，用于降低纯视觉开环动作预测的空间歧义。标签覆盖 vision-language-action、manipulation、robot-learning、foundation-models；Python 实现、MIT 许可，55 star，2026-09-22 创建、2026-11-05 最近推送。"
-    },
-    {
       "name": "bingaochen/Astra-on-RoboMME",
       "type": "tool",
       "platform": "GitHub",
@@ -2726,6 +2429,328 @@
       "selected_on": "2026-12-08",
       "title_zh": "InSync：用强化学习对齐机器人 System 2 规划与 System 1 执行",
       "summary_zh": "InSync 用世界状态验证器惩罚规划与执行不一致，在 EB-ALFRED 上以 Qwen3.5-4B 取得 83.7% 成功率、规划不一致率 2.18，并支持冻结 π0.5 与 Cosmos3 作为底层策略。"
+    },
+    {
+      "name": "kyutai-labs/reki",
+      "type": "tool",
+      "platform": "GitHub",
+      "url": "https://github.com/kyutai-labs/reki",
+      "summary": "REKI: a 2.4B 视觉-语言-动作 模型 pretrained on public data only, with a memory of its recent past at negligible cost. (语言: Python)",
+      "collected_on": "2026-12-08",
+      "popularity": {
+        "views": 55,
+        "likes": 55,
+        "comments": 9
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "medium",
+        "docs_quality": "medium",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "视觉语言模型"
+        ],
+        "maturity": "medium"
+      },
+      "freshness": {
+        "publish_date": "2026-10-15T16:18:44"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "metadata": {
+        "stars": 55,
+        "forks": 9,
+        "open_issues": 7,
+        "language": "Python",
+        "license": "mit",
+        "topics": [],
+        "created_at": "2026-10-15T16:18:44Z",
+        "pushed_at": "2026-11-26T11:38:12Z"
+      },
+      "filtered": false,
+      "total_score": 61.5,
+      "detail_scores": {
+        "popularity": 100,
+        "usability": 60.0,
+        "practicality": 50.0,
+        "freshness": 20
+      },
+      "selected_on": "2026-12-09",
+      "title_zh": "REKI：2.4B 开源视觉-语言-动作模型，带低成本近期记忆",
+      "summary_zh": "Kyutai 开源的 2.4B VLA 模型仅用公开数据预训练；通过 32 个 register token 为动作专家保存近期观测记忆，在 LIBERO-Plus 达 90.4%、RoboTwin Clean2Rand 达 65.8%，单块 H100 预测一个动作块约 21.8 毫秒，权重与训练、评测、部署脚本均已放出。"
+    },
+    {
+      "name": "frontier-ai-next/ESpaDa",
+      "type": "tool",
+      "platform": "GitHub",
+      "url": "https://github.com/frontier-ai-next/ESpaDa",
+      "summary": "Egocentric image 标注 流水线 and VLM-to-VLA transfer experiments. (语言: Python) [标签: computer-vision, egocentric-vision, embodied-ai, image-annotation, physical-ai]",
+      "collected_on": "2026-12-08",
+      "popularity": {
+        "views": 40,
+        "likes": 40,
+        "comments": 0
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "medium",
+        "docs_quality": "excellent",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "视觉语言模型",
+          "视觉-语言-动作",
+          "机器人视觉"
+        ],
+        "maturity": "medium"
+      },
+      "freshness": {
+        "publish_date": "2026-12-04T11:33:42"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "metadata": {
+        "stars": 40,
+        "forks": 0,
+        "open_issues": 0,
+        "language": "Python",
+        "license": "apache-2.0",
+        "topics": [
+          "computer-vision",
+          "egocentric-vision",
+          "embodied-ai",
+          "image-annotation",
+          "physical-ai",
+          "robotics",
+          "spatial-reasoning",
+          "vision-language-action",
+          "vision-language-model",
+          "visual-question-answering"
+        ],
+        "created_at": "2026-12-04T11:33:42Z",
+        "pushed_at": "2026-12-04T12:00:50Z"
+      },
+      "filtered": false,
+      "total_score": 58.87,
+      "detail_scores": {
+        "popularity": 40.4,
+        "usability": 69.0,
+        "practicality": 54.0,
+        "freshness": 80
+      },
+      "selected_on": "2026-12-09",
+      "title_zh": "ESpaDa：从第一视角视频抽取空间标注，贯通 VLM 到 VLA 迁移",
+      "summary_zh": "把互联网视频中的单帧 RGB 图像转为目标框、指向点、描述和视觉问答数据，附带 VLM 复核与 LoRA 微调笔记本，用 SmolVLM2 标注数据训练 SmolVLA 动作专家，并在 LIBERO 任务上对比策略效果。"
+    },
+    {
+      "name": "Blue0w/VLA-Step-by-Step",
+      "type": "tool",
+      "platform": "GitHub",
+      "url": "https://github.com/Blue0w/VLA-Step-by-Step",
+      "summary": "🤖 从零手搭自己的 VLA（视觉-语言-动作）模型！面向非 AI 专业人士的具身智能动手教程：图解原理 + 模块化 PyTorch 代码 + 免费 Colab CPU 实验，最终在 LIBERO 仿真中完成红杯语言条件抓取与闭环评估。| Build your own 视觉-语言-动作 (VLA) 模型 from scratch! Beginner-friendly embodied AI t...",
+      "collected_on": "2026-12-08",
+      "popularity": {
+        "views": 20,
+        "likes": 20,
+        "comments": 2
+      },
+      "usability": {
+        "difficulty": "easy",
+        "deployment": "medium",
+        "docs_quality": "excellent",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "视觉-语言-动作",
+          "视觉语言模型",
+          "机器人视觉"
+        ],
+        "maturity": "medium"
+      },
+      "freshness": {
+        "publish_date": "2026-11-16T14:17:47"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "metadata": {
+        "stars": 20,
+        "forks": 2,
+        "open_issues": 0,
+        "language": "Python",
+        "license": "mit",
+        "topics": [
+          "ai",
+          "embodied-ai",
+          "libero",
+          "mujoco",
+          "pytorch",
+          "robotics",
+          "tutorial",
+          "vision-language-action",
+          "vla"
+        ],
+        "created_at": "2026-11-16T14:17:47Z",
+        "pushed_at": "2026-12-04T06:25:50Z"
+      },
+      "filtered": false,
+      "total_score": 54.81,
+      "detail_scores": {
+        "popularity": 30.2,
+        "usability": 81.0,
+        "practicality": 54.0,
+        "freshness": 60
+      },
+      "selected_on": "2026-12-09",
+      "title_zh": "VLA-Step-by-Step：从零手搭视觉-语言-动作模型的中文动手教程",
+      "summary_zh": "面向非 AI 专业人士的具身智能教程，已完成前 7 章：视觉编码、语言编码、三模态注意力和动作头均可在免费 Colab CPU 上跑通，最终目标是在 LIBERO 仿真里完成红杯的左右指令抓取与闭环评估。"
+    },
+    {
+      "name": "sirwinstontea/MOTIQ",
+      "type": "tool",
+      "platform": "GitHub",
+      "url": "https://github.com/sirwinstontea/MOTIQ",
+      "summary": "An intelligent robot control system that turns natural language commands and 视频 demonstrations into executable, reusable robot skills. Powered by Grok Voice and vision, it enables robots to underst...",
+      "collected_on": "2026-12-08",
+      "popularity": {
+        "views": 26,
+        "likes": 26,
+        "comments": 4
+      },
+      "usability": {
+        "difficulty": "easy",
+        "deployment": "simple",
+        "docs_quality": "excellent",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "多模态",
+          "机器人视觉",
+          "视频理解"
+        ],
+        "maturity": "medium"
+      },
+      "freshness": {
+        "publish_date": "2026-11-04T09:12:52"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "metadata": {
+        "stars": 26,
+        "forks": 4,
+        "open_issues": 0,
+        "language": "Python",
+        "license": "",
+        "topics": [
+          "computer-vision",
+          "embodied-ai",
+          "grok",
+          "grok-api",
+          "multimodal-ai",
+          "robot-learning",
+          "robotics"
+        ],
+        "created_at": "2026-11-04T09:12:52Z",
+        "pushed_at": "2026-12-07T16:56:34Z"
+      },
+      "filtered": false,
+      "total_score": 53.88,
+      "detail_scores": {
+        "popularity": 46.25999999999999,
+        "usability": 90.0,
+        "practicality": 54.0,
+        "freshness": 20
+      },
+      "selected_on": "2026-12-09",
+      "title_zh": "MOTIQ：语音或视频示范生成可复用机器人技能",
+      "summary_zh": "把自然语言指令或一段示教视频转成可复用技能 JSON，YOLO 与 ByteTrack 提供目标检测和手眼视觉校验，先在 RoboDK/URSim 中仿真，经人工确认后才驱动实体机械臂，并带多层安全约束。"
+    },
+    {
+      "name": "mvp-ai-lab/SpatialArena",
+      "type": "tool",
+      "platform": "GitHub",
+      "url": "https://github.com/mvp-ai-lab/SpatialArena",
+      "summary": "SpatialArena is an open arena for geometric 基础模型s: monocular depth networks, feed-forward 三维/4D reconstruction 模型s, and vision–language 模型s that predict geometry. (语言: Python) [标签: 3d, 3dvision, co...",
+      "collected_on": "2026-12-08",
+      "popularity": {
+        "views": 30,
+        "likes": 30,
+        "comments": 0
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "medium",
+        "docs_quality": "excellent",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "视觉语言模型",
+          "三维视觉",
+          "深度估计"
+        ],
+        "maturity": "medium"
+      },
+      "freshness": {
+        "publish_date": "2026-11-17T16:02:04"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "metadata": {
+        "stars": 30,
+        "forks": 0,
+        "open_issues": 1,
+        "language": "Python",
+        "license": "other",
+        "topics": [
+          "3d",
+          "3dvision",
+          "computer-vision",
+          "vlm"
+        ],
+        "created_at": "2026-11-17T16:02:04Z",
+        "pushed_at": "2026-12-02T10:46:16Z"
+      },
+      "filtered": false,
+      "total_score": 51.84,
+      "detail_scores": {
+        "popularity": 30.299999999999997,
+        "usability": 69.0,
+        "practicality": 54.0,
+        "freshness": 60
+      },
+      "selected_on": "2026-12-09",
+      "title_zh": "SpatialArena：几何基础模型的统一评测场",
+      "summary_zh": "面向单目深度、视频深度、前馈 3D/4D 重建和视觉语言几何预测的开放基准：统一数据、指标与对齐规则，覆盖 5 类任务、23 个公开数据集加自采数据、约 42 万张图像，已评测 52 个模型并提供排行榜。"
     }
   ],
   "pending_items": [
@@ -2857,193 +2882,11 @@
       }
     },
     {
-      "name": "kyutai-labs/reki",
+      "name": "LVultimatefun/DDBR",
       "type": "tool",
       "platform": "GitHub",
-      "url": "https://github.com/kyutai-labs/reki",
-      "summary": "REKI: a 2.4B 视觉-语言-动作 模型 pretrained on public data only, with a memory of its recent past at negligible cost. (语言: Python)",
-      "collected_on": "2026-12-08",
-      "popularity": {
-        "views": 54,
-        "likes": 54,
-        "comments": 9
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "medium",
-        "docs_quality": "medium",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "视觉语言模型"
-        ],
-        "maturity": "medium"
-      },
-      "freshness": {
-        "publish_date": "2026-10-15T16:18:44"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "metadata": {
-        "stars": 54,
-        "forks": 9,
-        "open_issues": 6,
-        "language": "Python",
-        "license": "mit",
-        "topics": [],
-        "created_at": "2026-10-15T16:18:44Z",
-        "pushed_at": "2026-11-26T11:38:12Z"
-      },
-      "filtered": false,
-      "total_score": 61.36,
-      "detail_scores": {
-        "popularity": 99.54,
-        "usability": 60.0,
-        "practicality": 50.0,
-        "freshness": 20
-      }
-    },
-    {
-      "name": "frontier-ai-next/ESpaDa",
-      "type": "tool",
-      "platform": "GitHub",
-      "url": "https://github.com/frontier-ai-next/ESpaDa",
-      "summary": "Egocentric image 标注 流水线 and VLM-to-VLA transfer experiments. (语言: Python) [标签: computer-vision, egocentric-vision, embodied-ai, image-annotation, physical-ai]",
-      "collected_on": "2026-12-08",
-      "popularity": {
-        "views": 40,
-        "likes": 40,
-        "comments": 0
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "medium",
-        "docs_quality": "excellent",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "视觉语言模型",
-          "视觉-语言-动作",
-          "机器人视觉"
-        ],
-        "maturity": "medium"
-      },
-      "freshness": {
-        "publish_date": "2026-12-04T11:33:42"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "metadata": {
-        "stars": 40,
-        "forks": 0,
-        "open_issues": 0,
-        "language": "Python",
-        "license": "apache-2.0",
-        "topics": [
-          "computer-vision",
-          "egocentric-vision",
-          "embodied-ai",
-          "image-annotation",
-          "physical-ai",
-          "robotics",
-          "spatial-reasoning",
-          "vision-language-action",
-          "vision-language-model",
-          "visual-question-answering"
-        ],
-        "created_at": "2026-12-04T11:33:42Z",
-        "pushed_at": "2026-12-04T12:00:50Z"
-      },
-      "filtered": false,
-      "total_score": 58.87,
-      "detail_scores": {
-        "popularity": 40.4,
-        "usability": 69.0,
-        "practicality": 54.0,
-        "freshness": 80
-      }
-    },
-    {
-      "name": "sirwinstontea/MOTIQ",
-      "type": "tool",
-      "platform": "GitHub",
-      "url": "https://github.com/sirwinstontea/MOTIQ",
-      "summary": "An intelligent robot control system that turns natural language commands and 视频 demonstrations into executable, reusable robot skills. Powered by Grok Voice and vision, it enables robots to underst...",
-      "collected_on": "2026-12-08",
-      "popularity": {
-        "views": 25,
-        "likes": 25,
-        "comments": 4
-      },
-      "usability": {
-        "difficulty": "easy",
-        "deployment": "simple",
-        "docs_quality": "excellent",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "多模态",
-          "机器人视觉",
-          "视频理解"
-        ],
-        "maturity": "medium"
-      },
-      "freshness": {
-        "publish_date": "2026-11-04T09:12:52"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "metadata": {
-        "stars": 25,
-        "forks": 4,
-        "open_issues": 0,
-        "language": "Python",
-        "license": "",
-        "topics": [
-          "computer-vision",
-          "embodied-ai",
-          "grok",
-          "grok-api",
-          "multimodal-ai",
-          "robot-learning",
-          "robotics"
-        ],
-        "created_at": "2026-11-04T09:12:52Z",
-        "pushed_at": "2026-12-07T16:56:34Z"
-      },
-      "filtered": false,
-      "total_score": 53.58,
-      "detail_scores": {
-        "popularity": 45.25,
-        "usability": 90.0,
-        "practicality": 54.0,
-        "freshness": 20
-      }
-    },
-    {
-      "name": "Blue0w/VLA-Step-by-Step",
-      "type": "tool",
-      "platform": "GitHub",
-      "url": "https://github.com/Blue0w/VLA-Step-by-Step",
-      "summary": "🤖 从零手搭自己的 VLA（视觉-语言-动作）模型！面向非 AI 专业人士的具身智能动手教程：图解原理 + 模块化 PyTorch 代码 + 免费 Colab CPU 实验，最终在 LIBERO 仿真中完成红杯语言条件抓取与闭环评估。| Build your own 视觉-语言-动作 (VLA) 模型 from scratch! Beginner-friendly embodied AI t...",
+      "url": "https://github.com/LVultimatefun/DDBR",
+      "summary": "Open-source VLM trajectory QC, splice-safe curation, BAFT 2D 跟踪, and bilingual NLE Studio for LeRobot / VLA 机器人 & egocentric hand 数据集s. (语言: Python) [标签: aloha, computer-vision, data-annotation, da...",
       "collected_on": "2026-12-08",
       "popularity": {
         "views": 18,
@@ -3051,7 +2894,7 @@
         "comments": 1
       },
       "usability": {
-        "difficulty": "easy",
+        "difficulty": "medium",
         "deployment": "medium",
         "docs_quality": "excellent",
         "requires_coding": true
@@ -3059,14 +2902,14 @@
       "practicality": {
         "scope": "medium",
         "scenarios": [
-          "视觉-语言-动作",
           "视觉语言模型",
-          "机器人视觉"
+          "视觉-语言-动作",
+          "目标跟踪"
         ],
         "maturity": "medium"
       },
       "freshness": {
-        "publish_date": "2026-11-16T14:17:47"
+        "publish_date": "2026-11-23T04:01:39"
       },
       "pricing": {
         "has_paid_features": false
@@ -3079,40 +2922,96 @@
         "forks": 1,
         "open_issues": 0,
         "language": "Python",
-        "license": "mit",
+        "license": "apache-2.0",
         "topics": [
-          "ai",
+          "aloha",
+          "computer-vision",
+          "data-annotation",
+          "dataset-curation",
+          "egocentric-video",
           "embodied-ai",
-          "libero",
-          "mujoco",
-          "pytorch",
+          "imitation-learning",
+          "lerobot",
+          "open-source",
           "robotics",
-          "tutorial",
-          "vision-language-action",
-          "vla"
+          "vla",
+          "vlm"
         ],
-        "created_at": "2026-11-16T14:17:47Z",
-        "pushed_at": "2026-12-04T06:25:50Z"
+        "created_at": "2026-11-23T04:01:39Z",
+        "pushed_at": "2026-12-02T07:35:46Z"
       },
       "filtered": false,
-      "total_score": 52.7,
+      "total_score": 49.7,
       "detail_scores": {
         "popularity": 23.18,
-        "usability": 81.0,
+        "usability": 69.0,
         "practicality": 54.0,
         "freshness": 60
       }
     },
     {
-      "name": "mvp-ai-lab/SpatialArena",
+      "name": "Arafat-shuvo/Deep-Learning-with-PyTorch",
       "type": "tool",
       "platform": "GitHub",
-      "url": "https://github.com/mvp-ai-lab/SpatialArena",
-      "summary": "SpatialArena is an open arena for geometric 基础模型s: monocular depth networks, feed-forward 三维/4D reconstruction 模型s, and vision–language 模型s that predict geometry. (语言: Python) [标签: 3d, 3dvision, co...",
+      "url": "https://github.com/Arafat-shuvo/Deep-Learning-with-PyTorch",
+      "summary": "PyTorch: A comprehensive learning 框架 for mastering 深度学习, neural networks, 计算机视觉, and modern AI architectures through hands-on implementations, practical projects, and research-oriented experiments....",
       "collected_on": "2026-12-08",
       "popularity": {
-        "views": 30,
-        "likes": 30,
+        "views": 21,
+        "likes": 21,
+        "comments": 10
+      },
+      "usability": {
+        "difficulty": "hard",
+        "deployment": "medium",
+        "docs_quality": "medium",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "深度学习"
+        ],
+        "maturity": "medium"
+      },
+      "freshness": {
+        "publish_date": "2026-11-03T19:10:49"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "metadata": {
+        "stars": 21,
+        "forks": 10,
+        "open_issues": 12,
+        "language": "Python",
+        "license": "mit",
+        "topics": [],
+        "created_at": "2026-11-03T19:10:49Z",
+        "pushed_at": "2026-12-05T07:14:11Z"
+      },
+      "filtered": false,
+      "total_score": 48.86,
+      "detail_scores": {
+        "popularity": 71.21000000000001,
+        "usability": 44.0,
+        "practicality": 50.0,
+        "freshness": 20
+      }
+    },
+    {
+      "name": "Iron-LYK/Awesome-Embodied-Memory",
+      "type": "tool",
+      "platform": "GitHub",
+      "url": "https://github.com/Iron-LYK/Awesome-Embodied-Memory",
+      "summary": "A curated collection of Embodied memory research for WAM, VLA, and agentic 机器人 — with papers, code, and an interactive website.",
+      "collected_on": "2026-12-08",
+      "popularity": {
+        "views": 24,
+        "likes": 24,
         "comments": 0
       },
       "usability": {
@@ -3124,14 +3023,13 @@
       "practicality": {
         "scope": "medium",
         "scenarios": [
-          "视觉语言模型",
-          "三维视觉",
-          "深度估计"
+          "视觉-语言-动作",
+          "机器人视觉"
         ],
         "maturity": "medium"
       },
       "freshness": {
-        "publish_date": "2026-11-17T16:02:04"
+        "publish_date": "2026-11-07T13:44:54"
       },
       "pricing": {
         "has_paid_features": false
@@ -3140,27 +3038,75 @@
         "blocked_in_china": false
       },
       "metadata": {
-        "stars": 30,
+        "stars": 24,
         "forks": 0,
-        "open_issues": 1,
-        "language": "Python",
+        "open_issues": 0,
+        "language": "",
         "license": "other",
-        "topics": [
-          "3d",
-          "3dvision",
-          "computer-vision",
-          "vlm"
-        ],
-        "created_at": "2026-11-17T16:02:04Z",
-        "pushed_at": "2026-12-02T10:46:16Z"
+        "topics": [],
+        "created_at": "2026-11-07T13:44:54Z",
+        "pushed_at": "2026-12-06T03:11:45Z"
       },
       "filtered": false,
-      "total_score": 51.84,
+      "total_score": 41.52,
       "detail_scores": {
-        "popularity": 30.299999999999997,
+        "popularity": 24.240000000000002,
         "usability": 69.0,
-        "practicality": 54.0,
-        "freshness": 60
+        "practicality": 52.0,
+        "freshness": 20
+      }
+    },
+    {
+      "name": "jiayun-xiong/deep-learning-notes",
+      "type": "tool",
+      "platform": "GitHub",
+      "url": "https://github.com/jiayun-xiong/deep-learning-notes",
+      "summary": "深度学习学习笔记 (语言: Jupyter Notebook)",
+      "collected_on": "2026-12-08",
+      "popularity": {
+        "views": 24,
+        "likes": 24,
+        "comments": 0
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "medium",
+        "docs_quality": "poor",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "机器视觉应用"
+        ],
+        "maturity": "medium"
+      },
+      "freshness": {
+        "publish_date": "2026-11-03T10:52:58"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "metadata": {
+        "stars": 24,
+        "forks": 0,
+        "open_issues": 0,
+        "language": "Jupyter Notebook",
+        "license": "",
+        "topics": [],
+        "created_at": "2026-11-03T10:52:58Z",
+        "pushed_at": "2026-11-24T08:49:01Z"
+      },
+      "filtered": false,
+      "total_score": 35.77,
+      "detail_scores": {
+        "popularity": 24.240000000000002,
+        "usability": 48.0,
+        "practicality": 50.0,
+        "freshness": 20
       }
     },
     {
@@ -3293,74 +3239,6 @@
       }
     },
     {
-      "name": "LVultimatefun/DDBR",
-      "type": "tool",
-      "platform": "GitHub",
-      "url": "https://github.com/LVultimatefun/DDBR",
-      "summary": "Open-source VLM trajectory QC, splice-safe curation, BAFT 2D 跟踪, and bilingual NLE Studio for LeRobot / VLA 机器人 & egocentric hand 数据集s. (语言: Python) [标签: aloha, computer-vision, data-annotation, da...",
-      "collected_on": "2026-12-08",
-      "popularity": {
-        "views": 18,
-        "likes": 18,
-        "comments": 1
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "medium",
-        "docs_quality": "excellent",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "视觉语言模型",
-          "视觉-语言-动作",
-          "目标跟踪"
-        ],
-        "maturity": "medium"
-      },
-      "freshness": {
-        "publish_date": "2026-11-23T04:01:39"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "metadata": {
-        "stars": 18,
-        "forks": 1,
-        "open_issues": 0,
-        "language": "Python",
-        "license": "apache-2.0",
-        "topics": [
-          "aloha",
-          "computer-vision",
-          "data-annotation",
-          "dataset-curation",
-          "egocentric-video",
-          "embodied-ai",
-          "imitation-learning",
-          "lerobot",
-          "open-source",
-          "robotics",
-          "vla",
-          "vlm"
-        ],
-        "created_at": "2026-11-23T04:01:39Z",
-        "pushed_at": "2026-12-02T07:35:46Z"
-      },
-      "filtered": false,
-      "total_score": 49.7,
-      "detail_scores": {
-        "popularity": 23.18,
-        "usability": 69.0,
-        "practicality": 54.0,
-        "freshness": 60
-      }
-    },
-    {
       "name": "shamanneo/prospace",
       "type": "tool",
       "platform": "GitHub",
@@ -3418,59 +3296,6 @@
         "usability": 69.0,
         "practicality": 50.0,
         "freshness": 60
-      }
-    },
-    {
-      "name": "Arafat-shuvo/Deep-Learning-with-PyTorch",
-      "type": "tool",
-      "platform": "GitHub",
-      "url": "https://github.com/Arafat-shuvo/Deep-Learning-with-PyTorch",
-      "summary": "PyTorch: A comprehensive learning 框架 for mastering 深度学习, neural networks, 计算机视觉, and modern AI architectures through hands-on implementations, practical projects, and research-oriented experiments....",
-      "collected_on": "2026-12-08",
-      "popularity": {
-        "views": 21,
-        "likes": 21,
-        "comments": 10
-      },
-      "usability": {
-        "difficulty": "hard",
-        "deployment": "medium",
-        "docs_quality": "medium",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "深度学习"
-        ],
-        "maturity": "medium"
-      },
-      "freshness": {
-        "publish_date": "2026-11-03T19:10:49"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "metadata": {
-        "stars": 21,
-        "forks": 10,
-        "open_issues": 12,
-        "language": "Python",
-        "license": "mit",
-        "topics": [],
-        "created_at": "2026-11-03T19:10:49Z",
-        "pushed_at": "2026-12-05T07:14:11Z"
-      },
-      "filtered": false,
-      "total_score": 48.86,
-      "detail_scores": {
-        "popularity": 71.21000000000001,
-        "usability": 44.0,
-        "practicality": 50.0,
-        "freshness": 20
       }
     },
     {
@@ -3537,113 +3362,6 @@
         "usability": 69.0,
         "practicality": 50.0,
         "freshness": 60
-      }
-    },
-    {
-      "name": "Iron-LYK/Awesome-Embodied-Memory",
-      "type": "tool",
-      "platform": "GitHub",
-      "url": "https://github.com/Iron-LYK/Awesome-Embodied-Memory",
-      "summary": "A curated collection of Embodied memory research for WAM, VLA, and agentic 机器人 — with papers, code, and an interactive website.",
-      "collected_on": "2026-12-08",
-      "popularity": {
-        "views": 24,
-        "likes": 24,
-        "comments": 0
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "medium",
-        "docs_quality": "excellent",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "视觉-语言-动作",
-          "机器人视觉"
-        ],
-        "maturity": "medium"
-      },
-      "freshness": {
-        "publish_date": "2026-11-07T13:44:54"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "metadata": {
-        "stars": 24,
-        "forks": 0,
-        "open_issues": 0,
-        "language": "",
-        "license": "other",
-        "topics": [],
-        "created_at": "2026-11-07T13:44:54Z",
-        "pushed_at": "2026-12-06T03:11:45Z"
-      },
-      "filtered": false,
-      "total_score": 41.52,
-      "detail_scores": {
-        "popularity": 24.240000000000002,
-        "usability": 69.0,
-        "practicality": 52.0,
-        "freshness": 20
-      }
-    },
-    {
-      "name": "jiayun-xiong/deep-learning-notes",
-      "type": "tool",
-      "platform": "GitHub",
-      "url": "https://github.com/jiayun-xiong/deep-learning-notes",
-      "summary": "深度学习学习笔记 (语言: Jupyter Notebook)",
-      "collected_on": "2026-12-08",
-      "popularity": {
-        "views": 24,
-        "likes": 24,
-        "comments": 0
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "medium",
-        "docs_quality": "poor",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "机器视觉应用"
-        ],
-        "maturity": "medium"
-      },
-      "freshness": {
-        "publish_date": "2026-11-03T10:52:58"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "metadata": {
-        "stars": 24,
-        "forks": 0,
-        "open_issues": 0,
-        "language": "Jupyter Notebook",
-        "license": "",
-        "topics": [],
-        "created_at": "2026-11-03T10:52:58Z",
-        "pushed_at": "2026-11-24T08:49:01Z"
-      },
-      "filtered": false,
-      "total_score": 35.77,
-      "detail_scores": {
-        "popularity": 24.240000000000002,
-        "usability": 48.0,
-        "practicality": 50.0,
-        "freshness": 20
       }
     }
   ]
