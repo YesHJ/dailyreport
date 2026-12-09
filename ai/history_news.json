@@ -1,248 +1,6 @@
 {
   "selected_items": [
     {
-      "name": "DeepSeek Super-agent 是什么：双层架构拆解与部署要点",
-      "type": "技术解读",
-      "platform": "CSDN",
-      "url": "https://blog.csdn.net/aidoudoulong/article/details/169731044",
-      "summary": "面向工程师解读 Super-agent 的 Router/Worker 双层设计、事件直通与异步 ReAct 执行流，并给出本地部署依赖、显存与并发要求、常见踩坑点，适合想把原型跑起来或借鉴架构的团队。",
-      "popularity": {
-        "views": 18000,
-        "likes": 410,
-        "comments": 96
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "medium",
-        "docs_quality": "excellent",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "Agent 底座落地部署",
-          "多会话并发调度设计",
-          "框架架构评审对照",
-          "内部技术分享素材"
-        ],
-        "maturity": "medium"
-      },
-      "freshness": {
-        "publish_date": "2026-11-01T11:20:00"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "filtered": false,
-      "total_score": 73.25,
-      "detail_scores": {
-        "popularity": 100,
-        "usability": 69.0,
-        "practicality": 56.0,
-        "freshness": 60
-      },
-      "collected_on": "2026-11-01",
-      "_source": "pending",
-      "title_zh": "DeepSeek Super-agent 是什么：双层架构拆解与部署要点",
-      "summary_zh": "面向工程师讲清 Super-agent 的 Router/Worker 双层设计、事件直通与异步 ReAct 执行流，并给出本地部署依赖、显存与并发要求、常见踩坑点，适合要跑通原型或借鉴架构的团队。",
-      "selected_on": "2026-11-20"
-    },
-    {
-      "name": "告别「服务器繁忙」与长对话限制，几招让你继续畅用 DeepSeek",
-      "type": "news",
-      "platform": "36氪",
-      "url": "https://www.36kr.com/p/4077987624981382",
-      "summary": "DeepSeek 高峰期限流与长对话截断问题突出，文章梳理网页版、App、API 与开源权重本地部署等可用路径，并给出控制上下文长度、复用会话缓存等绕过限制的实操建议。",
-      "popularity": {
-        "views": 0,
-        "likes": 0,
-        "comments": 0
-      },
-      "usability": {
-        "difficulty": "easy",
-        "deployment": "simple",
-        "docs_quality": "excellent",
-        "requires_coding": false
-      },
-      "practicality": {
-        "scope": "wide",
-        "scenarios": [
-          "大模型可用性",
-          "长上下文优化",
-          "本地部署备选"
-        ],
-        "maturity": "stable"
-      },
-      "freshness": {
-        "publish_date": "2026-11-20T20:23:00"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "collected_on": "2026-11-21",
-      "filtered": false,
-      "total_score": 62.0,
-      "detail_scores": {
-        "popularity": 0.0,
-        "usability": 90.0,
-        "practicality": 78.0,
-        "freshness": 100
-      },
-      "title_zh": "告别「服务器繁忙」与长对话限制，几招让你继续畅用 DeepSeek",
-      "summary_zh": "DeepSeek 高峰期限流与长对话截断问题突出，文章梳理网页版、App、API 与开源权重本地部署等可用路径，并给出控制上下文长度、复用会话缓存等绕过限制的实操建议。",
-      "selected_on": "2026-11-21"
-    },
-    {
-      "name": "GitHub 日榜趋势速报 | 2026-11-20",
-      "type": "news",
-      "platform": "掘金",
-      "url": "https://juejin.cn/post/7709812277021655078",
-      "summary": "梳理当日 GitHub Trending 前 20 项目，多为 AI 编程与智能体工具，如 Claude-BugHunter、superpowers、firecrawl 等，附星数增幅与用途简介。",
-      "popularity": {
-        "views": 0,
-        "likes": 0,
-        "comments": 0
-      },
-      "usability": {
-        "difficulty": "easy",
-        "deployment": "simple",
-        "docs_quality": "medium",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "wide",
-        "scenarios": [
-          "开源工具发现",
-          "AI 编程",
-          "智能体项目跟踪"
-        ],
-        "maturity": "stable"
-      },
-      "freshness": {
-        "publish_date": "2026-11-20"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "collected_on": "2026-11-21",
-      "filtered": false,
-      "total_score": 59.75,
-      "detail_scores": {
-        "popularity": 0.0,
-        "usability": 81.0,
-        "practicality": 78.0,
-        "freshness": 100
-      },
-      "title_zh": "GitHub 日榜趋势速报 | 2026-11-20",
-      "summary_zh": "梳理当日 GitHub Trending 前 20 项目，多为 AI 编程与智能体工具，如 Claude-BugHunter、superpowers、firecrawl 等，附星数增幅与用途简介。",
-      "selected_on": "2026-11-21"
-    },
-    {
-      "name": "GPT-6.2 Astra 和 Sol 双发：智能体考榜涨 5.2 分，成本降到三分之一",
-      "type": "news",
-      "platform": "量子位",
-      "url": "https://www.qbitai.com/2026-11-510707.html",
-      "summary": "OpenAI 被曝推出 GPT-6.2 Astra 与 Sol：智能体考试涨 5.2 分、成本降至约三分之一，FrontierCode 2.0 达 44.2%，Astra API 降价 20%。",
-      "popularity": {
-        "views": 0,
-        "likes": 0,
-        "comments": 0
-      },
-      "usability": {
-        "difficulty": "easy",
-        "deployment": "simple",
-        "docs_quality": "excellent",
-        "requires_coding": false
-      },
-      "practicality": {
-        "scope": "wide",
-        "scenarios": [
-          "通用大模型调用",
-          "编码智能体",
-          "推理成本优化"
-        ],
-        "maturity": "stable"
-      },
-      "freshness": {
-        "publish_date": "2026-11-18T08:49:14"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "collected_on": "2026-11-21",
-      "filtered": false,
-      "total_score": 58.0,
-      "detail_scores": {
-        "popularity": 0.0,
-        "usability": 90.0,
-        "practicality": 78.0,
-        "freshness": 80
-      },
-      "title_zh": "GPT-6.2 Astra 和 Sol 双发：智能体考榜涨 5.2 分，成本降到三分之一",
-      "summary_zh": "OpenAI 被曝推出 GPT-6.2 Astra 与 Sol：智能体考试涨 5.2 分、成本降至约三分之一，FrontierCode 2.0 达 44.2%，Astra API 降价 20%。",
-      "selected_on": "2026-11-21"
-    },
-    {
-      "name": "双系统决策+双层自进化，Agnes 让 Agent 效率最高提速 14 倍，成本骤降至 1/27",
-      "type": "news",
-      "platform": "量子位",
-      "url": "https://www.qbitai.com/2026-11-511582.html",
-      "summary": "Agnes 开源 Agent 框架 Agnes Harness（Apache-2.0），双系统决策加双层自进化，决策提速最高 14.3 倍、成本降至 1/27，支持插件与 MCP，云 API 即可跑。",
-      "popularity": {
-        "views": 0,
-        "likes": 0,
-        "comments": 0
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "simple",
-        "docs_quality": "excellent",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "wide",
-        "scenarios": [
-          "智能体运行时",
-          "自进化 Agent",
-          "MCP 工具编排"
-        ],
-        "maturity": "medium"
-      },
-      "freshness": {
-        "publish_date": "2026-11-20T13:24:11"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "collected_on": "2026-11-21",
-      "filtered": false,
-      "total_score": 56.75,
-      "detail_scores": {
-        "popularity": 0.0,
-        "usability": 78.0,
-        "practicality": 69.0,
-        "freshness": 100
-      },
-      "title_zh": "双系统决策+双层自进化，Agnes 让 Agent 效率最高提速 14 倍，成本骤降至 1/27",
-      "summary_zh": "Agnes 开源 Agent 框架 Agnes Harness（Apache-2.0），双系统决策加双层自进化，决策提速最高 14.3 倍、成本降至 1/27，支持插件与 MCP，云 API 即可跑。",
-      "selected_on": "2026-11-21"
-    },
-    {
       "name": "每日极客日报 · 2026 年 11 月 20 日",
       "type": "news",
       "platform": "CSDN",
@@ -2403,6 +2161,238 @@
       "title_zh": "MiniMax 开源 MFlashKV：长上下文 KV Cache 存储成本降 99.4%",
       "summary_zh": "MFlashKV 把 KV Cache 从昂贵 HBM 迁移到共享 SSD 池，配合 M4 的 MSA2 稀疏注意力提前两层预取，768 并发下单 Token 中位耗时 14.2ms 与全 HBM 持平，高并发吞吐反超，并已完成昇腾 950DT 适配。",
       "selected_on": "2026-12-09"
+    },
+    {
+      "name": "信通院公布全球大模型评测结果，前十席位中仅MiniMax M4来自国内",
+      "type": "news",
+      "platform": "量子位",
+      "url": "https://www.qbitai.com/2026/12/516148.html",
+      "summary": "中国信通院发布12月方升基准测试，30余个模型与智能体经132次评估；Claude Fable 5.2居首，MiniMax M4为唯一进入前十的国产模型，代码能力分化明显。",
+      "popularity": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0
+      },
+      "usability": {
+        "difficulty": "easy",
+        "deployment": "simple",
+        "docs_quality": "medium",
+        "requires_coding": false
+      },
+      "practicality": {
+        "scope": "wide",
+        "scenarios": [
+          "大模型评测",
+          "选型参考"
+        ],
+        "maturity": "stable"
+      },
+      "freshness": {
+        "publish_date": "2026-12-09T17:03:07"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "filtered": false,
+      "total_score": 59.25,
+      "detail_scores": {
+        "popularity": 0.0,
+        "usability": 81.0,
+        "practicality": 76.0,
+        "freshness": 100
+      },
+      "selected_on": "2026-12-10",
+      "title_zh": "信通院 12 月大模型评测：MiniMax M4 是前十唯一国产模型",
+      "summary_zh": "中国信通院发布 12 月“方升”基准测试结果，对 30 余个大模型与智能体做了 132 次评估：Claude Fable 5.2 综合第一，GPT-6.2 Astra 次之，MiniMax M4 位列第十且是唯一进入前十的国产模型，代码能力分化明显。原文：https://www.qbitai.com/2026/12/516148.html。"
+    },
+    {
+      "name": "12个月，人类“烧掉”3130万亿Token",
+      "type": "news",
+      "platform": "36氪",
+      "url": "https://36kr.com/p/4104465125771016",
+      "summary": "OpenRouter年度报告显示：智能体已贡献79%的Token，开源模型占78%调用量但闭源拿走近四分之三支出，每百万Token均价一年下降84%，企业平均使用4.6个模型。",
+      "popularity": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0
+      },
+      "usability": {
+        "difficulty": "easy",
+        "deployment": "simple",
+        "docs_quality": "medium",
+        "requires_coding": false
+      },
+      "practicality": {
+        "scope": "wide",
+        "scenarios": [
+          "大模型生态",
+          "成本与选型"
+        ],
+        "maturity": "stable"
+      },
+      "freshness": {
+        "publish_date": "2026-12-09T12:03:00"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "filtered": false,
+      "total_score": 59.25,
+      "detail_scores": {
+        "popularity": 0.0,
+        "usability": 81.0,
+        "practicality": 76.0,
+        "freshness": 100
+      },
+      "selected_on": "2026-12-10",
+      "title_zh": "OpenRouter 年度报告：智能体贡献 79% Token，开源模型占 78% 调用量",
+      "summary_zh": "OpenRouter《State of AI, 2026》显示一年处理 3130 万亿 Token，智能体 API Key 贡献 79% 调用，开源模型占 78% Token 但闭源仍拿走近四分之三支出，每百万 Token 均价下降 84%，企业平均使用 4.6 个模型。原文：https://36kr.com/p/4104465125771016。"
+    },
+    {
+      "name": "你的Agent可能没那么高效！MiniMax科学揭开Harness三大隐形成本",
+      "type": "news",
+      "platform": "机器之心",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-09-16",
+      "summary": "MiniMax发布53页技术报告，用Token、注意力、杠杆三层效率模型量化Harness开销；工具搜索延迟加载、前缀冻结、程序化工具调用等机制可降本三成以上。",
+      "popularity": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "simple",
+        "docs_quality": "excellent",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "wide",
+        "scenarios": [
+          "Agent运行时",
+          "成本优化",
+          "评测"
+        ],
+        "maturity": "experimental"
+      },
+      "freshness": {
+        "publish_date": "2026-12-09T00:00:00"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "filtered": false,
+      "total_score": 54.5,
+      "detail_scores": {
+        "popularity": 0.0,
+        "usability": 78.0,
+        "practicality": 60.0,
+        "freshness": 100
+      },
+      "selected_on": "2026-12-10",
+      "title_zh": "MiniMax 技术报告：Harness 三层效率模型揭示智能体隐形成本",
+      "summary_zh": "MiniMax 发布 53 页技术报告，以 Token 效率、注意力效率、杠杆效率量化 Agent Harness 成本：工具搜索延迟加载、前缀冻结、程序化工具调用、异步压缩等机制显著降低 Token 消耗且提升通过率。原文：https://www.jiqizhixin.com/articles/2026-12-09-16。"
+    },
+    {
+      "name": "DeepSeek Harness 的一条消息之旅：了解消息生命周期背后的故事",
+      "type": "news",
+      "platform": "掘金",
+      "url": "https://juejin.cn/post/7717128076677398570",
+      "summary": "源码级拆解DeepSeek Harness消息生命周期：只追加日志与surface视图解耦、双队列处理插话与追问、压缩只改视图、三笔账闭环与崩溃补尾，提升Agent可恢复性。",
+      "popularity": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0
+      },
+      "usability": {
+        "difficulty": "hard",
+        "deployment": "simple",
+        "docs_quality": "excellent",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "wide",
+        "scenarios": [
+          "Agent运行时",
+          "工程架构"
+        ],
+        "maturity": "stable"
+      },
+      "freshness": {
+        "publish_date": "2026-12-09T00:00:00"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "filtered": false,
+      "total_score": 54.5,
+      "detail_scores": {
+        "popularity": 0.0,
+        "usability": 62.0,
+        "practicality": 76.0,
+        "freshness": 100
+      },
+      "selected_on": "2026-12-10",
+      "title_zh": "DeepSeek Harness 消息生命周期：日志与视图解耦的工程实践",
+      "summary_zh": "源码拆解 DeepSeek Harness 的八阶段消息流程：只追加事件日志与 surface 视图分离、双队列处理插话与追问、压缩只改视图、工具调用三笔账闭环与崩溃补尾，保证异常路径下的可恢复与可审计。原文：https://juejin.cn/post/7717128076677398570。"
+    },
+    {
+      "name": "AgentCore 现已推出代理质量优化功能，目前处于预览阶段",
+      "type": "news",
+      "platform": "InfoQ",
+      "url": "https://www.infoq.cn/article/ruCp5dFRECoLSTqSI3d9",
+      "summary": "Amazon Bedrock AgentCore新增从生产轨迹生成提示与工具描述建议、离线批次评估和在线A/B测试的闭环，用置信区间与p值验证智能体配置改动效果。",
+      "popularity": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "medium",
+        "docs_quality": "excellent",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "wide",
+        "scenarios": [
+          "Agent评测",
+          "MLOps",
+          "A/B测试"
+        ],
+        "maturity": "experimental"
+      },
+      "freshness": {
+        "publish_date": "2026-12-09T00:00:00"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "filtered": false,
+      "total_score": 52.25,
+      "detail_scores": {
+        "popularity": 0.0,
+        "usability": 69.0,
+        "practicality": 60.0,
+        "freshness": 100
+      },
+      "selected_on": "2026-12-10",
+      "title_zh": "AgentCore 上线代理质量优化预览：轨迹生成建议 + 批次评估 + A/B 测试",
+      "summary_zh": "Amazon Bedrock AgentCore 新增“观察—评估—改进”闭环：基于生产轨迹与评估结果生成系统提示/工具描述优化建议，用离线批次评估查回归、在线 A/B 测试给出置信区间与显著性。原文：https://www.infoq.cn/article/ruCp5dFRECoLSTqSI3d9。"
     }
   ],
   "pending_items": [
@@ -6118,6 +6108,179 @@
         "usability": 44.0,
         "practicality": 61.0,
         "freshness": 80
+      }
+    },
+    {
+      "name": "DeepSeek 与 Codex 两条路线深度解析",
+      "type": "news",
+      "platform": "掘金",
+      "url": "https://juejin.cn/post/7716753843429998635",
+      "summary": "对比Codex-Harness产品化黑盒路线与DeepSeek-Harness微内核插件化路线，指出模型决定能力上限、Harness决定能否达到上限，并给出选型与工程实践建议。",
+      "popularity": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "simple",
+        "docs_quality": "medium",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "wide",
+        "scenarios": [
+          "Agent框架",
+          "技术选型"
+        ],
+        "maturity": "stable"
+      },
+      "freshness": {
+        "publish_date": "2026-12-08T00:00:00"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "filtered": false,
+      "total_score": 52.25,
+      "detail_scores": {
+        "popularity": 0.0,
+        "usability": 69.0,
+        "practicality": 76.0,
+        "freshness": 80
+      }
+    },
+    {
+      "name": "Cloudflare 面向 AI 智能体开源 Kitesurf 浏览器引擎",
+      "type": "news",
+      "platform": "InfoQ",
+      "url": "https://www.infoq.cn/article/X9zGk2th5TVrLs90qAMN",
+      "summary": "Kitesurf以Apache 2.0开源，基于Rust/WASM运行于Workers，兼容CDP，用Blitz/Stylo/Boa替代Chromium以降低CPU与内存占用；暂不支持视频、WebGL与长会话。",
+      "popularity": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "medium",
+        "docs_quality": "excellent",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "Agent工具",
+          "浏览器自动化"
+        ],
+        "maturity": "experimental"
+      },
+      "freshness": {
+        "publish_date": "2026-12-09T00:00:00"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "filtered": false,
+      "total_score": 48.0,
+      "detail_scores": {
+        "popularity": 0.0,
+        "usability": 69.0,
+        "practicality": 43.0,
+        "freshness": 100
+      }
+    },
+    {
+      "name": "DeepSeek Harness 的这 10 个神级插件，用的真爽！",
+      "type": "news",
+      "platform": "掘金",
+      "url": "https://juejin.cn/post/7716614268880535593",
+      "summary": "实测推荐10个DeepSeek Harness开源插件，覆盖终端客户端、侧栏工作台、提示词模板、计划批注、上下文分析、手机接续、IM机器人与插件市场等场景。",
+      "popularity": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0
+      },
+      "usability": {
+        "difficulty": "easy",
+        "deployment": "simple",
+        "docs_quality": "medium",
+        "requires_coding": false
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "Agent工具",
+          "插件生态"
+        ],
+        "maturity": "experimental"
+      },
+      "freshness": {
+        "publish_date": "2026-12-08T00:00:00"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "filtered": false,
+      "total_score": 47.0,
+      "detail_scores": {
+        "popularity": 0.0,
+        "usability": 81.0,
+        "practicality": 43.0,
+        "freshness": 80
+      }
+    },
+    {
+      "name": "长程机器人智能体新基准RoboEscape：让大模型操控机器人逃密室，最强的也只逃出18.8%",
+      "type": "news",
+      "platform": "机器之心",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651079314&idx=3&sn=4957744bfe273206f7b4e1cff505009b",
+      "summary": "复旦、清华与美团开源RoboEscape：符号规划器证明有解、参考控制器在Isaac Sim跑通；11模型560局实测，多房间最高逃脱率仅18.8%，论文代码数据均开放。",
+      "popularity": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0
+      },
+      "usability": {
+        "difficulty": "hard",
+        "deployment": "simple",
+        "docs_quality": "excellent",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "智能体评测",
+          "具身智能",
+          "长程任务"
+        ],
+        "maturity": "experimental"
+      },
+      "freshness": {
+        "publish_date": "2026-12-09T00:00:00"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "filtered": false,
+      "total_score": 46.75,
+      "detail_scores": {
+        "popularity": 0.0,
+        "usability": 62.0,
+        "practicality": 45.0,
+        "freshness": 100
       }
     }
   ]
