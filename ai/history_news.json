@@ -1,246 +1,6 @@
 {
   "selected_items": [
     {
-      "name": "Claude Code新模式来了，不换模型，Token消耗最高砍掉77%",
-      "type": "news",
-      "platform": "36氪",
-      "url": "https://www.36kr.com/p/4075148096066440",
-      "summary": "Claude Code推出新模式，无需更换模型、仅靠上下文管理与工具调用优化即可将Token消耗最高降低77%，为AI编程成本控制提供可复制的工程思路。",
-      "popularity": {
-        "views": 0,
-        "likes": 0,
-        "comments": 0
-      },
-      "usability": {
-        "difficulty": "easy",
-        "deployment": "simple",
-        "docs_quality": "medium",
-        "requires_coding": false
-      },
-      "practicality": {
-        "scope": "wide",
-        "scenarios": [
-          "AI编程",
-          "Agent",
-          "成本优化"
-        ],
-        "maturity": "stable"
-      },
-      "freshness": {
-        "publish_date": "2026-11-18T21:07:00+08:00"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "filtered": false,
-      "total_score": 49.75,
-      "detail_scores": {
-        "popularity": 0.0,
-        "usability": 81.0,
-        "practicality": 78.0,
-        "freshness": 50
-      },
-      "title_zh": "36氪：Claude Code 新模式不换模型，Token 消耗最高降 77%",
-      "summary_zh": "Claude Code 新模式无需更换模型，仅靠上下文管理与工具调用优化即可将 Token 消耗最高降低 77%，为 AI 编程成本控制提供可复制的工程思路。",
-      "selected_on": "2026-11-19",
-      "collected_on": "2026-11-18"
-    },
-    {
-      "name": "实战工具：用开源 Agent Skill last30days 把近 30 天多源讨论收成带出处的综述",
-      "type": "news",
-      "platform": "CSDN",
-      "url": "https://blog.csdn.net/mtl1994/article/details/171038377",
-      "summary": "last30days 是 mvanhorn 开源的研究型 Agent Skill：在多个平台并行检索某一话题近 30 天的讨论，按点赞、投票等真实互动排序，输出带出处的证据简报而非二次改写综述。文章拆解其检索、排序与规划流程，说明无宿主大模型密钥时会退到确定性规划（headless/cron 回退），并给出接入与使用限制。",
-      "popularity": {
-        "views": 343,
-        "likes": 0,
-        "comments": 0
-      },
-      "usability": {
-        "difficulty": "easy",
-        "deployment": "simple",
-        "docs_quality": "medium",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "narrow",
-        "scenarios": [
-          "AI Agent",
-          "信息检索",
-          "技能插件"
-        ],
-        "maturity": "experimental"
-      },
-      "freshness": {
-        "publish_date": "2026-11-19T13:30:06"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "collected_on": "2026-11-20",
-      "filtered": false,
-      "total_score": 48.78,
-      "detail_scores": {
-        "popularity": 3.43,
-        "usability": 81.0,
-        "practicality": 30.0,
-        "freshness": 100
-      },
-      "title_zh": "开源 Agent Skill last30days：把近 30 天多源讨论汇总成带出处的综述",
-      "summary_zh": "mvanhorn 开源的 last30days 是研究型 Agent Skill：并行检索多个平台近 30 天的相关讨论，按点赞、投票等真实互动排序，输出逐条可溯源的证据简报而不是二次改写综述。文章拆解它的检索、排序与规划流程，说明缺少宿主大模型密钥时会退化为确定性规划（headless、cron 场景），并给出接入方式与使用限制。",
-      "selected_on": "2026-11-20"
-    },
-    {
-      "name": "范式发布 Phai-A1/Phai-M1：国产算力全链路训练，单张3090可跑的语言模型",
-      "type": "news",
-      "platform": "量子位",
-      "url": "https://www.qbitai.com/2026/11/511071.html",
-      "summary": "范式智能首次公开自研双模型：通用语言模型 Phai-A1 主打代码与智能助手场景，官方称同质量下响应比同级快 8-10 倍、单张 RTX 3090 可运行、原生百万级上下文，SWE-Bench 系列成绩超同量级选手；视频模型 Phai-M1 面向真人影视，约 3 分钟生成 15 秒 720P 音画同步视频。两者全链路在华为昇腾卡上训练，近期将在 Hugging Face、ModelScope 开放权重。",
-      "popularity": {
-        "views": 0,
-        "likes": 0,
-        "comments": 0
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "simple",
-        "docs_quality": "medium",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "大模型",
-          "代码生成",
-          "视频生成"
-        ],
-        "maturity": "experimental"
-      },
-      "freshness": {
-        "publish_date": "2026-11-19T11:01:45"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "collected_on": "2026-11-20",
-      "filtered": false,
-      "total_score": 48.5,
-      "detail_scores": {
-        "popularity": 0.0,
-        "usability": 69.0,
-        "practicality": 45.0,
-        "freshness": 100
-      },
-      "title_zh": "范式发布 Phai-A1 / Phai-M1：国产算力全链路训练，单张 3090 可跑的模型",
-      "summary_zh": "范式智能首次公开两款自研模型：通用语言模型 Phai-A1 主打代码与智能助手场景，官方称同质量下响应比同级快 8—10 倍、单张 RTX 3090 可运行、原生百万级上下文，SWE-Bench 系列成绩超过同量级选手；视频模型 Phai-M1 面向真人影视，约 3 分钟生成 15 秒 720P 音画同步视频。两者全链路在华为昇腾卡上训练，权重将陆续上线 Hugging Face 与 ModelScope。",
-      "selected_on": "2026-11-20"
-    },
-    {
-      "name": "SoduWork 开源 AI Agent 引擎入门指南：把模型调用、工具与任务规划组件化",
-      "type": "news",
-      "platform": "CSDN",
-      "url": "https://blog.csdn.net/Q5282055/article/details/170979119",
-      "summary": "SoduWork 是开源 AI Agent 引擎，将模型调用、工具使用、任务规划与上下文管理抽象为可复用组件，开发者只需关注业务逻辑。指南覆盖安装、接入模型 API、编排工具与运行多步任务的完整流程，强调其与直接调用大模型 API 的差异在于让智能体真正执行任务并依据结果动态调整下一步。",
-      "popularity": {
-        "views": 0,
-        "likes": 0,
-        "comments": 0
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "simple",
-        "docs_quality": "medium",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "AI Agent",
-          "模型编排",
-          "开源框架"
-        ],
-        "maturity": "experimental"
-      },
-      "freshness": {
-        "publish_date": "2026-11-18T13:34:39"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "collected_on": "2026-11-20",
-      "filtered": false,
-      "total_score": 48.5,
-      "detail_scores": {
-        "popularity": 0.0,
-        "usability": 69.0,
-        "practicality": 45.0,
-        "freshness": 100
-      },
-      "title_zh": "SoduWork 入门：把模型调用、工具与任务规划组件化的开源 AI Agent 引擎",
-      "summary_zh": "SoduWork 将模型调用、工具使用、任务规划与上下文管理抽象为可复用组件，开发者只需关注业务逻辑。指南覆盖安装、接入模型 API、编排工具到运行多步任务的完整流程，并强调它与直接调用大模型 API 的区别在于让智能体真正执行任务、依据结果动态调整下一步。",
-      "selected_on": "2026-11-20"
-    },
-    {
-      "name": "AI 一周大事盘点（2026年11月1日～11月7日）",
-      "type": "news",
-      "platform": "CSDN",
-      "url": "https://blog.csdn.net/yuntongliangda/article/details/170293747",
-      "summary": "一周AI要闻汇总：乌镇峰会发布《携手构建全球开放人工智能行动倡议》共18条，Anthropic开源证明辅助原型FlashProve，另覆盖模型发布、监管与产业落地动态，适合做周度回顾。",
-      "popularity": {
-        "views": 8000,
-        "likes": 60,
-        "comments": 10
-      },
-      "usability": {
-        "difficulty": "easy",
-        "deployment": "simple",
-        "docs_quality": "poor",
-        "requires_coding": false
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "周度AI行业动态回顾",
-          "编写周报或内部简报的素材来源"
-        ],
-        "maturity": "stable"
-      },
-      "freshness": {
-        "publish_date": "2026-11-08T19:41:53"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "filtered": false,
-      "total_score": 74.5,
-      "detail_scores": {
-        "popularity": 100,
-        "usability": 69.0,
-        "practicality": 61.0,
-        "freshness": 60
-      },
-      "collected_on": "2026-11-08",
-      "_source": "pending",
-      "title_zh": "AI 一周大事盘点（2026 年 11 月 1 日～11 月 7 日）",
-      "summary_zh": "周度 AI 要闻汇总：乌镇峰会发布共 18 条的《携手构建全球开放人工智能行动倡议》，Anthropic 开源证明辅助原型 FlashProve，另覆盖模型发布、监管动向与产业落地消息，适合快速回看上周主线。",
-      "selected_on": "2026-11-20"
-    },
-    {
       "name": "DeepSeek Super-agent 是什么：双层架构拆解与部署要点",
       "type": "技术解读",
       "platform": "CSDN",
@@ -2410,6 +2170,239 @@
       "selected_on": "2026-12-08",
       "title_zh": "从代码生成到工程交付：一场企业级 AI Coding 挑战赛的实践观察",
       "summary_zh": "阿里云、Qoder 与 InfoQ 联合举办挑战赛，25 支队伍围绕 REBUILD、DELIVER、RECOVER 三个赛道检验智能体在旧资产激活、多智能体全流程交付和自主修复中的工程价值；指出 AI Coding 的瓶颈已从生成转向交付。"
+    },
+    {
+      "name": "今日AI大事件 | 2026.12.08：Copilot Fusion按轮次调度模型、四巨头倡议Agent上下文互通、HappyWan一次生成45秒",
+      "type": "news",
+      "platform": "掘金",
+      "url": "https://juejin.cn/post/7716541551044575241",
+      "summary": "速览五大AI信号：Copilot Fusion按轮次调度模型将编码Agent成本降至1/3，四巨头倡议Agent上下文互通，HappyWan生成45秒视频，Cohere开源ASR模型，地瓜发布旭日7系列。",
+      "popularity": {
+        "views": 12000,
+        "likes": 150,
+        "comments": 30
+      },
+      "usability": {
+        "difficulty": "easy",
+        "deployment": "simple",
+        "docs_quality": "medium",
+        "requires_coding": false
+      },
+      "practicality": {
+        "scope": "wide",
+        "scenarios": [
+          "AI编程",
+          "Agent",
+          "多模态"
+        ],
+        "maturity": "stable"
+      },
+      "freshness": {
+        "publish_date": "2026-12-08T00:00:00"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "filtered": false,
+      "total_score": 89.75,
+      "detail_scores": {
+        "popularity": 100,
+        "usability": 81.0,
+        "practicality": 78.0,
+        "freshness": 100
+      },
+      "title_zh": "12月8日 AI 要闻：Copilot Fusion、Agent 上下文互通与 HappyWan",
+      "summary_zh": "速览五项进展：GitHub Copilot Fusion 按轮次调度模型，Coding Agent Index 达 160 分且单任务成本降至约 1/3；OpenAI、微软、英伟达、Notion 倡议可互操作 Agent 上下文；HappyWan 单次生成 45 秒；Cohere 开源两档 ASR；地瓜发布旭日 7 系列。",
+      "selected_on": "2026-12-09"
+    },
+    {
+      "name": "大模型2026，谁在领跑谁在陪跑",
+      "type": "news",
+      "platform": "36氪",
+      "url": "https://36kr.com/p/4103375617082883",
+      "summary": "复盘2026年国产大模型竞争：智谱、MiniMax上市，豆包、混元切入真实任务；Flash版本因高性价比成为主流，OpenRouter榜单中国模型占7席，DeepSeek Flash调用量断层领先。",
+      "popularity": {
+        "views": 20000,
+        "likes": 200,
+        "comments": 40
+      },
+      "usability": {
+        "difficulty": "easy",
+        "deployment": "simple",
+        "docs_quality": "medium",
+        "requires_coding": false
+      },
+      "practicality": {
+        "scope": "wide",
+        "scenarios": [
+          "大模型",
+          "行业趋势"
+        ],
+        "maturity": "stable"
+      },
+      "freshness": {
+        "publish_date": "2026-12-08T19:10:00"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "filtered": false,
+      "total_score": 89.25,
+      "detail_scores": {
+        "popularity": 100,
+        "usability": 81.0,
+        "practicality": 76.0,
+        "freshness": 100
+      },
+      "title_zh": "2026 国产大模型复盘：Flash 版本与真实任务成竞争焦点",
+      "summary_zh": "文章梳理智谱、MiniMax 上市及豆包、混元等模型进展，指出大模型竞争从榜单跑分转向任务交付与性价比。OpenRouter 近一周调用榜前十中国模型占七席，DeepSeek V4.1 Flash 调用量断层领先，Flash 成为适配国产算力的主流路线。",
+      "selected_on": "2026-12-09"
+    },
+    {
+      "name": "又一个 Agent 工作台火了！统一管理 Codex、DeepSeek Harness，Antigravity 也能接入",
+      "type": "news",
+      "platform": "掘金",
+      "url": "https://juejin.cn/post/7716590387704676367",
+      "summary": "实测Orca工作台：通过统一会话适配层接入30多种Agent，支持Bot群组协作、Git Worktree隔离、GUI/终端切换与远程运行，多Agent可共享任务面板并自动完成视频创作流程。",
+      "popularity": {
+        "views": 11000,
+        "likes": 140,
+        "comments": 26
+      },
+      "usability": {
+        "difficulty": "easy",
+        "deployment": "simple",
+        "docs_quality": "medium",
+        "requires_coding": false
+      },
+      "practicality": {
+        "scope": "wide",
+        "scenarios": [
+          "Agent工作台",
+          "开发工具"
+        ],
+        "maturity": "stable"
+      },
+      "freshness": {
+        "publish_date": "2026-12-08T00:00:00"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "filtered": false,
+      "total_score": 89.25,
+      "detail_scores": {
+        "popularity": 100,
+        "usability": 81.0,
+        "practicality": 76.0,
+        "freshness": 100
+      },
+      "title_zh": "Orca 工作台实测：统一管理 Codex、DeepSeek Harness 等 30+ Agent",
+      "summary_zh": "作者实测 Orca 的多 Bot 群组协作：通过统一会话适配层接入 Claude Code、Codex、DeepSeek Harness、Antigravity 等 30 多种 Agent，支持 Git Worktree 隔离、GUI/终端切换、内置浏览器与远程运行，Bot 可自动分工完成视频创作流程。",
+      "selected_on": "2026-12-09"
+    },
+    {
+      "name": "中国电信的285B大模型正式发布！我们一口气测了7个场景",
+      "type": "news",
+      "platform": "量子位",
+      "url": "https://www.qbitai.com/2026/12/515753.html",
+      "summary": "中国电信星辰Xing4.1-Preview正式发布，285B总参数、17B激活，支持百万Token上下文，主打Coding与长程Agent；实测覆盖游戏开发、网络运维排障、经营分析与大型代码库Bug修复。",
+      "popularity": {
+        "views": 12000,
+        "likes": 120,
+        "comments": 25
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "simple",
+        "docs_quality": "medium",
+        "requires_coding": false
+      },
+      "practicality": {
+        "scope": "wide",
+        "scenarios": [
+          "大模型",
+          "Coding",
+          "长程Agent"
+        ],
+        "maturity": "stable"
+      },
+      "freshness": {
+        "publish_date": "2026-12-07T15:21:56"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "filtered": false,
+      "total_score": 86.75,
+      "detail_scores": {
+        "popularity": 100,
+        "usability": 69.0,
+        "practicality": 78.0,
+        "freshness": 100
+      },
+      "title_zh": "中国电信 285B 星辰大模型 Xing4.1-Preview 正式发布",
+      "summary_zh": "Xing4.1-Preview 采用 285B 总参数、17B 激活的 MoE 架构，支持百万 Token 上下文，主打 Coding 与长程 Agent。量子位实测 7 个场景，包括 2D/3D 代码生成、网络故障根因排查、3.6 万条经营数据分析与 4.7 万行代码仓库 Bug 修复。",
+      "selected_on": "2026-12-09"
+    },
+    {
+      "name": "KV Cache成本狂降99.4%！MiniMax源神启动",
+      "type": "news",
+      "platform": "量子位",
+      "url": "https://www.qbitai.com/2026/12/515883.html",
+      "summary": "MiniMax开源M4推理基础设施组件MFlashKV，将长上下文KV Cache从HBM迁移至SSD，768并发下输出Token耗时14.2ms与全HBM持平，存储成本降约99.4%，并适配昇腾950DT。",
+      "popularity": {
+        "views": 15000,
+        "likes": 180,
+        "comments": 30
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "simple",
+        "docs_quality": "medium",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "wide",
+        "scenarios": [
+          "大模型",
+          "推理基础设施",
+          "Agent"
+        ],
+        "maturity": "stable"
+      },
+      "freshness": {
+        "publish_date": "2026-12-08T08:50:07"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "filtered": false,
+      "total_score": 86.75,
+      "detail_scores": {
+        "popularity": 100,
+        "usability": 69.0,
+        "practicality": 78.0,
+        "freshness": 100
+      },
+      "title_zh": "MiniMax 开源 MFlashKV：长上下文 KV Cache 存储成本降 99.4%",
+      "summary_zh": "MFlashKV 把 KV Cache 从昂贵 HBM 迁移到共享 SSD 池，配合 M4 的 MSA2 稀疏注意力提前两层预取，768 并发下单 Token 中位耗时 14.2ms 与全 HBM 持平，高并发吞吐反超，并已完成昇腾 950DT 适配。",
+      "selected_on": "2026-12-09"
     }
   ],
   "pending_items": [
@@ -5818,6 +5811,312 @@
         "popularity": 0.0,
         "usability": 44.0,
         "practicality": 43.0,
+        "freshness": 80
+      }
+    },
+    {
+      "name": "如何评估具备 Skills 能力的 Agent？Strands Evals 与 Amazon Bedrock AgentCore 实践指南",
+      "type": "news",
+      "platform": "InfoQ",
+      "url": "https://www.infoq.cn/article/jKXQiuzE2GiZ8U5cklHE",
+      "summary": "介绍如何用Strands Evals与AgentCore Evaluations评估Agent技能：区分技能选择准确性、指令遵循度和SkillInvoked确定性检查，并结合OpenTelemetry Trace做部署质量门禁。",
+      "popularity": {
+        "views": 6523,
+        "likes": 90,
+        "comments": 15
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "simple",
+        "docs_quality": "high",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "wide",
+        "scenarios": [
+          "Agent评测",
+          "开发工具",
+          "Skills"
+        ],
+        "maturity": "stable"
+      },
+      "freshness": {
+        "publish_date": "2026-12-08T00:00:00"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "filtered": false,
+      "total_score": 86.0,
+      "detail_scores": {
+        "popularity": 100,
+        "usability": 66.0,
+        "practicality": 78.0,
+        "freshness": 100
+      }
+    },
+    {
+      "name": "亚马逊云科技 Strands 团队开源 Factory 智能体，用于自主化工程作业",
+      "type": "news",
+      "platform": "InfoQ",
+      "url": "https://www.infoq.cn/article/eMNgzOP0sk3s9ko8JONB",
+      "summary": "AWS开源Strands Factory软件工厂参考架构：基于Strands Harness与Harness SDK，支持GitHub、Slack、CLI与MCP/ACP入口，可分诊Issue、复现Bug、写修复并审查PR，合并需人工审批。",
+      "popularity": {
+        "views": 6629,
+        "likes": 95,
+        "comments": 18
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "simple",
+        "docs_quality": "high",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "wide",
+        "scenarios": [
+          "Agent",
+          "开发工具",
+          "软件工程"
+        ],
+        "maturity": "stable"
+      },
+      "freshness": {
+        "publish_date": "2026-12-08T00:00:00"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "filtered": false,
+      "total_score": 86.0,
+      "detail_scores": {
+        "popularity": 100,
+        "usability": 66.0,
+        "practicality": 78.0,
+        "freshness": 100
+      }
+    },
+    {
+      "name": "MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness",
+      "type": "news",
+      "platform": "量子位",
+      "url": "https://www.qbitai.com/2026/12/515599.html",
+      "summary": "微软亚洲研究院等开源极简Agent Harness Freehand：约200词提示、单一bash接口、模型自主编辑记忆文件和资源仪表盘。五大基准上平均提分5.1%，单任务成本降49%，但中低档模型仍官方框架占优。",
+      "popularity": {
+        "views": 14000,
+        "likes": 160,
+        "comments": 28
+      },
+      "usability": {
+        "difficulty": "easy",
+        "deployment": "simple",
+        "docs_quality": "medium",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "wide",
+        "scenarios": [
+          "Agent框架",
+          "开发工具",
+          "评测"
+        ],
+        "maturity": "stable"
+      },
+      "freshness": {
+        "publish_date": "2026-12-06T12:13:24"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "filtered": false,
+      "total_score": 85.75,
+      "detail_scores": {
+        "popularity": 100,
+        "usability": 81.0,
+        "practicality": 78.0,
+        "freshness": 80
+      }
+    },
+    {
+      "name": "AI 日报（2026年12月6日）",
+      "type": "news",
+      "platform": "CSDN",
+      "url": "https://blog.csdn.net/u130130/article/details/171929553",
+      "summary": "汇总23条AI动态：OpenAI与Anthropic披露模型发现加密弱点，Claude Code新增代码模式，AWS推Kiro Crew，Freehand极简Agent框架成本减半，并含投机解码与DiT显存优化研究。",
+      "popularity": {
+        "views": 2800,
+        "likes": 30,
+        "comments": 8
+      },
+      "usability": {
+        "difficulty": "easy",
+        "deployment": "simple",
+        "docs_quality": "medium",
+        "requires_coding": false
+      },
+      "practicality": {
+        "scope": "wide",
+        "scenarios": [
+          "大模型",
+          "Agent",
+          "AI资讯"
+        ],
+        "maturity": "stable"
+      },
+      "freshness": {
+        "publish_date": "2026-12-06T10:19:54"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "filtered": false,
+      "total_score": 85.15,
+      "detail_scores": {
+        "popularity": 98.0,
+        "usability": 81.0,
+        "practicality": 78.0,
+        "freshness": 80
+      }
+    },
+    {
+      "name": "Harness 标准化后，工程师还需要做哪些工程设计和决策",
+      "type": "news",
+      "platform": "掘金",
+      "url": "https://juejin.cn/post/7716442167947149312",
+      "summary": "讨论Agent Harness标准化后仍需人工决策的工程设计：上下文与缓存治理、工具契约拆分、安全审批、长期记忆、评测闭环，并介绍Code Mode用沙盒脚本批量调用工具降低Token消耗。",
+      "popularity": {
+        "views": 9000,
+        "likes": 110,
+        "comments": 20
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "simple",
+        "docs_quality": "medium",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "wide",
+        "scenarios": [
+          "Agent工程",
+          "MCP",
+          "开发工具"
+        ],
+        "maturity": "stable"
+      },
+      "freshness": {
+        "publish_date": "2026-12-07T00:00:00"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "filtered": false,
+      "total_score": 82.75,
+      "detail_scores": {
+        "popularity": 100,
+        "usability": 69.0,
+        "practicality": 78.0,
+        "freshness": 80
+      }
+    },
+    {
+      "name": "大模型公司杀入，具身大脑的剧本变了",
+      "type": "news",
+      "platform": "36氪",
+      "url": "https://36kr.com/p/4102859468965378",
+      "summary": "英伟达、亚马逊及DeepSeek等通用大模型公司进入具身智能，讨论VLA、世界模型与System1/2路线之争，并指出评测、接触仿真与自进化是具身大脑的三个关键缺口。",
+      "popularity": {
+        "views": 18000,
+        "likes": 170,
+        "comments": 35
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "simple",
+        "docs_quality": "medium",
+        "requires_coding": false
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "大模型",
+          "具身智能"
+        ],
+        "maturity": "stable"
+      },
+      "freshness": {
+        "publish_date": "2026-12-08T08:49:00"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "filtered": false,
+      "total_score": 82.5,
+      "detail_scores": {
+        "popularity": 100,
+        "usability": 69.0,
+        "practicality": 61.0,
+        "freshness": 100
+      }
+    },
+    {
+      "name": "DeepMind 推出 Gemini Robotics 2.5：打造更安全、更灵巧、学习速度更快的机器人",
+      "type": "news",
+      "platform": "InfoQ",
+      "url": "https://www.infoq.cn/article/BDDoiabRmViHsqQMrfYD",
+      "summary": "DeepMind发布VLA模型Gemini Robotics 2.5，200多项任务成功率较前代提升30%–100%，工业分拣达96%，并开源安全基准ASIMOV-jailbreak，适配Apollo 2与Franka Duo。",
+      "popularity": {
+        "views": 20165,
+        "likes": 210,
+        "comments": 42
+      },
+      "usability": {
+        "difficulty": "hard",
+        "deployment": "medium",
+        "docs_quality": "medium",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "具身智能",
+          "VLA模型"
+        ],
+        "maturity": "stable"
+      },
+      "freshness": {
+        "publish_date": "2026-12-06T00:00:00"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "filtered": false,
+      "total_score": 72.25,
+      "detail_scores": {
+        "popularity": 100,
+        "usability": 44.0,
+        "practicality": 61.0,
         "freshness": 80
       }
     }
