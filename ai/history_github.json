@@ -1,349 +1,6 @@
 {
   "selected_items": [
     {
-      "name": "ecklein/modeldiff-ml",
-      "type": "tool",
-      "platform": "GitHub",
-      "url": "https://github.com/ecklein/modeldiff-ml",
-      "summary": "模型Diff-ML is a behavioral regression testing 框架 for 机器学习 模型s. (语言: Python)",
-      "popularity": {
-        "views": 61,
-        "likes": 61,
-        "comments": 0
-      },
-      "usability": {
-        "difficulty": "hard",
-        "deployment": "medium",
-        "docs_quality": "medium",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "通用AI应用"
-        ],
-        "maturity": "medium"
-      },
-      "freshness": {
-        "publish_date": "2026-10-04T21:28:36"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "metadata": {
-        "stars": 61,
-        "forks": 0,
-        "open_issues": 0,
-        "language": "Python",
-        "license": "mit",
-        "topics": [],
-        "created_at": "2026-10-04T21:28:36Z",
-        "pushed_at": "2026-10-24T18:01:48Z"
-      },
-      "filtered": false,
-      "total_score": 45.98,
-      "detail_scores": {
-        "popularity": 61.61000000000001,
-        "usability": 44.0,
-        "practicality": 50.0,
-        "freshness": 20
-      },
-      "_source": "pending",
-      "collected_on": "2026-11-01",
-      "title_zh": "ecklein/modeldiff-ml：机器学习模型行为回归对比库",
-      "summary_zh": "模型行为回归测试框架：逐样本比较候选模型与基线模型，找出可读的差异区域并在独立数据上验证，用于发现整体指标提升下被掩盖的局部退化，可接已训练模型或预测结果，MIT 许可。",
-      "selected_on": "2026-11-19"
-    },
-    {
-      "name": "vercel-labs/ui",
-      "type": "tool",
-      "platform": "GitHub",
-      "url": "https://github.com/vercel-labs/ui",
-      "summary": "A 库 of behaviors for 智能体s to build the next 生成 of user interfaces. (语言: TypeScript) [标签: accessibility, agent, agents, ai, aria]",
-      "popularity": {
-        "views": 5283,
-        "likes": 5283,
-        "comments": 172
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "simple",
-        "docs_quality": "medium",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "AI Agent"
-        ],
-        "maturity": "stable"
-      },
-      "freshness": {
-        "publish_date": "2026-10-26T17:39:27"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "metadata": {
-        "stars": 5283,
-        "forks": 172,
-        "open_issues": 109,
-        "language": "TypeScript",
-        "license": "apache-2.0",
-        "topics": [
-          "accessibility",
-          "agent",
-          "agents",
-          "ai",
-          "aria",
-          "behaviors",
-          "component",
-          "component-library",
-          "headless",
-          "mcp",
-          "react",
-          "solid",
-          "svelte",
-          "vue",
-          "web-components",
-          "webmcp"
-        ],
-        "created_at": "2026-10-26T17:39:27Z",
-        "pushed_at": "2026-11-16T23:01:30Z"
-      },
-      "filtered": false,
-      "total_score": 74.0,
-      "detail_scores": {
-        "popularity": 100,
-        "usability": 69.0,
-        "practicality": 59.0,
-        "freshness": 60
-      },
-      "selected_on": "2026-11-19",
-      "title_zh": "vercel-labs/ui：给智能体拼装新一代界面的行为组件库",
-      "summary_zh": "Vercel Labs 开源的 headless 行为（behaviors）组件库，把无障碍交互与常用 UI 逻辑封装成可复用单元，供 AI 智能体直接组装新一代界面，支持 React/Solid 并可经 MCP 接入。（TypeScript，5283 stars）",
-      "collected_on": "2026-11-16"
-    },
-    {
-      "name": "QingYunA/answer-me-with-html",
-      "type": "tool",
-      "platform": "GitHub",
-      "url": "https://github.com/QingYunA/answer-me-with-html",
-      "summary": "Answer me with HTML — an 智能体 skill that answers hard questions with a one-page HTML you can actually read. 让 AI 智能体 用一页 HTML 回答复杂问题。 (语言: JavaScript) [标签: agent-skill, ai-agent, claude-code, claude...",
-      "popularity": {
-        "views": 6365,
-        "likes": 6365,
-        "comments": 429
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "simple",
-        "docs_quality": "excellent",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "AI Agent",
-          "代码生成"
-        ],
-        "maturity": "stable"
-      },
-      "freshness": {
-        "publish_date": "2026-10-02T09:57:40"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "metadata": {
-        "stars": 6365,
-        "forks": 429,
-        "open_issues": 4,
-        "language": "JavaScript",
-        "license": "mit",
-        "topics": [
-          "agent-skill",
-          "ai-agent",
-          "claude-code",
-          "claude-code-skill",
-          "claude-skill",
-          "claude-skills",
-          "cli",
-          "diagram",
-          "dsh-plugin",
-          "explainer",
-          "html",
-          "llm",
-          "ste100"
-        ],
-        "created_at": "2026-10-02T09:57:40Z",
-        "pushed_at": "2026-11-16T05:37:19Z"
-      },
-      "collected_on": "2026-10-29",
-      "filtered": false,
-      "total_score": 68.75,
-      "detail_scores": {
-        "popularity": 100,
-        "usability": 78.0,
-        "practicality": 61.0,
-        "freshness": 20
-      },
-      "selected_on": "2026-11-19",
-      "title_zh": "answer-me-with-html：让 AI 智能体用一页 HTML 讲清复杂问题",
-      "summary_zh": "面向 Claude Code 的智能体技能（agent skill），把难题的答案渲染成一页可直接阅读的 HTML，自带图表与排版，适合在 CLI 与 Agent 工作流里做可视化讲解。（JavaScript，6365 stars）"
-    },
-    {
-      "name": "OpenMOSS/MOSS-Image",
-      "type": "tool",
-      "platform": "GitHub",
-      "url": "https://github.com/OpenMOSS/MOSS-Image",
-      "summary": "Official repository for MOSS-Image, a 5B-parameter base DiT 模型 with high-quality text rendering, layout 生成, and efficient 微调. (语言: Python) [标签: controllable-generation, foundation-models, image-gen...",
-      "popularity": {
-        "views": 2919,
-        "likes": 2919,
-        "comments": 174
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "medium",
-        "docs_quality": "excellent",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "图像生成",
-          "模型微调"
-        ],
-        "maturity": "stable"
-      },
-      "freshness": {
-        "publish_date": "2026-10-16T01:18:13"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "metadata": {
-        "stars": 2919,
-        "forks": 174,
-        "open_issues": 34,
-        "language": "Python",
-        "license": "apache-2.0",
-        "topics": [
-          "controllable-generation",
-          "foundation-models",
-          "image-generation",
-          "text-rendering",
-          "text-to-image"
-        ],
-        "created_at": "2026-10-16T01:18:13Z",
-        "pushed_at": "2026-11-08T13:04:50Z"
-      },
-      "collected_on": "2026-10-29",
-      "filtered": false,
-      "total_score": 66.5,
-      "detail_scores": {
-        "popularity": 100,
-        "usability": 69.0,
-        "practicality": 61.0,
-        "freshness": 20
-      },
-      "selected_on": "2026-11-19",
-      "title_zh": "MOSS-Image：5B 参数 DiT 图像基座模型，主打文字渲染与版面控制",
-      "summary_zh": "OpenMOSS 团队公开的图像生成基座仓库，50 亿参数 DiT 模型强调高质量文字渲染、版面布局控制与高效微调，提供文生图与可控生成示例。（Python，2919 stars）"
-    },
-    {
-      "name": "onehumanbeing/esp32-iphone-agent",
-      "type": "tool",
-      "platform": "GitHub",
-      "url": "https://github.com/onehumanbeing/esp32-iphone-agent",
-      "summary": "Let an AI 模型 use a real iPhone with a $7 ESP32: AirPlay eyes, USB HID hands, any OpenAI-compatible vision 模型. No Mac, no developer account, no jailbreak. (语言: Swift) [标签: ai-agent, airplay, automat...",
-      "popularity": {
-        "views": 5027,
-        "likes": 5027,
-        "comments": 687
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "medium",
-        "docs_quality": "medium",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "AI Agent",
-          "图像理解",
-          "代码生成"
-        ],
-        "maturity": "stable"
-      },
-      "freshness": {
-        "publish_date": "2026-10-11T19:10:25"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "metadata": {
-        "stars": 5027,
-        "forks": 687,
-        "open_issues": 18,
-        "language": "Swift",
-        "license": "mit",
-        "topics": [
-          "ai-agent",
-          "airplay",
-          "automation",
-          "claude-code",
-          "computer-use",
-          "dsh-plugin",
-          "esp32",
-          "esp32-s3",
-          "ios",
-          "ios-automation",
-          "iphone",
-          "llm",
-          "mcp",
-          "mcp-server",
-          "mobile-agent",
-          "phone-agent",
-          "screen-mirroring",
-          "seeed-xiao",
-          "usb-hid",
-          "xiao-esp32s3"
-        ],
-        "created_at": "2026-10-11T19:10:25Z",
-        "pushed_at": "2026-11-16T08:03:16Z"
-      },
-      "collected_on": "2026-10-29",
-      "filtered": false,
-      "total_score": 64.75,
-      "detail_scores": {
-        "popularity": 100,
-        "usability": 60.0,
-        "practicality": 63.0,
-        "freshness": 20
-      },
-      "selected_on": "2026-11-19",
-      "title_zh": "esp32-iphone-agent：用 7 美元 ESP32 让大模型操作真实 iPhone",
-      "summary_zh": "通过 AirPlay 取画面、USB HID 做按键，把任意 OpenAI 兼容视觉模型接到真实 iPhone 上执行自动化任务，无需 Mac、开发者账号或越狱。（Swift，5027 stars）"
-    },
-    {
       "name": "l-wn/ClusterChat",
       "type": "tool",
       "platform": "GitHub",
@@ -3523,6 +3180,338 @@
       "title_zh": "Neural Frames Pro AI 动画渲染工具配置文档",
       "summary_zh": "第三方整理的 Windows AI 动画渲染工具文档，介绍提示词生成序列、图像运动迁移、时间轴分段、风格栈、种子锁定、无头 CLI 与 FFmpeg 导出。仓库：https://github.com/vikasbansal23/neural-frames-pro。该仓库以文档为主，使用前需自行确认软件授权与来源。",
       "selected_on": "2026-12-09"
+    },
+    {
+      "name": "Imbernoulli/fantastic-ml",
+      "type": "tool",
+      "platform": "GitHub",
+      "url": "https://github.com/Imbernoulli/fantastic-ml",
+      "summary": "FantasticML: machine-learning 研究 tasks for AI 智能体s (语言: Python)",
+      "popularity": {
+        "views": 89,
+        "likes": 89,
+        "comments": 4
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "medium",
+        "docs_quality": "medium",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "AI Agent"
+        ],
+        "maturity": "medium"
+      },
+      "freshness": {
+        "publish_date": "2026-12-02T09:00:20"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "metadata": {
+        "stars": 89,
+        "forks": 4,
+        "open_issues": 1,
+        "language": "Python",
+        "license": "apache-2.0",
+        "topics": [],
+        "created_at": "2026-12-02T09:00:20Z",
+        "pushed_at": "2026-12-08T06:46:59Z"
+      },
+      "filtered": false,
+      "total_score": 73.5,
+      "detail_scores": {
+        "popularity": 100,
+        "usability": 60.0,
+        "practicality": 50.0,
+        "freshness": 80
+      },
+      "collected_on": "2026-12-09",
+      "selected_on": "2026-12-10",
+      "title_zh": "FantasticML：面向 AI 智能体的机器学习研究基准",
+      "summary_zh": "FantasticML 开源 48 个专家验证的机器学习前沿研究任务，覆盖大模型、扩散模型、VLA 与具身控制；智能体可修改代码库提出新方法，由独立容器验证器按当前 SOTA 基线打分。仓库：https://github.com/Imbernoulli/fantastic-ml。"
+    },
+    {
+      "name": "Carol-lyh/Jeveration",
+      "type": "tool",
+      "platform": "GitHub",
+      "url": "https://github.com/Carol-lyh/Jeveration",
+      "summary": "[arXiv] Jeveration: System One 模型s Now Generate. https://arxiv.org/abs/2611.24738 (语言: Python) [标签: dense-prediction, image-generation, image-to-image, pytorch, text-to-image]",
+      "popularity": {
+        "views": 312,
+        "likes": 312,
+        "comments": 24
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "medium",
+        "docs_quality": "excellent",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "图像理解",
+          "图像生成"
+        ],
+        "maturity": "medium"
+      },
+      "freshness": {
+        "publish_date": "2026-11-18T05:29:00"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "metadata": {
+        "stars": 312,
+        "forks": 24,
+        "open_issues": 4,
+        "language": "Python",
+        "license": "apache-2.0",
+        "topics": [
+          "dense-prediction",
+          "image-generation",
+          "image-to-image",
+          "pytorch",
+          "text-to-image",
+          "vision-language-model"
+        ],
+        "created_at": "2026-11-18T05:29:00Z",
+        "pushed_at": "2026-11-23T10:54:14Z"
+      },
+      "filtered": false,
+      "total_score": 72.25,
+      "detail_scores": {
+        "popularity": 100,
+        "usability": 69.0,
+        "practicality": 52.0,
+        "freshness": 60
+      },
+      "collected_on": "2026-12-09",
+      "selected_on": "2026-12-10",
+      "title_zh": "Jeveration：单次前向生成 512×512 图像的视觉语言模型",
+      "summary_zh": "Jeveration 用冻结的视觉语言模型在单次前向中输出 512×512 图像（H200 上约 78ms），一套权重支持文生图、图生图（结构/上色/风格迁移）及分割、深度、法线等稠密预测。论文：https://arxiv.org/abs/2611.24738；仓库：https://github.com/Carol-lyh/Jeveration。"
+    },
+    {
+      "name": "nihui/h3image-ncnn-vulkan",
+      "type": "tool",
+      "platform": "GitHub",
+      "url": "https://github.com/nihui/h3image-ncnn-vulkan",
+      "summary": "ncnn implementation of MiniMax-H3-Image, with 文生图 and multi-reference image editing (语言: C++) [标签: amd, apple, h3-image, intel, linux]",
+      "popularity": {
+        "views": 218,
+        "likes": 218,
+        "comments": 23
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "medium",
+        "docs_quality": "excellent",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "图像生成"
+        ],
+        "maturity": "medium"
+      },
+      "freshness": {
+        "publish_date": "2026-11-13T06:17:57"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "metadata": {
+        "stars": 218,
+        "forks": 23,
+        "open_issues": 5,
+        "language": "C++",
+        "license": "apache-2.0",
+        "topics": [
+          "amd",
+          "apple",
+          "h3-image",
+          "intel",
+          "linux",
+          "macos",
+          "minimax-h3-image",
+          "ncnn",
+          "nvidia",
+          "vulkan",
+          "windows"
+        ],
+        "created_at": "2026-11-13T06:17:57Z",
+        "pushed_at": "2026-12-07T00:41:37Z"
+      },
+      "filtered": false,
+      "total_score": 71.75,
+      "detail_scores": {
+        "popularity": 100,
+        "usability": 69.0,
+        "practicality": 50.0,
+        "freshness": 60
+      },
+      "collected_on": "2026-12-09",
+      "selected_on": "2026-12-10",
+      "title_zh": "h3image-ncnn-vulkan：MiniMax-H3-Image 的 ncnn/Vulkan 本地推理实现",
+      "summary_zh": "该项目用 ncnn/Vulkan 实现 MiniMax-H3-Image，支持文生图与多参考图编辑，可在 Windows、Linux、macOS 的 AMD/Intel/NVIDIA 显卡上运行，采用 Apache-2.0 许可。仓库：https://github.com/nihui/h3image-ncnn-vulkan。"
+    },
+    {
+      "name": "phil-haderer/pxc",
+      "type": "tool",
+      "platform": "GitHub",
+      "url": "https://github.com/phil-haderer/pxc",
+      "summary": "Generative AI for PhotoCraft: text to image, expand, fill, remove, edit and upscale with local AI 模型s through ComfyUI. Results arrive as new layers. Windows, Linux and now also on macOS (beta) (语言:...",
+      "popularity": {
+        "views": 268,
+        "likes": 268,
+        "comments": 20
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "medium",
+        "docs_quality": "medium",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "图像生成"
+        ],
+        "maturity": "medium"
+      },
+      "freshness": {
+        "publish_date": "2026-11-17T11:03:38"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "metadata": {
+        "stars": 268,
+        "forks": 20,
+        "open_issues": 6,
+        "language": "Python",
+        "license": "apache-2.0",
+        "topics": [
+          "ai",
+          "ai-art",
+          "comfyui",
+          "flux",
+          "generative-ai",
+          "image-editing",
+          "image-generation",
+          "inpainting",
+          "linux",
+          "local-ai",
+          "outpainting",
+          "photocraft",
+          "plugin",
+          "python",
+          "qwen-image",
+          "stable-diffusion",
+          "text-to-image",
+          "windows"
+        ],
+        "created_at": "2026-11-17T11:03:38Z",
+        "pushed_at": "2026-12-09T19:57:40Z"
+      },
+      "filtered": false,
+      "total_score": 69.5,
+      "detail_scores": {
+        "popularity": 100,
+        "usability": 60.0,
+        "practicality": 50.0,
+        "freshness": 60
+      },
+      "collected_on": "2026-12-09",
+      "selected_on": "2026-12-10",
+      "title_zh": "PxC：PhotoCraft 的本地 ComfyUI 生成式编辑插件",
+      "summary_zh": "PxC 为 PhotoCraft 接入本地 ComfyUI 模型，支持文生图、扩展、填充、物体移除、编辑与放大，结果以新图层返回；支持 Windows、Linux，macOS 为 beta。仓库：https://github.com/phil-haderer/pxc。"
+    },
+    {
+      "name": "alexturkey/z-image-turbo-pascal-4gb",
+      "type": "tool",
+      "platform": "GitHub",
+      "url": "https://github.com/alexturkey/z-image-turbo-pascal-4gb",
+      "summary": "Sınırsız Foto: Z-Image-Turbo (Q8_0, full quality) on a 4 GB GTX 1050 Ti laptop with 16 GB RAM. stable-扩散.cpp + cuDNN VAE, Windows, every number measured. Unofficial. Not affiliated with Tongyi-MAI,...",
+      "popularity": {
+        "views": 210,
+        "likes": 210,
+        "comments": 42
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "medium",
+        "docs_quality": "medium",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "图像生成"
+        ],
+        "maturity": "medium"
+      },
+      "freshness": {
+        "publish_date": "2026-11-14T19:17:47"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "metadata": {
+        "stars": 210,
+        "forks": 42,
+        "open_issues": 0,
+        "language": "Python",
+        "license": "apache-2.0",
+        "topics": [
+          "4gb-vram",
+          "cuda",
+          "cudnn",
+          "gguf",
+          "gtx-1050-ti",
+          "local-ai",
+          "low-vram",
+          "nvidia-pascal",
+          "stable-diffusion-cpp",
+          "text-to-image",
+          "z-image",
+          "z-image-turbo"
+        ],
+        "created_at": "2026-11-14T19:17:47Z",
+        "pushed_at": "2026-11-28T22:25:53Z"
+      },
+      "filtered": false,
+      "total_score": 69.5,
+      "detail_scores": {
+        "popularity": 100,
+        "usability": 60.0,
+        "practicality": 50.0,
+        "freshness": 60
+      },
+      "collected_on": "2026-12-09",
+      "selected_on": "2026-12-10",
+      "title_zh": "Z-Image-Turbo 4GB 显存运行方案（Pascal 笔记本实测）",
+      "summary_zh": "非官方实测方案：在 4GB GTX 1050 Ti、16GB RAM 的 Windows 笔记本上，用 stable-diffusion.cpp 加 cuDNN VAE 以 Q8_0 全质量运行 Z-Image-Turbo，并逐项记录速度与画质数据。仓库：https://github.com/alexturkey/z-image-turbo-pascal-4gb。"
     }
   ],
   "pending_items": [
@@ -3910,58 +3899,6 @@
       }
     },
     {
-      "name": "Imbernoulli/fantastic-ml",
-      "type": "tool",
-      "platform": "GitHub",
-      "url": "https://github.com/Imbernoulli/fantastic-ml",
-      "summary": "FantasticML: machine-learning 研究 tasks for AI 智能体s (语言: Python)",
-      "popularity": {
-        "views": 81,
-        "likes": 81,
-        "comments": 3
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "medium",
-        "docs_quality": "medium",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "AI Agent"
-        ],
-        "maturity": "medium"
-      },
-      "freshness": {
-        "publish_date": "2026-12-02T09:00:20"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "metadata": {
-        "stars": 81,
-        "forks": 3,
-        "open_issues": 1,
-        "language": "Python",
-        "license": "apache-2.0",
-        "topics": [],
-        "created_at": "2026-12-02T09:00:20Z",
-        "pushed_at": "2026-12-08T06:46:59Z"
-      },
-      "filtered": false,
-      "total_score": 72.54,
-      "detail_scores": {
-        "popularity": 96.80999999999999,
-        "usability": 60.0,
-        "practicality": 50.0,
-        "freshness": 80
-      }
-    },
-    {
       "name": "CapriChooms/CapriCore",
       "type": "tool",
       "platform": "GitHub",
@@ -4024,266 +3961,6 @@
         "popularity": 100,
         "usability": 69.0,
         "practicality": 52.0,
-        "freshness": 60
-      }
-    },
-    {
-      "name": "Carol-lyh/Jeveration",
-      "type": "tool",
-      "platform": "GitHub",
-      "url": "https://github.com/Carol-lyh/Jeveration",
-      "summary": "[arXiv] Jeveration: System One 模型s Now Generate. https://arxiv.org/abs/2611.24738 (语言: Python) [标签: dense-prediction, image-generation, image-to-image, pytorch, text-to-image]",
-      "popularity": {
-        "views": 304,
-        "likes": 304,
-        "comments": 24
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "medium",
-        "docs_quality": "excellent",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "图像理解",
-          "图像生成"
-        ],
-        "maturity": "medium"
-      },
-      "freshness": {
-        "publish_date": "2026-11-18T05:29:00"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "metadata": {
-        "stars": 304,
-        "forks": 24,
-        "open_issues": 3,
-        "language": "Python",
-        "license": "apache-2.0",
-        "topics": [
-          "dense-prediction",
-          "image-generation",
-          "image-to-image",
-          "pytorch",
-          "text-to-image",
-          "vision-language-model"
-        ],
-        "created_at": "2026-11-18T05:29:00Z",
-        "pushed_at": "2026-11-23T10:54:14Z"
-      },
-      "filtered": false,
-      "total_score": 72.25,
-      "detail_scores": {
-        "popularity": 100,
-        "usability": 69.0,
-        "practicality": 52.0,
-        "freshness": 60
-      }
-    },
-    {
-      "name": "nihui/h3image-ncnn-vulkan",
-      "type": "tool",
-      "platform": "GitHub",
-      "url": "https://github.com/nihui/h3image-ncnn-vulkan",
-      "summary": "ncnn implementation of MiniMax-H3-Image, with 文生图 and multi-reference image editing (语言: C++) [标签: amd, apple, h3-image, intel, linux]",
-      "popularity": {
-        "views": 218,
-        "likes": 218,
-        "comments": 23
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "medium",
-        "docs_quality": "excellent",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "图像生成"
-        ],
-        "maturity": "medium"
-      },
-      "freshness": {
-        "publish_date": "2026-11-13T06:17:57"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "metadata": {
-        "stars": 218,
-        "forks": 23,
-        "open_issues": 4,
-        "language": "C++",
-        "license": "apache-2.0",
-        "topics": [
-          "amd",
-          "apple",
-          "h3-image",
-          "intel",
-          "linux",
-          "macos",
-          "minimax-h3-image",
-          "ncnn",
-          "nvidia",
-          "vulkan",
-          "windows"
-        ],
-        "created_at": "2026-11-13T06:17:57Z",
-        "pushed_at": "2026-12-07T00:41:37Z"
-      },
-      "filtered": false,
-      "total_score": 71.75,
-      "detail_scores": {
-        "popularity": 100,
-        "usability": 69.0,
-        "practicality": 50.0,
-        "freshness": 60
-      }
-    },
-    {
-      "name": "phil-haderer/pxc",
-      "type": "tool",
-      "platform": "GitHub",
-      "url": "https://github.com/phil-haderer/pxc",
-      "summary": "Generative AI for PhotoCraft: text to image, expand, fill, remove, edit and upscale with local AI 模型s through ComfyUI. Results arrive as new layers. Windows and Linux (tested on Linux Mint). (语言: P...",
-      "popularity": {
-        "views": 263,
-        "likes": 263,
-        "comments": 20
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "medium",
-        "docs_quality": "medium",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "图像生成"
-        ],
-        "maturity": "medium"
-      },
-      "freshness": {
-        "publish_date": "2026-11-17T11:03:38"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "metadata": {
-        "stars": 263,
-        "forks": 20,
-        "open_issues": 6,
-        "language": "Python",
-        "license": "apache-2.0",
-        "topics": [
-          "ai",
-          "ai-art",
-          "comfyui",
-          "flux",
-          "generative-ai",
-          "image-editing",
-          "image-generation",
-          "inpainting",
-          "linux",
-          "local-ai",
-          "outpainting",
-          "photocraft",
-          "plugin",
-          "python",
-          "qwen-image",
-          "stable-diffusion",
-          "text-to-image",
-          "windows"
-        ],
-        "created_at": "2026-11-17T11:03:38Z",
-        "pushed_at": "2026-12-03T09:46:13Z"
-      },
-      "filtered": false,
-      "total_score": 69.5,
-      "detail_scores": {
-        "popularity": 100,
-        "usability": 60.0,
-        "practicality": 50.0,
-        "freshness": 60
-      }
-    },
-    {
-      "name": "alexturkey/z-image-turbo-pascal-4gb",
-      "type": "tool",
-      "platform": "GitHub",
-      "url": "https://github.com/alexturkey/z-image-turbo-pascal-4gb",
-      "summary": "Sınırsız Foto: Z-Image-Turbo (Q8_0, full quality) on a 4 GB GTX 1050 Ti laptop with 16 GB RAM. stable-扩散.cpp + cuDNN VAE, Windows, every number measured. Unofficial. Not affiliated with Tongyi-MAI,...",
-      "popularity": {
-        "views": 209,
-        "likes": 209,
-        "comments": 42
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "medium",
-        "docs_quality": "medium",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "图像生成"
-        ],
-        "maturity": "medium"
-      },
-      "freshness": {
-        "publish_date": "2026-11-14T19:17:47"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "metadata": {
-        "stars": 209,
-        "forks": 42,
-        "open_issues": 0,
-        "language": "Python",
-        "license": "apache-2.0",
-        "topics": [
-          "4gb-vram",
-          "cuda",
-          "cudnn",
-          "gguf",
-          "gtx-1050-ti",
-          "local-ai",
-          "low-vram",
-          "nvidia-pascal",
-          "stable-diffusion-cpp",
-          "text-to-image",
-          "z-image",
-          "z-image-turbo"
-        ],
-        "created_at": "2026-11-14T19:17:47Z",
-        "pushed_at": "2026-11-28T22:25:53Z"
-      },
-      "filtered": false,
-      "total_score": 69.5,
-      "detail_scores": {
-        "popularity": 100,
-        "usability": 60.0,
-        "practicality": 50.0,
         "freshness": 60
       }
     },
@@ -4532,6 +4209,69 @@
         "freshness": 20
       },
       "collected_on": "2026-11-05"
+    },
+    {
+      "name": "stmorgenstern/diff-soup",
+      "type": "tool",
+      "platform": "GitHub",
+      "url": "https://github.com/stmorgenstern/diff-soup",
+      "summary": "Multiphysics 模型ing, differentiable simulation, and physically-constrained 机器学习 in JAX using GPU-accelerated stiff solvers with sparse numerical methods (语言: Python) [标签: deep-learning, differentiab...",
+      "popularity": {
+        "views": 58,
+        "likes": 58,
+        "comments": 5
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "medium",
+        "docs_quality": "excellent",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "通用AI应用"
+        ],
+        "maturity": "medium"
+      },
+      "freshness": {
+        "publish_date": "2026-10-27T14:46:18"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "metadata": {
+        "stars": 58,
+        "forks": 5,
+        "open_issues": 1,
+        "language": "Python",
+        "license": "bsd-3-clause",
+        "topics": [
+          "deep-learning",
+          "differentiable",
+          "differential-equations",
+          "dynamics",
+          "fem",
+          "jax",
+          "multiphysics",
+          "partial-differential-equations",
+          "simulation",
+          "stiff-ode"
+        ],
+        "created_at": "2026-10-27T14:46:18Z",
+        "pushed_at": "2026-12-09T19:36:21Z"
+      },
+      "filtered": false,
+      "total_score": 58.82,
+      "detail_scores": {
+        "popularity": 83.58000000000001,
+        "usability": 69.0,
+        "practicality": 50.0,
+        "freshness": 20
+      }
     }
   ]
 }
