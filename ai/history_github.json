@@ -1,343 +1,6 @@
 {
   "selected_items": [
     {
-      "name": "alrisqi/MrD-Optimizer-Lab",
-      "type": "tool",
-      "platform": "GitHub",
-      "url": "https://github.com/alrisqi/MrD-Optimizer-Lab",
-      "summary": "MrD 深度学习 Studio: AI 训练 & 模型 优化 Tools 2026 (语言: HTML) [标签: classification, deep-learning, deep-neural-networks, label, labeling-tool]",
-      "popularity": {
-        "views": 55,
-        "likes": 55,
-        "comments": 0
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "medium",
-        "docs_quality": "excellent",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "模型训练",
-          "数据处理"
-        ],
-        "maturity": "medium"
-      },
-      "freshness": {
-        "publish_date": "2026-08-25T10:05:47"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "metadata": {
-        "stars": 55,
-        "forks": 0,
-        "open_issues": 0,
-        "language": "HTML",
-        "license": "",
-        "topics": [
-          "classification",
-          "deep-learning",
-          "deep-neural-networks",
-          "label",
-          "labeling-tool",
-          "labels",
-          "objectdetection",
-          "objectdetector",
-          "opencv4",
-          "segmentation",
-          "tensorflow2",
-          "torch",
-          "trainer",
-          "training",
-          "training-dataset"
-        ],
-        "created_at": "2026-08-25T10:05:47Z",
-        "pushed_at": "2026-10-30T21:30:49Z"
-      },
-      "collected_on": "2026-10-30",
-      "filtered": false,
-      "total_score": 50.91,
-      "detail_scores": {
-        "popularity": 55.55,
-        "usability": 69.0,
-        "practicality": 52.0,
-        "freshness": 20
-      },
-      "_source": "pending",
-      "title_zh": "alrisqi/MrD-Optimizer-Lab：MrD 深度学习训练与模型优化工具箱",
-      "summary_zh": "面向分类、目标检测与分割的训练与标注实验台，标签包含 tensorflow2、torch、opencv4、labeling-tool、training-dataset，HTML 实现，55 star，2026-08-25 创建。本轮由后备池补位入选，并非当日新采集条目。",
-      "selected_on": "2026-11-19"
-    },
-    {
-      "name": "Leonxlnx/earshot",
-      "type": "tool",
-      "platform": "GitHub",
-      "url": "https://github.com/Leonxlnx/earshot",
-      "summary": "Ears for coding 智能体s: let AI hear, review and make sound. CPU-only, 开源. (语言: Python) [标签: ai-agents, audio, claude-code, mcp, sound-design]",
-      "popularity": {
-        "views": 4918,
-        "likes": 4918,
-        "comments": 324
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "medium",
-        "docs_quality": "excellent",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "AI Agent",
-          "音频处理",
-          "代码生成"
-        ],
-        "maturity": "stable"
-      },
-      "freshness": {
-        "publish_date": "2026-10-15T06:52:46"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "metadata": {
-        "stars": 4918,
-        "forks": 324,
-        "open_issues": 5,
-        "language": "Python",
-        "license": "mit",
-        "topics": [
-          "ai-agents",
-          "audio",
-          "claude-code",
-          "mcp",
-          "sound-design"
-        ],
-        "created_at": "2026-10-15T06:52:46Z",
-        "pushed_at": "2026-11-15T22:00:13Z"
-      },
-      "collected_on": "2026-11-06",
-      "filtered": false,
-      "total_score": 67.0,
-      "detail_scores": {
-        "popularity": 100,
-        "usability": 69.0,
-        "practicality": 63.0,
-        "freshness": 20
-      },
-      "title_zh": "Leonxlnx/earshot：给编程智能体装上耳朵的开源音频工具",
-      "summary_zh": "Ears for coding agents：把声音能力接进编程智能体，让 AI 能听、能评审、能出音效，纯 CPU 运行、MIT 开源，适配 Claude Code 与 MCP 客户端。",
-      "selected_on": "2026-11-19"
-    },
-    {
-      "name": "Valen-Team/Valen",
-      "type": "tool",
-      "platform": "GitHub",
-      "url": "https://github.com/Valen-Team/Valen",
-      "summary": "Open multimodal decision 模型s, 0.8B to 27B, for text, images and video. Decide with probabilities over your own candidates and locate with bounding boxes, in place of generated text. Free API, ONNX,...",
-      "popularity": {
-        "views": 915,
-        "likes": 915,
-        "comments": 88
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "simple",
-        "docs_quality": "medium",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "图像理解",
-          "图像生成",
-          "视频生成"
-        ],
-        "maturity": "stable"
-      },
-      "freshness": {
-        "publish_date": "2026-09-23T02:48:02"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "metadata": {
-        "stars": 915,
-        "forks": 88,
-        "open_issues": 0,
-        "language": "Python",
-        "license": "apache-2.0",
-        "topics": [
-          "decision-model",
-          "fine-tuning",
-          "gguf",
-          "jev",
-          "multimodal",
-          "onnx",
-          "structured-output",
-          "system-one",
-          "typed-decisions",
-          "video-understanding",
-          "vision-language-model",
-          "visual-grounding",
-          "vllm",
-          "vlm",
-          "zero-shot-classification"
-        ],
-        "created_at": "2026-09-23T02:48:02Z",
-        "pushed_at": "2026-11-15T17:45:29Z"
-      },
-      "filtered": false,
-      "total_score": 67.0,
-      "detail_scores": {
-        "popularity": 100,
-        "usability": 69.0,
-        "practicality": 63.0,
-        "freshness": 20
-      },
-      "title_zh": "Valen-Team/Valen：0.8B 到 27B 的开源多模态决策模型",
-      "summary_zh": "开源多模态决策模型族，覆盖文本、图像与视频：直接在自有候选集上输出概率并用边界框定位，替代自由文本生成；提供免费 API 与 ONNX、GGUF、vLLM、SGLang 部署及微调代码。",
-      "selected_on": "2026-11-19",
-      "collected_on": "2026-11-15"
-    },
-    {
-      "name": "nihui/qwenimage-ncnn-vulkan",
-      "type": "tool",
-      "platform": "GitHub",
-      "url": "https://github.com/nihui/qwenimage-ncnn-vulkan",
-      "summary": "ncnn implementation of Qwen-Image-2.1, with 文生图, image editing, multi-reference image input and transparent RGBA output (语言: C++) [标签: amd, apple, intel, linux, macos]",
-      "popularity": {
-        "views": 359,
-        "likes": 359,
-        "comments": 21
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "medium",
-        "docs_quality": "excellent",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "图像生成"
-        ],
-        "maturity": "medium"
-      },
-      "freshness": {
-        "publish_date": "2026-09-21T11:11:37"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "metadata": {
-        "stars": 359,
-        "forks": 21,
-        "open_issues": 9,
-        "language": "C++",
-        "license": "apache-2.0",
-        "topics": [
-          "amd",
-          "apple",
-          "intel",
-          "linux",
-          "macos",
-          "ncnn",
-          "nvidia",
-          "qwen-image",
-          "qwen-image-2-1",
-          "vulkan",
-          "windows"
-        ],
-        "created_at": "2026-09-21T11:11:37Z",
-        "pushed_at": "2026-11-02T06:29:35Z"
-      },
-      "collected_on": "2026-10-29",
-      "filtered": false,
-      "total_score": 63.75,
-      "detail_scores": {
-        "popularity": 100,
-        "usability": 69.0,
-        "practicality": 50.0,
-        "freshness": 20
-      },
-      "title_zh": "qwenimage-ncnn-vulkan：Qwen-Image 的 ncnn Vulkan 端侧推理实现",
-      "summary_zh": "ncnn 作者nihui 发布的 Qwen-Image 文生图模型端侧推理工程，基于 Vulkan 在消费级 GPU 与移动设备上运行，无需 CUDA 环境，适合本地集成与跨平台图像生成。https://github.com/nihui/qwenimage-ncnn-vulkan",
-      "selected_on": "2026-11-19"
-    },
-    {
-      "name": "terryds/bestvaluemodel",
-      "type": "tool",
-      "platform": "GitHub",
-      "url": "https://github.com/terryds/bestvaluemodel",
-      "summary": "Which LLM is worth it: Artificial 分析 Intelligence Index vs API price, refreshed daily (语言: HTML)",
-      "popularity": {
-        "views": 26,
-        "likes": 26,
-        "comments": 4
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "simple",
-        "docs_quality": "medium",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "通用AI应用"
-        ],
-        "maturity": "medium"
-      },
-      "freshness": {
-        "publish_date": "2026-09-24T13:41:25"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "metadata": {
-        "stars": 26,
-        "forks": 4,
-        "open_issues": 0,
-        "language": "HTML",
-        "license": "",
-        "topics": [],
-        "created_at": "2026-09-24T13:41:25Z",
-        "pushed_at": "2026-10-31T21:31:45Z"
-      },
-      "filtered": false,
-      "total_score": 47.63,
-      "detail_scores": {
-        "popularity": 46.25999999999999,
-        "usability": 69.0,
-        "practicality": 50.0,
-        "freshness": 20
-      },
-      "_source": "pending",
-      "collected_on": "2026-10-31",
-      "title_zh": "terryds/bestvaluemodel：大模型智能指数与 API 价格性价比对照",
-      "summary_zh": "一个静态页面，把 Artificial Analysis 智能指数与 API 混合价格放进同一张图逐模型比对，按日刷新，帮助按性价比选 LLM；数据以 JSON 随仓库发布，站点跑在 Cloudflare Workers。",
-      "selected_on": "2026-11-19"
-    },
-    {
       "name": "ecklein/modeldiff-ml",
       "type": "tool",
       "platform": "GitHub",
@@ -3477,6 +3140,389 @@
       "selected_on": "2026-12-08",
       "title_zh": "leanncd：深度学习数据流的 Lean 4 形式化",
       "summary_zh": "MIT Zardini 实验室配套论文《Grab, Drop, Glue》的 Lean 4 形式化项目，由 AI 智能体生成并经 Lean 内核检验，涵盖 grab-drop 范畴、异质 taped 范畴的切与粘合、反向传播的光学表述、广播与稀疏轴。"
+    },
+    {
+      "name": "PrivateInverter/ComfyUI",
+      "type": "tool",
+      "platform": "GitHub",
+      "url": "https://github.com/PrivateInverter/ComfyUI",
+      "summary": "Node-based GUI, API and backend for 扩散 模型s. Build image, video and audio 流水线s on a graph and run them 100% locally on Windows. Fast, modular, reproducible. [标签: ai, comfyui, custom-nodes, desktop-a...",
+      "popularity": {
+        "views": 205,
+        "likes": 205,
+        "comments": 152
+      },
+      "usability": {
+        "difficulty": "easy",
+        "deployment": "simple",
+        "docs_quality": "excellent",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "图像生成",
+          "视频生成",
+          "音频处理"
+        ],
+        "maturity": "medium"
+      },
+      "freshness": {
+        "publish_date": "2026-12-02T21:56:28"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "metadata": {
+        "stars": 205,
+        "forks": 152,
+        "open_issues": 0,
+        "language": "",
+        "license": "gpl-3.0",
+        "topics": [
+          "ai",
+          "comfyui",
+          "custom-nodes",
+          "desktop-app",
+          "diffusion",
+          "flux",
+          "generative-ai",
+          "gpu",
+          "image-generation",
+          "img2img",
+          "local-ai",
+          "no-cloud",
+          "node-editor",
+          "portable",
+          "sdxl",
+          "stable-diffusion",
+          "text-to-image",
+          "video-generation",
+          "windows",
+          "workflow"
+        ],
+        "created_at": "2026-12-02T21:56:28Z",
+        "pushed_at": "2026-12-03T00:14:29Z"
+      },
+      "filtered": false,
+      "total_score": 82.0,
+      "detail_scores": {
+        "popularity": 100,
+        "usability": 90.0,
+        "practicality": 54.0,
+        "freshness": 80
+      },
+      "title_zh": "ComfyUI 本地节点式扩散模型工作台（Windows 便携版）",
+      "summary_zh": "基于 comfyanonymous/ComfyUI 的 Windows 打包分支（GPL-3.0），提供 200+ 节点、图像/视频/音频扩散工作流、REST 与 WebSocket API，支持 CUDA/ROCm/DirectML 本地推理。仓库：https://github.com/PrivateInverter/ComfyUI。安装包未签名，建议核验来源后隔离使用。",
+      "selected_on": "2026-12-09"
+    },
+    {
+      "name": "failsafe-security/artex",
+      "type": "tool",
+      "platform": "GitHub",
+      "url": "https://github.com/failsafe-security/artex",
+      "summary": "自主 多智能体 AI pentester that proves real exploits — the leading audited, source-built English edition of ARTEX with OAST, Repeater & browser tools. (语言: Go) [标签: ai-penetration-testing, ai-security, a...",
+      "popularity": {
+        "views": 1178,
+        "likes": 1178,
+        "comments": 427
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "simple",
+        "docs_quality": "excellent",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "AI Agent",
+          "自动化"
+        ],
+        "maturity": "stable"
+      },
+      "freshness": {
+        "publish_date": "2026-11-10T12:33:18"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "metadata": {
+        "stars": 1178,
+        "forks": 427,
+        "open_issues": 3,
+        "language": "Go",
+        "license": "agpl-3.0",
+        "topics": [
+          "ai-penetration-testing",
+          "ai-security",
+          "api-security",
+          "appsec",
+          "autonomous-agent",
+          "cybersecurity",
+          "devsecops",
+          "ethical-hacking",
+          "mcp",
+          "multi-agent",
+          "offensive-security",
+          "owasp",
+          "penetration-testing",
+          "pentesting",
+          "pentesting-tools",
+          "red-teaming",
+          "security",
+          "security-automation",
+          "security-testing",
+          "security-tools"
+        ],
+        "created_at": "2026-11-10T12:33:18Z",
+        "pushed_at": "2026-12-01T09:14:33Z"
+      },
+      "filtered": false,
+      "total_score": 76.75,
+      "detail_scores": {
+        "popularity": 100,
+        "usability": 78.0,
+        "practicality": 61.0,
+        "freshness": 60
+      },
+      "title_zh": "ARTEX 自主多智能体 AI 渗透测试框架（FailSafe 审计版）",
+      "summary_zh": "Go 编写的自主多智能体渗透测试平台，通过 Docker Compose 自托管，支持目标分解、并发侦察、浏览器自动化、OAST 回调与证据校验，AGPL-3.0 开源并附源码审计报告。仓库：https://github.com/failsafe-security/artex。仅限已授权的安全测试。",
+      "selected_on": "2026-12-09"
+    },
+    {
+      "name": "andrewngcanton-gif/MCP-SuperAssistant-G",
+      "type": "tool",
+      "platform": "GitHub",
+      "url": "https://github.com/andrewngcanton-gif/MCP-SuperAssistant-G",
+      "summary": "Turn Gemini Web & Google AI Studio into a local coding 智能体 via MCP — read/edit local projects, run commands, and loop tool calls automatically. Enhanced MCP Super助手 fork with WebCodex & RTK support...",
+      "popularity": {
+        "views": 667,
+        "likes": 667,
+        "comments": 70
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "simple",
+        "docs_quality": "excellent",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "AI Agent",
+          "代码生成"
+        ],
+        "maturity": "stable"
+      },
+      "freshness": {
+        "publish_date": "2026-11-25T00:19:47"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "metadata": {
+        "stars": 667,
+        "forks": 70,
+        "open_issues": 2,
+        "language": "TypeScript",
+        "license": "gpl-3.0",
+        "topics": [
+          "ai-agent",
+          "aistudio",
+          "argon",
+          "assistant",
+          "carbon",
+          "chrome-extension",
+          "coding-agent",
+          "gemini",
+          "gemini-web",
+          "google",
+          "google-ai-studio",
+          "hydrogen",
+          "mcp",
+          "mcp-client",
+          "model-context-protocol",
+          "neon",
+          "webcodex"
+        ],
+        "created_at": "2026-11-25T00:19:47Z",
+        "pushed_at": "2026-12-08T09:46:30Z"
+      },
+      "filtered": false,
+      "total_score": 76.75,
+      "detail_scores": {
+        "popularity": 100,
+        "usability": 78.0,
+        "practicality": 61.0,
+        "freshness": 60
+      },
+      "title_zh": "把 Gemini 网页版接入本地 MCP 的浏览器扩展",
+      "summary_zh": "MCP SuperAssistant 的社区增强分支（GPL-3.0-or-later），通过 Chrome 扩展与本地 SSE 代理把 Gemini Web / Google AI Studio 连接到 MCP 工具链，支持读码、改文件、运行命令、WebCodex 与自动多轮调用。仓库：https://github.com/andrewngcanton-gif/MCP-SuperAssistant-G。注意网页自动化与订阅额度复用的服务条款风险。",
+      "selected_on": "2026-12-09"
+    },
+    {
+      "name": "realfire1/topaz-mask-ai",
+      "type": "tool",
+      "platform": "GitHub",
+      "url": "https://github.com/realfire1/topaz-mask-ai",
+      "summary": "Topaz Mask Ai: AI-assisted image masking tool for Windows 10/11, with trimap-based selection, 机器学习 edge 检测, brush refinement and background replacement for portrait and product photo editing. (语言: ...",
+      "popularity": {
+        "views": 322,
+        "likes": 322,
+        "comments": 0
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "simple",
+        "docs_quality": "excellent",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "图像生成",
+          "视频生成"
+        ],
+        "maturity": "medium"
+      },
+      "freshness": {
+        "publish_date": "2026-11-25T19:17:18"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "metadata": {
+        "stars": 322,
+        "forks": 0,
+        "open_issues": 0,
+        "language": "Rust",
+        "license": "other",
+        "topics": [
+          "topaz",
+          "topaz-activated",
+          "topaz-ai",
+          "topaz-alternative",
+          "topaz-api",
+          "topaz-denoise-ai",
+          "topaz-desktop",
+          "topaz-download",
+          "topaz-em",
+          "topaz-gigapixel",
+          "topaz-gigapixel-ai",
+          "topaz-id",
+          "topaz-install",
+          "topaz-labs",
+          "topaz-photo-2026",
+          "topaz-photo-ai",
+          "topaz-software",
+          "topaz-theme",
+          "topaz-trial",
+          "topaz-video"
+        ],
+        "created_at": "2026-11-25T19:17:18Z",
+        "pushed_at": "2026-11-28T18:29:14Z"
+      },
+      "filtered": false,
+      "total_score": 74.5,
+      "detail_scores": {
+        "popularity": 100,
+        "usability": 78.0,
+        "practicality": 52.0,
+        "freshness": 60
+      },
+      "title_zh": "Topaz Mask AI 抠图工具 Windows 配置文档",
+      "summary_zh": "第三方整理的 Topaz Labs 商业抠图软件 Windows 10/11 使用文档，涵盖 trimap 笔刷、自动边缘细化、批量处理、CLI 参数、后端对比与故障排查。仓库：https://github.com/realfire1/topaz-mask-ai。并非开源实现或原版分发，版权归 Topaz Labs，使用前请确认授权。",
+      "selected_on": "2026-12-09"
+    },
+    {
+      "name": "vikasbansal23/neural-frames-pro",
+      "type": "tool",
+      "platform": "GitHub",
+      "url": "https://github.com/vikasbansal23/neural-frames-pro",
+      "summary": "Neural Frames Pro for Windows 10/11. Generates animated video clips from text prompts and images, then refines motion, style and timing to export ready-to-share AI animations or music videos. (语言: ...",
+      "popularity": {
+        "views": 321,
+        "likes": 321,
+        "comments": 0
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "simple",
+        "docs_quality": "excellent",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "图像生成",
+          "视频生成"
+        ],
+        "maturity": "medium"
+      },
+      "freshness": {
+        "publish_date": "2026-11-28T14:17:34"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "metadata": {
+        "stars": 321,
+        "forks": 0,
+        "open_issues": 0,
+        "language": "Rust",
+        "license": "other",
+        "topics": [
+          "frames",
+          "neural-dsp",
+          "neural-frames",
+          "neural-frames-download",
+          "neural-frames-free",
+          "neural-frames-installer",
+          "neural-frames-pro",
+          "neural-frames-pro-download",
+          "neural-frames-pro-free",
+          "neural-frames-pro-installer",
+          "neural-frames-pro-setup",
+          "neural-frames-pro-windows",
+          "neural-frames-setup",
+          "neural-frames-windows",
+          "neural-nets",
+          "neural-search",
+          "neural-style",
+          "neural-tts",
+          "neuralblox",
+          "neuralnetwork"
+        ],
+        "created_at": "2026-11-28T14:17:34Z",
+        "pushed_at": "2026-11-28T17:16:10Z"
+      },
+      "filtered": false,
+      "total_score": 74.5,
+      "detail_scores": {
+        "popularity": 100,
+        "usability": 78.0,
+        "practicality": 52.0,
+        "freshness": 60
+      },
+      "title_zh": "Neural Frames Pro AI 动画渲染工具配置文档",
+      "summary_zh": "第三方整理的 Windows AI 动画渲染工具文档，介绍提示词生成序列、图像运动迁移、时间轴分段、风格栈、种子锁定、无头 CLI 与 FFmpeg 导出。仓库：https://github.com/vikasbansal23/neural-frames-pro。该仓库以文档为主，使用前需自行确认软件授权与来源。",
+      "selected_on": "2026-12-09"
     }
   ],
   "pending_items": [
@@ -3793,6 +3839,699 @@
         "practicality": 50.0,
         "freshness": 20
       }
+    },
+    {
+      "name": "herreirasaint/machine-learning-signal-finder",
+      "type": "tool",
+      "platform": "GitHub",
+      "url": "https://github.com/herreirasaint/machine-learning-signal-finder",
+      "summary": "Community-Driven 机器学习 Signal Finder for Discord and Telegram (语言: HTML) [标签: bard, bing-chat, bonk, email-notification, flipping]",
+      "popularity": {
+        "views": 164,
+        "likes": 164,
+        "comments": 0
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "simple",
+        "docs_quality": "excellent",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "通用AI应用"
+        ],
+        "maturity": "medium"
+      },
+      "freshness": {
+        "publish_date": "2026-11-26T22:30:44"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "metadata": {
+        "stars": 164,
+        "forks": 0,
+        "open_issues": 0,
+        "language": "HTML",
+        "license": "mit",
+        "topics": [
+          "bard",
+          "bing-chat",
+          "bonk",
+          "email-notification",
+          "flipping",
+          "gem",
+          "genius-api",
+          "google-bard",
+          "huggingchat",
+          "jup",
+          "machine",
+          "random-forest-classifier",
+          "simpletexting",
+          "slack-bot",
+          "sms",
+          "twilio-sms"
+        ],
+        "created_at": "2026-11-26T22:30:44Z",
+        "pushed_at": "2026-12-08T23:51:22Z"
+      },
+      "filtered": false,
+      "total_score": 74.0,
+      "detail_scores": {
+        "popularity": 100,
+        "usability": 78.0,
+        "practicality": 50.0,
+        "freshness": 60
+      }
+    },
+    {
+      "name": "Imbernoulli/fantastic-ml",
+      "type": "tool",
+      "platform": "GitHub",
+      "url": "https://github.com/Imbernoulli/fantastic-ml",
+      "summary": "FantasticML: machine-learning 研究 tasks for AI 智能体s (语言: Python)",
+      "popularity": {
+        "views": 81,
+        "likes": 81,
+        "comments": 3
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "medium",
+        "docs_quality": "medium",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "AI Agent"
+        ],
+        "maturity": "medium"
+      },
+      "freshness": {
+        "publish_date": "2026-12-02T09:00:20"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "metadata": {
+        "stars": 81,
+        "forks": 3,
+        "open_issues": 1,
+        "language": "Python",
+        "license": "apache-2.0",
+        "topics": [],
+        "created_at": "2026-12-02T09:00:20Z",
+        "pushed_at": "2026-12-08T06:46:59Z"
+      },
+      "filtered": false,
+      "total_score": 72.54,
+      "detail_scores": {
+        "popularity": 96.80999999999999,
+        "usability": 60.0,
+        "practicality": 50.0,
+        "freshness": 80
+      }
+    },
+    {
+      "name": "CapriChooms/CapriCore",
+      "type": "tool",
+      "platform": "GitHub",
+      "url": "https://github.com/CapriChooms/CapriCore",
+      "summary": "Capri — an AI desktop companion for Windows with local/API 模型s, Hugging Face, optional voice, memory and permission-based desktop tools. (语言: JavaScript) [标签: ai-assistant, cyberpunk, desktop-autom...",
+      "popularity": {
+        "views": 469,
+        "likes": 469,
+        "comments": 65
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "simple",
+        "docs_quality": "medium",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "语音识别",
+          "自动化"
+        ],
+        "maturity": "medium"
+      },
+      "freshness": {
+        "publish_date": "2026-11-08T17:17:24"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "metadata": {
+        "stars": 469,
+        "forks": 65,
+        "open_issues": 37,
+        "language": "JavaScript",
+        "license": "gpl-3.0",
+        "topics": [
+          "ai-assistant",
+          "cyberpunk",
+          "desktop-automation",
+          "desktop-companion",
+          "gguf",
+          "huggingface",
+          "local-llm",
+          "ollama",
+          "openai-compatible",
+          "text-to-speech",
+          "voice-assistant",
+          "windows"
+        ],
+        "created_at": "2026-11-08T17:17:24Z",
+        "pushed_at": "2026-12-09T00:39:40Z"
+      },
+      "filtered": false,
+      "total_score": 72.25,
+      "detail_scores": {
+        "popularity": 100,
+        "usability": 69.0,
+        "practicality": 52.0,
+        "freshness": 60
+      }
+    },
+    {
+      "name": "Carol-lyh/Jeveration",
+      "type": "tool",
+      "platform": "GitHub",
+      "url": "https://github.com/Carol-lyh/Jeveration",
+      "summary": "[arXiv] Jeveration: System One 模型s Now Generate. https://arxiv.org/abs/2611.24738 (语言: Python) [标签: dense-prediction, image-generation, image-to-image, pytorch, text-to-image]",
+      "popularity": {
+        "views": 304,
+        "likes": 304,
+        "comments": 24
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "medium",
+        "docs_quality": "excellent",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "图像理解",
+          "图像生成"
+        ],
+        "maturity": "medium"
+      },
+      "freshness": {
+        "publish_date": "2026-11-18T05:29:00"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "metadata": {
+        "stars": 304,
+        "forks": 24,
+        "open_issues": 3,
+        "language": "Python",
+        "license": "apache-2.0",
+        "topics": [
+          "dense-prediction",
+          "image-generation",
+          "image-to-image",
+          "pytorch",
+          "text-to-image",
+          "vision-language-model"
+        ],
+        "created_at": "2026-11-18T05:29:00Z",
+        "pushed_at": "2026-11-23T10:54:14Z"
+      },
+      "filtered": false,
+      "total_score": 72.25,
+      "detail_scores": {
+        "popularity": 100,
+        "usability": 69.0,
+        "practicality": 52.0,
+        "freshness": 60
+      }
+    },
+    {
+      "name": "nihui/h3image-ncnn-vulkan",
+      "type": "tool",
+      "platform": "GitHub",
+      "url": "https://github.com/nihui/h3image-ncnn-vulkan",
+      "summary": "ncnn implementation of MiniMax-H3-Image, with 文生图 and multi-reference image editing (语言: C++) [标签: amd, apple, h3-image, intel, linux]",
+      "popularity": {
+        "views": 218,
+        "likes": 218,
+        "comments": 23
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "medium",
+        "docs_quality": "excellent",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "图像生成"
+        ],
+        "maturity": "medium"
+      },
+      "freshness": {
+        "publish_date": "2026-11-13T06:17:57"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "metadata": {
+        "stars": 218,
+        "forks": 23,
+        "open_issues": 4,
+        "language": "C++",
+        "license": "apache-2.0",
+        "topics": [
+          "amd",
+          "apple",
+          "h3-image",
+          "intel",
+          "linux",
+          "macos",
+          "minimax-h3-image",
+          "ncnn",
+          "nvidia",
+          "vulkan",
+          "windows"
+        ],
+        "created_at": "2026-11-13T06:17:57Z",
+        "pushed_at": "2026-12-07T00:41:37Z"
+      },
+      "filtered": false,
+      "total_score": 71.75,
+      "detail_scores": {
+        "popularity": 100,
+        "usability": 69.0,
+        "practicality": 50.0,
+        "freshness": 60
+      }
+    },
+    {
+      "name": "phil-haderer/pxc",
+      "type": "tool",
+      "platform": "GitHub",
+      "url": "https://github.com/phil-haderer/pxc",
+      "summary": "Generative AI for PhotoCraft: text to image, expand, fill, remove, edit and upscale with local AI 模型s through ComfyUI. Results arrive as new layers. Windows and Linux (tested on Linux Mint). (语言: P...",
+      "popularity": {
+        "views": 263,
+        "likes": 263,
+        "comments": 20
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "medium",
+        "docs_quality": "medium",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "图像生成"
+        ],
+        "maturity": "medium"
+      },
+      "freshness": {
+        "publish_date": "2026-11-17T11:03:38"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "metadata": {
+        "stars": 263,
+        "forks": 20,
+        "open_issues": 6,
+        "language": "Python",
+        "license": "apache-2.0",
+        "topics": [
+          "ai",
+          "ai-art",
+          "comfyui",
+          "flux",
+          "generative-ai",
+          "image-editing",
+          "image-generation",
+          "inpainting",
+          "linux",
+          "local-ai",
+          "outpainting",
+          "photocraft",
+          "plugin",
+          "python",
+          "qwen-image",
+          "stable-diffusion",
+          "text-to-image",
+          "windows"
+        ],
+        "created_at": "2026-11-17T11:03:38Z",
+        "pushed_at": "2026-12-03T09:46:13Z"
+      },
+      "filtered": false,
+      "total_score": 69.5,
+      "detail_scores": {
+        "popularity": 100,
+        "usability": 60.0,
+        "practicality": 50.0,
+        "freshness": 60
+      }
+    },
+    {
+      "name": "alexturkey/z-image-turbo-pascal-4gb",
+      "type": "tool",
+      "platform": "GitHub",
+      "url": "https://github.com/alexturkey/z-image-turbo-pascal-4gb",
+      "summary": "Sınırsız Foto: Z-Image-Turbo (Q8_0, full quality) on a 4 GB GTX 1050 Ti laptop with 16 GB RAM. stable-扩散.cpp + cuDNN VAE, Windows, every number measured. Unofficial. Not affiliated with Tongyi-MAI,...",
+      "popularity": {
+        "views": 209,
+        "likes": 209,
+        "comments": 42
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "medium",
+        "docs_quality": "medium",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "图像生成"
+        ],
+        "maturity": "medium"
+      },
+      "freshness": {
+        "publish_date": "2026-11-14T19:17:47"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "metadata": {
+        "stars": 209,
+        "forks": 42,
+        "open_issues": 0,
+        "language": "Python",
+        "license": "apache-2.0",
+        "topics": [
+          "4gb-vram",
+          "cuda",
+          "cudnn",
+          "gguf",
+          "gtx-1050-ti",
+          "local-ai",
+          "low-vram",
+          "nvidia-pascal",
+          "stable-diffusion-cpp",
+          "text-to-image",
+          "z-image",
+          "z-image-turbo"
+        ],
+        "created_at": "2026-11-14T19:17:47Z",
+        "pushed_at": "2026-11-28T22:25:53Z"
+      },
+      "filtered": false,
+      "total_score": 69.5,
+      "detail_scores": {
+        "popularity": 100,
+        "usability": 60.0,
+        "practicality": 50.0,
+        "freshness": 60
+      }
+    },
+    {
+      "name": "CristianHilerio25/spam-mail-detector-ml",
+      "type": "tool",
+      "platform": "GitHub",
+      "url": "https://github.com/CristianHilerio25/spam-mail-detector-ml",
+      "summary": "机器学习 Spam Mail 检测 Engine for Desktop 部署 (语言: HTML) [标签: accuracy-score, algorithm, artificial-intelligence-algorithms, artificial-intelligence-models, artificial-intelligence-projects]",
+      "popularity": {
+        "views": 164,
+        "likes": 164,
+        "comments": 1
+      },
+      "usability": {
+        "difficulty": "hard",
+        "deployment": "medium",
+        "docs_quality": "excellent",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "自然语言处理"
+        ],
+        "maturity": "medium"
+      },
+      "freshness": {
+        "publish_date": "2026-11-26T23:58:05"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "metadata": {
+        "stars": 164,
+        "forks": 1,
+        "open_issues": 0,
+        "language": "HTML",
+        "license": "mit",
+        "topics": [
+          "accuracy-score",
+          "algorithm",
+          "artificial-intelligence-algorithms",
+          "artificial-intelligence-models",
+          "artificial-intelligence-projects",
+          "bash-script",
+          "detectany-kind",
+          "logistic-regression",
+          "nlp-machine-learning",
+          "numpy",
+          "spam",
+          "spam-classification",
+          "spam-detection",
+          "spam-filtering",
+          "spam-mail",
+          "spam-mail-classifier",
+          "spam-protection",
+          "tensorflow",
+          "tensorflow2",
+          "tfidf-vectorizer"
+        ],
+        "created_at": "2026-11-26T23:58:05Z",
+        "pushed_at": "2026-12-08T16:18:07Z"
+      },
+      "filtered": false,
+      "total_score": 67.75,
+      "detail_scores": {
+        "popularity": 100,
+        "usability": 53.0,
+        "practicality": 50.0,
+        "freshness": 60
+      }
+    },
+    {
+      "name": "irraz/vulnerator-ai",
+      "type": "tool",
+      "platform": "GitHub",
+      "url": "https://github.com/irraz/vulnerator-ai",
+      "summary": "自主 OODA-loop pentesting 智能体. Hermes brain, Kali + Playwright tools over MCP, ATT&CK as the Orient language. (语言: Python) [标签: ai-agents, autonomous-agents, kali-linux, llm-agents, offensive-security]",
+      "popularity": {
+        "views": 352,
+        "likes": 352,
+        "comments": 84
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "medium",
+        "docs_quality": "excellent",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "AI Agent"
+        ],
+        "maturity": "medium"
+      },
+      "freshness": {
+        "publish_date": "2026-10-15T15:07:57"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "metadata": {
+        "stars": 352,
+        "forks": 84,
+        "open_issues": 6,
+        "language": "Python",
+        "license": "mit",
+        "topics": [
+          "ai-agents",
+          "autonomous-agents",
+          "kali-linux",
+          "llm-agents",
+          "offensive-security",
+          "ooda-loop",
+          "pentesting",
+          "playwright",
+          "security"
+        ],
+        "created_at": "2026-10-15T15:07:57Z",
+        "pushed_at": "2026-12-07T03:13:16Z"
+      },
+      "filtered": false,
+      "total_score": 63.75,
+      "detail_scores": {
+        "popularity": 100,
+        "usability": 69.0,
+        "practicality": 50.0,
+        "freshness": 20
+      }
+    },
+    {
+      "name": "somastllc/nlp-for-machine-learning-bootcamp",
+      "type": "tool",
+      "platform": "GitHub",
+      "url": "https://github.com/somastllc/nlp-for-machine-learning-bootcamp",
+      "summary": "NLP for 机器学习 Bootcamp. (语言: Python) [标签: ai, bootcamp, machine-learning, nlp]",
+      "popularity": {
+        "views": 121,
+        "likes": 121,
+        "comments": 65
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "medium",
+        "docs_quality": "medium",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "自然语言处理"
+        ],
+        "maturity": "medium"
+      },
+      "freshness": {
+        "publish_date": "2026-10-20T19:48:09"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "metadata": {
+        "stars": 121,
+        "forks": 65,
+        "open_issues": 0,
+        "language": "Python",
+        "license": "other",
+        "topics": [
+          "ai",
+          "bootcamp",
+          "machine-learning",
+          "nlp"
+        ],
+        "created_at": "2026-10-20T19:48:09Z",
+        "pushed_at": "2026-12-08T18:13:03Z"
+      },
+      "filtered": false,
+      "total_score": 61.5,
+      "detail_scores": {
+        "popularity": 100,
+        "usability": 60.0,
+        "practicality": 50.0,
+        "freshness": 20
+      },
+      "collected_on": "2026-11-01"
+    },
+    {
+      "name": "Barry81-666/kaggle-portfolio",
+      "type": "tool",
+      "platform": "GitHub",
+      "url": "https://github.com/Barry81-666/kaggle-portfolio",
+      "summary": "Curated Kaggle projects in computational biology, medical imaging, data science and 机器学习. (语言: Jupyter Notebook)",
+      "popularity": {
+        "views": 100,
+        "likes": 100,
+        "comments": 0
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "medium",
+        "docs_quality": "medium",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "数据处理"
+        ],
+        "maturity": "medium"
+      },
+      "freshness": {
+        "publish_date": "2026-10-24T14:00:16"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "metadata": {
+        "stars": 100,
+        "forks": 0,
+        "open_issues": 0,
+        "language": "Jupyter Notebook",
+        "license": "",
+        "topics": [],
+        "created_at": "2026-10-24T14:00:16Z",
+        "pushed_at": "2026-12-01T17:23:01Z"
+      },
+      "filtered": false,
+      "total_score": 61.5,
+      "detail_scores": {
+        "popularity": 100,
+        "usability": 60.0,
+        "practicality": 50.0,
+        "freshness": 20
+      },
+      "collected_on": "2026-11-05"
     }
   ]
 }
