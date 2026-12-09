@@ -1,246 +1,6 @@
 {
   "selected_items": [
     {
-      "name": "几乎跟播放一样快！苹果放出开放权重FastFrames，单卡每秒约28帧",
-      "type": "news",
-      "platform": "新智元",
-      "url": "https://www.aiera.com.cn/asi-item.html?id=f41b50b6",
-      "summary": "苹果在Hugging Face开源自回归视频扩散模型家族FastFrames，含1.3B与14B两档，直出480p；1.3B在单张B200上每帧仅36毫秒，画质可对标慢近8倍的模型。",
-      "popularity": {
-        "views": 3027,
-        "likes": 0,
-        "comments": 0
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "medium",
-        "docs_quality": "excellent",
-        "requires_coding": false
-      },
-      "practicality": {
-        "scope": "wide",
-        "scenarios": [
-          "实时视频生成",
-          "推理加速",
-          "开放权重部署"
-        ],
-        "maturity": "stable"
-      },
-      "freshness": {
-        "publish_date": "2026-11-22T04:09:00"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "collected_on": "2026-11-22",
-      "filtered": false,
-      "total_score": 65.83,
-      "detail_scores": {
-        "popularity": 30.270000000000003,
-        "usability": 69.0,
-        "practicality": 78.0,
-        "freshness": 100
-      },
-      "title_zh": "苹果放出开放权重 FastFrames：单卡每秒约 28 帧，几乎跟上播放速度",
-      "summary_zh": "苹果在 Hugging Face 开源自回归视频扩散模型家族 FastFrames，提供 1.3B 与 14B 两档并直出 480p；1.3B 在单张 B200 上每帧仅需 36 毫秒（约每秒 28 帧），画质可对标慢近 8 倍的模型，适合实时交互式视频应用部署。",
-      "selected_on": "2026-11-22"
-    },
-    {
-      "name": "一天打完数百场真机对抗，GPT-6.2 Astra直接冲上SO-101 Elo榜首",
-      "type": "news",
-      "platform": "新智元",
-      "url": "https://www.aiera.com.cn/asi-item.html?id=927b70ad",
-      "summary": "GPT-6.2 Astra在RoboColosseum的SO-101机械臂Elo榜升至第一：一天内在真实环境跑完数百场头对头对抗，Greg Brockman转发称其为面向机器人的GPT-6.2。",
-      "popularity": {
-        "views": 3611,
-        "likes": 0,
-        "comments": 0
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "medium",
-        "docs_quality": "excellent",
-        "requires_coding": false
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "机械臂真机评测",
-          "头对头Elo排行",
-          "VLA能力验证"
-        ],
-        "maturity": "experimental"
-      },
-      "freshness": {
-        "publish_date": "2026-11-21T07:45:00"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "collected_on": "2026-11-22",
-      "filtered": false,
-      "total_score": 59.33,
-      "detail_scores": {
-        "popularity": 36.11,
-        "usability": 69.0,
-        "practicality": 45.0,
-        "freshness": 100
-      },
-      "title_zh": "一天数百场真机对抗，GPT-6.2 Astra 登顶 SO-101 Elo 榜首",
-      "summary_zh": "在 RoboColosseum 的 SO-101 机械臂 Elo 榜上，GPT-6.2 Astra 用一天时间在真实环境完成数百场头对头对抗后升至第一，OpenAI 总裁 Greg Brockman 转发称其为面向机器人领域的 GPT-6.2；具体任务集与对手尚未公布。",
-      "selected_on": "2026-11-22"
-    },
-    {
-      "name": "美国AI音乐巨头进军视频生成，底层模型来自中国MiniMax",
-      "type": "news",
-      "platform": "量子位",
-      "url": "https://www.qbitai.com/2026/11/511722.html",
-      "summary": "Suno推出视觉创作工具Visuals，底层由MiniMax开源视频模型H3微调为H3 Move，支持口型同步与最长15秒成片；H3统一理解文本图像视频音频，最高2K。",
-      "popularity": {
-        "views": 0,
-        "likes": 0,
-        "comments": 0
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "medium",
-        "docs_quality": "excellent",
-        "requires_coding": false
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "视频生成",
-          "开源模型商用微调",
-          "音画同步"
-        ],
-        "maturity": "stable"
-      },
-      "freshness": {
-        "publish_date": "2026-11-22T06:01:51"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "collected_on": "2026-11-22",
-      "filtered": false,
-      "total_score": 53.0,
-      "detail_scores": {
-        "popularity": 0.0,
-        "usability": 69.0,
-        "practicality": 63.0,
-        "freshness": 100
-      },
-      "title_zh": "Suno 进军视频生成，底层模型来自中国 MiniMax H3",
-      "summary_zh": "Suno 推出视觉创作工具 Visuals，底层基于 MiniMax 今年 8 月开源的视频模型 H3 微调为 H3 Move，支持演唱口型同步、最长 15 秒成片与时间轴编排；H3 可统一理解文本、图像、视频与音频，最高支持 2K 分辨率。",
-      "selected_on": "2026-11-22"
-    },
-    {
-      "name": "米哈游发了个VLA论文",
-      "type": "news",
-      "platform": "量子位",
-      "url": "https://www.qbitai.com/2026/11/511740.html",
-      "summary": "米哈游公开通用视觉-语言-动作模型Gamer，基于Qwen3-VL-8B，经继续预训练、微调与TA-GRPO强化三阶段，配稀疏思考与记忆摘要，50小时崩铁长任务自主率超95%。",
-      "popularity": {
-        "views": 0,
-        "likes": 0,
-        "comments": 0
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "medium",
-        "docs_quality": "excellent",
-        "requires_coding": false
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "游戏智能体",
-          "长程任务决策",
-          "VLA训练范式"
-        ],
-        "maturity": "experimental"
-      },
-      "freshness": {
-        "publish_date": "2026-11-21T00:25:26"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "collected_on": "2026-11-22",
-      "filtered": false,
-      "total_score": 48.5,
-      "detail_scores": {
-        "popularity": 0.0,
-        "usability": 69.0,
-        "practicality": 45.0,
-        "freshness": 100
-      },
-      "title_zh": "米哈游发布通用 VLA 模型 Gamer：8B 模型连续游玩 50 小时自主率超 95%",
-      "summary_zh": "米哈游公开通用视觉-语言-动作基础模型 Gamer：以 Qwen3-VL-8B 为骨干，经继续预训练、SFT 与 TA-GRPO 强化学习三阶段训练，配合稀疏思维链、记忆摘要与 Streaming-vLLM 推理，在《崩坏：星穹铁道》50 小时长程任务中自主游玩成功率超 95%，跨游戏平均得分 29.5 对 17.6。",
-      "selected_on": "2026-11-22"
-    },
-    {
-      "name": "GPT-6.2 Astra再次暴击具身模型：16项任务成功率较GPT-6 Astra翻倍",
-      "type": "news",
-      "platform": "量子位",
-      "url": "https://www.qbitai.com/2026/11/511779.html",
-      "summary": "GPT-6.2 Astra在XDOF Ember-0双臂16项真机任务成功率由19.6%升至41.2%，首次完成打结与T恤展开，延迟从15秒降至10.1秒，登顶SO-101 Elo榜。",
-      "popularity": {
-        "views": 0,
-        "likes": 0,
-        "comments": 0
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "medium",
-        "docs_quality": "excellent",
-        "requires_coding": false
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "双臂机器人操作",
-          "真机评测",
-          "VLA推理延迟"
-        ],
-        "maturity": "experimental"
-      },
-      "freshness": {
-        "publish_date": "2026-11-21T14:35:59"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "collected_on": "2026-11-22",
-      "filtered": false,
-      "total_score": 48.5,
-      "detail_scores": {
-        "popularity": 0.0,
-        "usability": 69.0,
-        "practicality": 45.0,
-        "freshness": 100
-      },
-      "title_zh": "GPT-6.2 Astra 真机双臂成绩：16 项任务成功率较 GPT-6 Astra 翻倍",
-      "summary_zh": "GPT-6.2 Astra 在 XDOF Ember-0 双臂平台的 16 项真机任务上将成功率从 19.6% 提升至 41.2%，首次完成打结、T 恤展开等精细操作，夹面包任务由 10% 升至 90%，单步延迟从 15 秒降至 10.1 秒，并在 SO-101 Elo 榜登顶。",
-      "selected_on": "2026-11-22"
-    },
-    {
       "name": "NeurIPS 2026 | F2G-Pose：一次前向预测物体位姿、尺寸与完整形状",
       "type": "news",
       "platform": "机器之心",
@@ -1803,6 +1563,249 @@
       "selected_on": "2026-12-09",
       "title_zh": "阿里 HappyWan 实测：45 秒长视频与 70 个全模态参考",
       "summary_zh": "阿里 HappyHorse 与 Wan 团队合并后首款视频模型支持 45 秒直出和最多 70 张图片、视频、音频参考，在多角色调度、复杂动作和品牌广告生成上接近 SOTA，刊例价 0.6 元每秒。"
+    },
+    {
+      "name": "物理AI第一章，为什么是智驾？",
+      "type": "news",
+      "platform": "36氪",
+      "url": "https://www.36kr.com/p/4102808980129537",
+      "summary": "36氪分析智驾作为物理AI首个规模落地场景，讨论VLA、VLM、世界模型与视觉感知的迁移难点：数据权属、算法泛化、本体差异和场景碎片化。",
+      "popularity": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0
+      },
+      "usability": {
+        "difficulty": "easy",
+        "deployment": "simple",
+        "docs_quality": "medium",
+        "requires_coding": false
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "VLA",
+          "VLM",
+          "视觉感知",
+          "产业分析"
+        ],
+        "maturity": "medium"
+      },
+      "freshness": {
+        "publish_date": "2026-12-08T08:44:00"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "collected_on": "2026-12-10",
+      "filtered": false,
+      "total_score": 54.25,
+      "detail_scores": {
+        "popularity": 0.0,
+        "usability": 81.0,
+        "practicality": 56.0,
+        "freshness": 100
+      },
+      "selected_on": "2026-12-10",
+      "title_zh": "物理AI第一章，为什么是智驾？",
+      "summary_zh": "36氪梳理智驾走向物理AI的商业与技术路径，指出VLA、VLM和世界模型迁移到机器人时仍面临数据权属、算法泛化、本体差异和场景碎片化四道难关。"
+    },
+    {
+      "name": "D-FINE 细粒度检测实战（下）：土星云SE110S 三机型 16.3ms 实测——校准集教训、量化参数与三个被问住的问题",
+      "type": "news",
+      "platform": "CSDN",
+      "url": "https://blog.csdn.net/SaturnCloud/article/details/172043886",
+      "summary": "CSDN实战详解D-FINE细粒度缺陷检测在土星云SE110S三款边缘设备的部署：校准集必须用现场图，INT8实测全链路16.3ms，并给出量化参数与验布节拍预算。",
+      "popularity": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "medium",
+        "docs_quality": "excellent",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "工业检测",
+          "缺陷检测",
+          "边缘部署",
+          "量化"
+        ],
+        "maturity": "stable"
+      },
+      "freshness": {
+        "publish_date": "2026-12-08T11:39:14"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "collected_on": "2026-12-10",
+      "filtered": false,
+      "total_score": 53.5,
+      "detail_scores": {
+        "popularity": 0.0,
+        "usability": 69.0,
+        "practicality": 65.0,
+        "freshness": 100
+      },
+      "selected_on": "2026-12-10",
+      "title_zh": "D-FINE 细粒度检测实战（下）：土星云SE110S 三机型 16.3ms 实测",
+      "summary_zh": "实战记录D-FINE在土星云SE110S三款边缘设备上的部署：校准集须用现场图像，INT8全链路最快16.3毫秒，并给出量化参数与验布节拍预算。"
+    },
+    {
+      "name": "计算机视觉的GPT时刻？CMU伯克利团队发布通用视频模型可解100视觉任务",
+      "type": "news",
+      "platform": "机器之心",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651079394&idx=2&sn=f085bf39f1a82dd746cebed3fd081a75",
+      "summary": "CMU、伯克利等机构发布通用视频推理模型Omni-Reason-1，用视频到视频统一接口处理检测、分割、深度与跟踪等百余项CV任务，开源权重与基准。",
+      "popularity": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0
+      },
+      "usability": {
+        "difficulty": "hard",
+        "deployment": "medium",
+        "docs_quality": "excellent",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "wide",
+        "scenarios": [
+          "计算机视觉",
+          "视频推理",
+          "目标跟踪",
+          "深度估计"
+        ],
+        "maturity": "experimental"
+      },
+      "freshness": {
+        "publish_date": "2026-12-09T19:02:00"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "collected_on": "2026-12-10",
+      "filtered": false,
+      "total_score": 48.75,
+      "detail_scores": {
+        "popularity": 0.0,
+        "usability": 53.0,
+        "practicality": 62.0,
+        "freshness": 100
+      },
+      "selected_on": "2026-12-10",
+      "title_zh": "计算机视觉的GPT时刻？通用视频模型可解100视觉任务",
+      "summary_zh": "机器之心报道CMU、伯克利等机构推出Omni-Reason-1，用统一的视频到视频接口处理百余项计算机视觉任务，并开放模型权重、数据和基准。"
+    },
+    {
+      "name": "复旦系物理AI公司极目天舒GEMTRIX获数千万元天使投资，纯视觉端侧大脑开辟规模化落地新路径",
+      "type": "news",
+      "platform": "36氪",
+      "url": "https://36kr.com/p/4103140252796417",
+      "summary": "复旦系极目天舒获数千万元天使轮，主推纯视觉端侧大脑：以单目摄像头为输入、双隐式共享表征，1.2亿参数内核在20W以内端侧平台实时决策，感知硬件成本可降60%至80%。",
+      "popularity": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "medium",
+        "docs_quality": "medium",
+        "requires_coding": false
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "机器视觉",
+          "机器人导航",
+          "端侧部署"
+        ],
+        "maturity": "medium"
+      },
+      "freshness": {
+        "publish_date": "2026-12-08T15:43:00"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "collected_on": "2026-12-09",
+      "filtered": false,
+      "total_score": 48.5,
+      "detail_scores": {
+        "popularity": 0.0,
+        "usability": 60.0,
+        "practicality": 54.0,
+        "freshness": 100
+      },
+      "selected_on": "2026-12-10",
+      "title_zh": "复旦系极目天舒获天使投资，纯视觉端侧大脑开辟规模化落地路径",
+      "summary_zh": "36氪报道复旦系极目天舒获数千万元天使轮，主推纯视觉端侧大脑：1.2亿参数内核可在20W以内平台实时决策，感知硬件成本有望降低60%至80%。"
+    },
+    {
+      "name": "觅蜂助力破壳Poke-Aurora，以数据支撑零样本泛化",
+      "type": "news",
+      "platform": "机器之心",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-09-15",
+      "summary": "觅蜂为破壳Poke-Aurora提供真机数据，支撑视觉观测、动作轨迹与环境反馈一致的多源训练，该模型登上Robocurve真机榜首。",
+      "popularity": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "medium",
+        "docs_quality": "medium",
+        "requires_coding": false
+      },
+      "practicality": {
+        "scope": "narrow",
+        "scenarios": [
+          "具身智能",
+          "视觉观测",
+          "训练数据"
+        ],
+        "maturity": "medium"
+      },
+      "freshness": {
+        "publish_date": "2026-12-09T00:00:00"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "collected_on": "2026-12-10",
+      "filtered": false,
+      "total_score": 44.75,
+      "detail_scores": {
+        "popularity": 0.0,
+        "usability": 60.0,
+        "practicality": 39.0,
+        "freshness": 100
+      },
+      "selected_on": "2026-12-10",
+      "title_zh": "觅蜂助力破壳Poke-Aurora，以数据支撑零样本泛化",
+      "summary_zh": "机器之心报道觅蜂为Poke-Aurora提供真机训练数据，支撑视觉观测、动作轨迹与环境反馈一致的多源训练，助力模型获得零样本泛化能力。"
     }
   ],
   "pending_items": [
@@ -1986,51 +1989,6 @@
       }
     },
     {
-      "name": "复旦系物理AI公司极目天舒GEMTRIX获数千万元天使投资，纯视觉端侧大脑开辟规模化落地新路径",
-      "type": "news",
-      "platform": "36氪",
-      "url": "https://36kr.com/p/4103140252796417",
-      "summary": "复旦系极目天舒获数千万元天使轮，主推纯视觉端侧大脑：以单目摄像头为输入、双隐式共享表征，1.2 亿参数内核在 20W 以内端侧平台实时决策，感知硬件成本可降 60% 至 80%。",
-      "popularity": {
-        "views": 0,
-        "likes": 0,
-        "comments": 0
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "medium",
-        "docs_quality": "medium",
-        "requires_coding": false
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "机器视觉",
-          "机器人导航",
-          "端侧部署"
-        ],
-        "maturity": "medium"
-      },
-      "freshness": {
-        "publish_date": "2026-12-08T15:43:00"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "collected_on": "2026-12-09",
-      "filtered": false,
-      "total_score": 48.5,
-      "detail_scores": {
-        "popularity": 0.0,
-        "usability": 60.0,
-        "practicality": 54.0,
-        "freshness": 100
-      }
-    },
-    {
       "name": "从looped到回环：脸谱心智发布回环模型基准LoopBench",
       "type": "news",
       "platform": "量子位",
@@ -2162,6 +2120,142 @@
         "usability": 60.0,
         "practicality": 45.0,
         "freshness": 80
+      }
+    },
+    {
+      "name": "国产灵巧手赛道跑出黑马！成立半年，在迪拜爆火！",
+      "type": "news",
+      "platform": "量子位",
+      "url": "https://www.qbitai.com/2026/12/516225.html",
+      "summary": "量子位报道中科院背景Hyperhands发布F1灵巧手，配备腕部视觉与全手触觉，支持视觉跟随和遥操作数据采集，用于训练灵巧操作技能模型。",
+      "popularity": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "medium",
+        "docs_quality": "medium",
+        "requires_coding": false
+      },
+      "practicality": {
+        "scope": "narrow",
+        "scenarios": [
+          "机器人视觉",
+          "灵巧操作",
+          "数据采集"
+        ],
+        "maturity": "medium"
+      },
+      "freshness": {
+        "publish_date": "2026-12-09T23:49:30"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "collected_on": "2026-12-10",
+      "filtered": false,
+      "total_score": 44.75,
+      "detail_scores": {
+        "popularity": 0.0,
+        "usability": 60.0,
+        "practicality": 39.0,
+        "freshness": 100
+      }
+    },
+    {
+      "name": "长程机器人智能体新基准｜RoboEscape：让大模型操控机器人逃密室，最强的也只逃出18.8%",
+      "type": "news",
+      "platform": "机器之心",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651079314&idx=3&sn=4957744bfe273206f7b4e1cff505009b",
+      "summary": "复旦、清华与美团提出RoboEscape，用可验证密室基准评测大模型操控机器人的长程视觉规划能力；560局测试多房间最高逃脱率仅18.8%，代码数据开源。",
+      "popularity": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0
+      },
+      "usability": {
+        "difficulty": "hard",
+        "deployment": "medium",
+        "docs_quality": "excellent",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "VLA",
+          "机器人视觉",
+          "长程规划"
+        ],
+        "maturity": "experimental"
+      },
+      "freshness": {
+        "publish_date": "2026-12-09T12:00:00"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "collected_on": "2026-12-10",
+      "filtered": false,
+      "total_score": 44.5,
+      "detail_scores": {
+        "popularity": 0.0,
+        "usability": 53.0,
+        "practicality": 45.0,
+        "freshness": 100
+      }
+    },
+    {
+      "name": "Spotter 的分析",
+      "type": "news",
+      "platform": "CSDN",
+      "url": "https://damodev.csdn.net/6b182d13e5f4ca4eff96db2e.html",
+      "summary": "CSDN解析Spotter架构：冻结的VLA/世界动作模型持续执行，VLM并行旁观，出错时接管并用运动原语修复；真机Franka三任务成功率从53%升至83%。",
+      "popularity": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0
+      },
+      "usability": {
+        "difficulty": "hard",
+        "deployment": "medium",
+        "docs_quality": "medium",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "VLA",
+          "VLM",
+          "机器人视觉",
+          "错误恢复"
+        ],
+        "maturity": "experimental"
+      },
+      "freshness": {
+        "publish_date": "2026-12-09T00:15:00"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "collected_on": "2026-12-10",
+      "filtered": false,
+      "total_score": 42.75,
+      "detail_scores": {
+        "popularity": 0.0,
+        "usability": 44.0,
+        "practicality": 47.0,
+        "freshness": 100
       }
     }
   ]
