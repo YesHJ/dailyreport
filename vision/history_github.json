@@ -1,325 +1,6 @@
 {
   "selected_items": [
     {
-      "name": "bingaochen/Astra-on-RoboMME",
-      "type": "tool",
-      "platform": "GitHub",
-      "url": "https://github.com/bingaochen/Astra-on-RoboMME",
-      "summary": "A three-tier system for memory-augmented robotic manipulation: Astra plans, a small VLM monitors, and a VLA acts. 79.13% success on RoboMME. (语言: Python)",
-      "popularity": {
-        "views": 32,
-        "likes": 32,
-        "comments": 3
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "medium",
-        "docs_quality": "excellent",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "视觉语言模型",
-          "视觉-语言-动作"
-        ],
-        "maturity": "medium"
-      },
-      "freshness": {
-        "publish_date": "2026-09-21T19:32:30"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "metadata": {
-        "stars": 32,
-        "forks": 3,
-        "open_issues": 0,
-        "language": "Python",
-        "license": "apache-2.0",
-        "topics": [],
-        "created_at": "2026-09-21T19:32:30Z",
-        "pushed_at": "2026-11-05T07:44:21Z"
-      },
-      "filtered": false,
-      "total_score": 48.45,
-      "detail_scores": {
-        "popularity": 47.32,
-        "usability": 69.0,
-        "practicality": 52.0,
-        "freshness": 20
-      },
-      "collected_on": "2026-11-05",
-      "selected_on": "2026-11-16",
-      "title_zh": "Astra-on-RoboMME：Astra 规划 + 小 VLM 监控 + VLA 执行的记忆增强操作三层系统",
-      "summary_zh": "官方描述给出一套三层记忆增强机器人操作方案：Astra 负责任务规划，小型 VLM 负责过程监控（视觉核验），VLA 模型负责落地动作，在 RoboMME 基准上报告 79.13% 成功率。Python、Apache-2.0，32 star，2026-09-21 创建、2026-11-05 最近推送，适合关注 VLM 与 VLA 分工协同的部署架构。"
-    },
-    {
-      "name": "Zhong-Chenchen/DIVE",
-      "type": "tool",
-      "platform": "GitHub",
-      "url": "https://github.com/Zhong-Chenchen/DIVE",
-      "summary": "[Arxiv ] Code for \"DIVE: Dynamic Iterative Visual Evidence Construction for Efficient 视觉语言模型s\" (语言: Python)",
-      "popularity": {
-        "views": 34,
-        "likes": 34,
-        "comments": 0
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "medium",
-        "docs_quality": "medium",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "视觉语言模型"
-        ],
-        "maturity": "medium"
-      },
-      "freshness": {
-        "publish_date": "2026-08-01T09:46:51"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "metadata": {
-        "stars": 34,
-        "forks": 0,
-        "open_issues": 1,
-        "language": "Python",
-        "license": "apache-2.0",
-        "topics": [],
-        "created_at": "2026-08-01T09:46:51Z",
-        "pushed_at": "2026-10-21T07:47:53Z"
-      },
-      "filtered": false,
-      "total_score": 41.8,
-      "detail_scores": {
-        "popularity": 34.34,
-        "usability": 60.0,
-        "practicality": 50.0,
-        "freshness": 20
-      },
-      "_source": "pending",
-      "collected_on": "2026-10-30",
-      "selected_on": "2026-11-16",
-      "title_zh": "DIVE：面向高效视觉语言模型的动态迭代视觉证据构建",
-      "summary_zh": "论文《DIVE: Dynamic Iterative Visual Evidence Construction for Efficient Vision-Language Models》的官方代码，核心是按推理过程动态、迭代地构建视觉证据，从而在保持精度的同时压缩 VLM 的视觉计算开销。Python、Apache-2.0，34 star，2026-08-01 创建、2026-10-21 最近推送。"
-    },
-    {
-      "name": "Xeakaes/computer-use-for-all-agents",
-      "type": "tool",
-      "platform": "GitHub",
-      "url": "https://github.com/Xeakaes/computer-use-for-all-agents",
-      "summary": "Give any AI agent general-purpose computer use: live screen perception (OCR, vision frames, MJPEG stream) plus safety-gated mouse, keyboard, window, virtual-desktop and game-mode control over a loc...",
-      "popularity": {
-        "views": 10,
-        "likes": 10,
-        "comments": 0
-      },
-      "usability": {
-        "difficulty": "easy",
-        "deployment": "simple",
-        "docs_quality": "medium",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "文字识别",
-          "姿态估计"
-        ],
-        "maturity": "medium"
-      },
-      "freshness": {
-        "publish_date": "2026-09-15T13:58:50"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "metadata": {
-        "stars": 10,
-        "forks": 0,
-        "open_issues": 0,
-        "language": "Python",
-        "license": "mit",
-        "topics": [
-          "agent-tools",
-          "ai-agents",
-          "automation",
-          "computer-use",
-          "desktop-automation",
-          "gui-automation",
-          "llm-tools",
-          "mcp",
-          "ocr",
-          "python",
-          "remote-control",
-          "screen-capture",
-          "vision",
-          "windows"
-        ],
-        "created_at": "2026-09-15T13:58:50Z",
-        "pushed_at": "2026-10-29T08:14:55Z"
-      },
-      "filtered": false,
-      "total_score": 40.28,
-      "detail_scores": {
-        "popularity": 10.1,
-        "usability": 81.0,
-        "practicality": 52.0,
-        "freshness": 20
-      },
-      "_source": "pending",
-      "collected_on": "2026-11-14",
-      "selected_on": "2026-11-16",
-      "title_zh": "computer-use-for-all-agents：为任意 AI 智能体提供通用电脑操作能力",
-      "summary_zh": "以实时屏幕感知为输入（OCR 文本、视觉帧、MJPEG 屏幕流），向智能体提供带安全门控的鼠标、键盘、窗口、虚拟桌面乃至游戏模式控制，可本地接入并通过 MCP 暴露；标签含 screen-capture、vision、ocr、gui-automation、remote-control、mcp，属于典型「视觉感知驱动 GUI 操作」方案。MIT，10 star，2026-09-15 创建、2026-10-29 最近推送。"
-    },
-    {
-      "name": "OrderG-X/dsh-mac-computer-use",
-      "type": "tool",
-      "platform": "GitHub",
-      "url": "https://github.com/OrderG-X/dsh-mac-computer-use",
-      "summary": "Vision-first desktop computer use for DSH on macOS: OCR text targeting, set-of-mark indices, 11 desktop_* tools and a visible cursor. No accessibility tree. · 让 DSH 看着屏幕操作你的 Mac。 (语言: Swift) [标签: a...",
-      "popularity": {
-        "views": 11,
-        "likes": 11,
-        "comments": 1
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "medium",
-        "docs_quality": "excellent",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "文字识别"
-        ],
-        "maturity": "medium"
-      },
-      "freshness": {
-        "publish_date": "2026-10-10T09:36:38"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "metadata": {
-        "stars": 11,
-        "forks": 1,
-        "open_issues": 0,
-        "language": "Swift",
-        "license": "mit",
-        "topics": [
-          "accessibility",
-          "agent-tools",
-          "ai-agent",
-          "automation",
-          "computer-use",
-          "computer-use-agent",
-          "cursor",
-          "deepseek",
-          "deepseek-harness",
-          "desktop-automation",
-          "dsh",
-          "dsh-plugin",
-          "mac-automation",
-          "macos",
-          "ocr",
-          "screenshot",
-          "swift"
-        ],
-        "created_at": "2026-10-10T09:36:38Z",
-        "pushed_at": "2026-11-12T14:10:28Z"
-      },
-      "filtered": false,
-      "total_score": 38.58,
-      "detail_scores": {
-        "popularity": 16.11,
-        "usability": 69.0,
-        "practicality": 50.0,
-        "freshness": 20
-      },
-      "_source": "pending",
-      "collected_on": "2026-11-11",
-      "selected_on": "2026-11-16",
-      "title_zh": "dsh-mac-computer-use：macOS 上视觉优先的桌面 computer use",
-      "summary_zh": "面向 DSH 的「看着屏幕操作 Mac」实现：用 OCR 做文本定位、set-of-mark 索引标注可点元素，提供 11 个 desktop_* 工具并显示可见光标，明确不依赖系统无障碍树（accessibility tree），因此对纯视觉方案更友好。Swift、MIT，11 star，2026-10-10 创建、2026-11-12 最近推送。"
-    },
-    {
-      "name": "scy-v/VLA-Precision",
-      "type": "tool",
-      "platform": "GitHub",
-      "url": "https://github.com/scy-v/VLA-Precision",
-      "summary": "VLA-Precision: Asymmetric Co-Bootstrapping for Efficient Real-World Online RL of 视觉-语言-动作 模型s (语言: Python)",
-      "popularity": {
-        "views": 102,
-        "likes": 102,
-        "comments": 10
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "medium",
-        "docs_quality": "medium",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "视觉-语言-动作",
-          "视觉语言模型"
-        ],
-        "maturity": "medium"
-      },
-      "freshness": {
-        "publish_date": "2026-09-02T08:40:01"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "metadata": {
-        "stars": 102,
-        "forks": 10,
-        "open_issues": 1,
-        "language": "Python",
-        "license": "apache-2.0",
-        "topics": [],
-        "created_at": "2026-09-02T08:40:01Z",
-        "pushed_at": "2026-11-06T10:11:47Z"
-      },
-      "collected_on": "2026-11-06",
-      "filtered": false,
-      "total_score": 62.0,
-      "detail_scores": {
-        "popularity": 100,
-        "usability": 60.0,
-        "practicality": 52.0,
-        "freshness": 20
-      },
-      "title_zh": "VLA-Precision：视觉-语言-动作模型真机在线强化学习的不对称协同自举框架",
-      "summary_zh": "论文《VLA-Precision: Asymmetric Co-Bootstrapping for Efficient Real-World Online RL of Vision-Language-Action Models》（arXiv:2609.04355）官方实现，Python / Apache-2.0，102 star，最近推送 2026-11-06；README 给出 UR5e/UR7e 等机械臂键盘遥操作与 LeRobot 格式示教数据采集脚本，配套项目主页 https://vla-precision.github.io/ ，把 VLA 策略从离线模仿学习推进到真机在线强化学习。",
-      "selected_on": "2026-11-17"
-    },
-    {
       "name": "monurcan/simit_paper",
       "type": "tool",
       "platform": "GitHub",
@@ -2751,6 +2432,325 @@
       "selected_on": "2026-12-09",
       "title_zh": "SpatialArena：几何基础模型的统一评测场",
       "summary_zh": "面向单目深度、视频深度、前馈 3D/4D 重建和视觉语言几何预测的开放基准：统一数据、指标与对齐规则，覆盖 5 类任务、23 个公开数据集加自采数据、约 42 万张图像，已评测 52 个模型并提供排行榜。"
+    },
+    {
+      "name": "dyfcalid/code-any-shape",
+      "type": "tool",
+      "platform": "GitHub",
+      "url": "https://github.com/dyfcalid/code-any-shape",
+      "summary": "✏️ Code Any Shape: one image in, an editable 三维 program out. A 4B 视觉语言模型 that writes GeoFunc programs (executed in Blender) in a single forward pass. (语言: Python) [标签: 3d, 3d-generation, blender, c...",
+      "collected_on": "2026-12-10",
+      "popularity": {
+        "views": 73,
+        "likes": 73,
+        "comments": 2
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "medium",
+        "docs_quality": "excellent",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "视觉语言模型",
+          "三维视觉"
+        ],
+        "maturity": "medium"
+      },
+      "freshness": {
+        "publish_date": "2026-12-07T22:38:14"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "metadata": {
+        "stars": 73,
+        "forks": 2,
+        "open_issues": 2,
+        "language": "Python",
+        "license": "apache-2.0",
+        "topics": [
+          "3d",
+          "3d-generation",
+          "blender",
+          "cad",
+          "code-generation",
+          "computer-vision",
+          "geofunc",
+          "image-to-3d",
+          "procedural-modeling",
+          "program-synthesis",
+          "reinforcement-learning",
+          "vision-language-model"
+        ],
+        "created_at": "2026-12-07T22:38:14Z",
+        "pushed_at": "2026-12-08T08:21:58Z"
+      },
+      "filtered": false,
+      "total_score": 71.37,
+      "detail_scores": {
+        "popularity": 83.73000000000002,
+        "usability": 69.0,
+        "practicality": 52.0,
+        "freshness": 80
+      },
+      "selected_on": "2026-12-10",
+      "title_zh": "Code Any Shape：单张图像生成可编辑三维程序",
+      "summary_zh": "4B视觉语言模型将单张图片转成可在 Blender 中执行的 GeoFunc 程序，一次前向推理即可生成可编辑的三维模型。"
+    },
+    {
+      "name": "Tencent/WeVisOne-VL",
+      "type": "tool",
+      "platform": "GitHub",
+      "url": "https://github.com/Tencent/WeVisOne-VL",
+      "summary": "WeVisOne-VL unifies object-level and pixel-level perception from points and boxes to masks and alpha mattes. (语言: Jupyter Notebook) [标签: vision-language-model]",
+      "collected_on": "2026-12-10",
+      "popularity": {
+        "views": 1383,
+        "likes": 1383,
+        "comments": 118
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "medium",
+        "docs_quality": "excellent",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "wide",
+        "scenarios": [
+          "视觉语言模型",
+          "图像分割",
+          "目标检测",
+          "抠图"
+        ],
+        "maturity": "medium"
+      },
+      "freshness": {
+        "publish_date": "2026-10-22T08:58:16"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "metadata": {
+        "stars": 1383,
+        "forks": 118,
+        "open_issues": 12,
+        "language": "Jupyter Notebook",
+        "license": "other",
+        "topics": [
+          "vision-language-model"
+        ],
+        "created_at": "2026-10-22T08:58:16Z",
+        "pushed_at": "2026-11-24T07:28:04Z"
+      },
+      "filtered": false,
+      "total_score": 69.0,
+      "detail_scores": {
+        "popularity": 100,
+        "usability": 69.0,
+        "practicality": 71.0,
+        "freshness": 20
+      },
+      "selected_on": "2026-12-10",
+      "title_zh": "WeVisOne-VL：统一对象与像素级感知的视觉语言模型",
+      "summary_zh": "腾讯微信视觉团队推出的统一视觉语言模型，把点、框、掩码和抠图等对象级与像素级感知整合到同一模型中。"
+    },
+    {
+      "name": "starsholic/AeroRSI",
+      "type": "tool",
+      "platform": "GitHub",
+      "url": "https://github.com/starsholic/AeroRSI",
+      "summary": "AeroRSI: Recursive Self-Improvement for Aerial Vision-Language Navigation (语言: Python) [标签: airsim, drone, embodied-ai, self-improvement, uav]",
+      "collected_on": "2026-12-08",
+      "popularity": {
+        "views": 23,
+        "likes": 23,
+        "comments": 1
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "medium",
+        "docs_quality": "excellent",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "视觉语言模型"
+        ],
+        "maturity": "medium"
+      },
+      "freshness": {
+        "publish_date": "2026-11-18T05:26:13"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "metadata": {
+        "stars": 23,
+        "forks": 1,
+        "open_issues": 0,
+        "language": "Python",
+        "license": "apache-2.0",
+        "topics": [
+          "airsim",
+          "drone",
+          "embodied-ai",
+          "self-improvement",
+          "uav",
+          "vision-language-action",
+          "vision-language-navigation"
+        ],
+        "created_at": "2026-11-18T05:26:13Z",
+        "pushed_at": "2026-12-01T13:08:19Z"
+      },
+      "filtered": false,
+      "total_score": 50.22,
+      "detail_scores": {
+        "popularity": 28.230000000000004,
+        "usability": 69.0,
+        "practicality": 50.0,
+        "freshness": 60
+      },
+      "selected_on": "2026-12-10",
+      "title_zh": "AeroRSI：面向空中视觉语言导航的递归自我改进",
+      "summary_zh": "面向无人机视觉语言导航的递归自我改进框架，借助 AirSim 等仿真环境让智能体通过持续反思提升导航表现。"
+    },
+    {
+      "name": "shamanneo/prospace",
+      "type": "tool",
+      "platform": "GitHub",
+      "url": "https://github.com/shamanneo/prospace",
+      "summary": "Thinking in Streams: Proactive Spatial Reasoning with 视觉语言模型s (语言: Python) [标签: embodied-ai, proactive, spatial-intelligence, spatial-reasoning, streaming]",
+      "collected_on": "2026-12-08",
+      "popularity": {
+        "views": 26,
+        "likes": 26,
+        "comments": 0
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "medium",
+        "docs_quality": "excellent",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "视觉语言模型"
+        ],
+        "maturity": "medium"
+      },
+      "freshness": {
+        "publish_date": "2026-11-18T06:01:41"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "metadata": {
+        "stars": 26,
+        "forks": 0,
+        "open_issues": 0,
+        "language": "Python",
+        "license": "apache-2.0",
+        "topics": [
+          "embodied-ai",
+          "proactive",
+          "spatial-intelligence",
+          "spatial-reasoning",
+          "streaming",
+          "vision-language-models"
+        ],
+        "created_at": "2026-11-18T06:01:41Z",
+        "pushed_at": "2026-11-30T15:48:39Z"
+      },
+      "filtered": false,
+      "total_score": 49.63,
+      "detail_scores": {
+        "popularity": 26.259999999999998,
+        "usability": 69.0,
+        "practicality": 50.0,
+        "freshness": 60
+      },
+      "selected_on": "2026-12-10",
+      "title_zh": "ProSpace：视觉语言模型的主动式流式空间推理",
+      "summary_zh": "面向流式视频的主动空间推理方法，让视觉语言模型持续维护空间状态，并在请求条件满足时主动响应。"
+    },
+    {
+      "name": "iris0329/GeoReader",
+      "type": "tool",
+      "platform": "GitHub",
+      "url": "https://github.com/iris0329/GeoReader",
+      "summary": "GeoReader: Learning Latent Geometry for Spatial Reasoning in 视觉语言模型s (语言: Python) [标签: lantent-geometry, latent-reasoning, spatial-understanding, vlm]",
+      "collected_on": "2026-12-10",
+      "popularity": {
+        "views": 23,
+        "likes": 23,
+        "comments": 0
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "medium",
+        "docs_quality": "excellent",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "视觉语言模型"
+        ],
+        "maturity": "medium"
+      },
+      "freshness": {
+        "publish_date": "2026-10-10T02:44:13"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "metadata": {
+        "stars": 23,
+        "forks": 0,
+        "open_issues": 0,
+        "language": "Python",
+        "license": "apache-2.0",
+        "topics": [
+          "lantent-geometry",
+          "latent-reasoning",
+          "spatial-understanding",
+          "vlm"
+        ],
+        "created_at": "2026-10-10T02:44:13Z",
+        "pushed_at": "2026-11-22T17:19:57Z"
+      },
+      "filtered": false,
+      "total_score": 40.72,
+      "detail_scores": {
+        "popularity": 23.230000000000004,
+        "usability": 69.0,
+        "practicality": 50.0,
+        "freshness": 20
+      },
+      "selected_on": "2026-12-10",
+      "title_zh": "GeoReader：让视觉语言模型学习隐式几何以做空间推理",
+      "summary_zh": "面向视觉语言模型的隐式几何学习方法，通过潜在几何表征提升空间推理与空间理解能力。"
     }
   ],
   "pending_items": [
@@ -3174,127 +3174,6 @@
         "popularity": 37.22,
         "usability": 60.0,
         "practicality": 52.0,
-        "freshness": 60
-      }
-    },
-    {
-      "name": "starsholic/AeroRSI",
-      "type": "tool",
-      "platform": "GitHub",
-      "url": "https://github.com/starsholic/AeroRSI",
-      "summary": "AeroRSI: Recursive Self-Improvement for Aerial Vision-Language Navigation (语言: Python) [标签: airsim, drone, embodied-ai, self-improvement, uav]",
-      "collected_on": "2026-12-08",
-      "popularity": {
-        "views": 23,
-        "likes": 23,
-        "comments": 1
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "medium",
-        "docs_quality": "excellent",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "视觉语言模型"
-        ],
-        "maturity": "medium"
-      },
-      "freshness": {
-        "publish_date": "2026-11-18T05:26:13"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "metadata": {
-        "stars": 23,
-        "forks": 1,
-        "open_issues": 0,
-        "language": "Python",
-        "license": "apache-2.0",
-        "topics": [
-          "airsim",
-          "drone",
-          "embodied-ai",
-          "self-improvement",
-          "uav",
-          "vision-language-action",
-          "vision-language-navigation"
-        ],
-        "created_at": "2026-11-18T05:26:13Z",
-        "pushed_at": "2026-12-01T13:08:19Z"
-      },
-      "filtered": false,
-      "total_score": 50.22,
-      "detail_scores": {
-        "popularity": 28.230000000000004,
-        "usability": 69.0,
-        "practicality": 50.0,
-        "freshness": 60
-      }
-    },
-    {
-      "name": "shamanneo/prospace",
-      "type": "tool",
-      "platform": "GitHub",
-      "url": "https://github.com/shamanneo/prospace",
-      "summary": "Thinking in Streams: Proactive Spatial Reasoning with 视觉语言模型s (语言: Python) [标签: embodied-ai, proactive, spatial-intelligence, spatial-reasoning, streaming]",
-      "collected_on": "2026-12-08",
-      "popularity": {
-        "views": 26,
-        "likes": 26,
-        "comments": 0
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "medium",
-        "docs_quality": "excellent",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "视觉语言模型"
-        ],
-        "maturity": "medium"
-      },
-      "freshness": {
-        "publish_date": "2026-11-18T06:01:41"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "metadata": {
-        "stars": 26,
-        "forks": 0,
-        "open_issues": 0,
-        "language": "Python",
-        "license": "apache-2.0",
-        "topics": [
-          "embodied-ai",
-          "proactive",
-          "spatial-intelligence",
-          "spatial-reasoning",
-          "streaming",
-          "vision-language-models"
-        ],
-        "created_at": "2026-11-18T06:01:41Z",
-        "pushed_at": "2026-11-30T15:48:39Z"
-      },
-      "filtered": false,
-      "total_score": 49.63,
-      "detail_scores": {
-        "popularity": 26.259999999999998,
-        "usability": 69.0,
-        "practicality": 50.0,
         "freshness": 60
       }
     },
