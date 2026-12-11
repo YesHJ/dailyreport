@@ -1,252 +1,6 @@
 {
   "selected_items": [
     {
-      "name": "NeurIPS 2026 | F2G-Pose：一次前向预测物体位姿、尺寸与完整形状",
-      "type": "news",
-      "platform": "机器之心",
-      "url": "https://www.jiqizhixin.com/articles/2026-11-22-4",
-      "summary": "复旦大学与上海创智学院（张晋瑜、林海涛、侯嘉树、薛向阳、付彦伟）提出 F2G-Pose，面向类别级 6D 物体位姿估计：给定分割后的 RGB-D 单帧观测，一次前向同时预测 6D 位姿、物体真实尺寸与相机坐标系下的补全三维形状（2048 点），不用扩散采样、候选聚类或位姿对齐优化。方法用冻结的 RADIOv2.5 提取密集视觉特征并按相机内参投影到点云，DGCNN 编码局部几何，再用 8 专家 top-2 的 MoE Transformer 聚合，形状补全同时作为几何监督。SOPE IoU50 AUC 43.7（GenPose++ 31.9）、ROPE 27.8（19.1）；RTX 4090 上仅位姿 28 FPS、含形状补全 23.7 FPS，对比 GenPose++ 约 4 FPS。真机 ARX 机械臂 + RealSense 抓取放置 80 次成功 68 次（85%），平均感知延迟约 36 ms（50 ms 预算内），GenPose++ 限到 50 ms 时仅 45 次。论文 arXiv 2610.31623，项目页 jrryzh.github.io/F2G-Pose，代码 github.com/jrryzh/F2G-Pose。",
-      "popularity": {
-        "views": 0,
-        "likes": 0,
-        "comments": 0
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "medium",
-        "docs_quality": "excellent",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "机器视觉",
-          "计算机视觉",
-          "视觉模型训练",
-          "工业检测（抓取引导）"
-        ],
-        "maturity": "experimental"
-      },
-      "freshness": {
-        "publish_date": "2026-11-22"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "collected_on": "2026-11-22",
-      "filtered": false,
-      "total_score": 49.0,
-      "detail_scores": {
-        "popularity": 0.0,
-        "usability": 69.0,
-        "practicality": 47.0,
-        "freshness": 100
-      },
-      "title_zh": "机器之心｜NeurIPS 2026：F2G-Pose 一次前向同时预测物体 6D 位姿、尺寸与完整形状",
-      "summary_zh": "复旦大学与上海创智学院提出 F2G-Pose，面向类别级 6D 位姿估计：用冻结的 RADIOv2.5 视觉特征投影到 RGB-D 点云，配合 DGCNN 局部几何编码与 8 专家 top-2 的 MoE Transformer，一次前向同时输出 6D 位姿、真实尺寸与相机坐标系下的补全形状，不做扩散采样与候选筛选。SOPE IoU50 AUC 43.7、ROPE 27.8 均优于 GenPose++（31.9 / 19.1），RTX 4090 上仅位姿 28 FPS、含形状补全 23.7 FPS；真机 ARX 机械臂 + RealSense 抓取放置 80 次成功 68 次（85%），感知延迟约 36 ms。论文 arXiv 2610.31623，代码 https://github.com/jrryzh/F2G-Pose",
-      "selected_on": "2026-11-23"
-    },
-    {
-      "name": "VLA/WAM已死，基模当立？Mind2Act World通用基准用「知行合一」角度为具身模型诊断进化方向",
-      "type": "news",
-      "platform": "机器之心",
-      "url": "https://www.jiqizhixin.com/articles/2026-11-22-5",
-      "summary": "清华大学 mmlab@SIGS 联合远行光年（Velabot AI）等 16 家机构发布通用机器人操作诊断基准 Mind2Act World：30 项任务、180 种配置，分为 Mind（记忆与决策）、Act（物理执行）、Mind2Act（协同）各 10 项，每项 Easy/Medium/Hard 三档并在干净与随机化场景下测试，首批评测 9 个系统、56,700 个仿真回合。结果：GPT-6 Astra（Agent 榜第一）Mind 52.7%、Act 39.0%、Mind2Act 12.0%；4 个 VLA 的 Act 为 12.0%–19.6% 但 Mind 均不超过 5.4%，Mind2Act 最高为 π0.5 的 3.6%，端到端榜由 InternW0 以 8.68/100 居首。另有 55.3% 的 Agent 首个错误出在物理执行、仅 6%–11% 首先败在协同；三个 Agent 平均每次调用 11.0–35.6 秒、端到端策略单次预测 77–488 毫秒，GPT-6 Astra 平均每回合 API 成本 25.13 美元。代码 github.com/Mind2Act/Mind2Act_World（MIT），榜单与诊断卡见 mind2act-world.com，数据集 HF: Mind2Act-World/mind2act-train，论文 arXiv 2611.26444。",
-      "popularity": {
-        "views": 0,
-        "likes": 0,
-        "comments": 0
-      },
-      "usability": {
-        "difficulty": "hard",
-        "deployment": "medium",
-        "docs_quality": "excellent",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "wide",
-        "scenarios": [
-          "VLA",
-          "视觉模型训练",
-          "机器视觉",
-          "具身智能评测"
-        ],
-        "maturity": "experimental"
-      },
-      "freshness": {
-        "publish_date": "2026-11-22"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "collected_on": "2026-11-22",
-      "filtered": false,
-      "total_score": 48.75,
-      "detail_scores": {
-        "popularity": 0.0,
-        "usability": 53.0,
-        "practicality": 62.0,
-        "freshness": 100
-      },
-      "title_zh": "机器之心｜VLA/WAM 已死、基座模型当立？清华等 16 家机构发布诊断基准 Mind2Act World",
-      "summary_zh": "清华 mmlab@SIGS 与远行光年等 16 家机构推出通用机器人操作诊断基准 Mind2Act World：30 项任务、180 种配置，分 Mind（想）、Act（做）、Mind2Act（协同）各 10 项，三档难度并叠加杂乱/材质/光照随机化，首批评测 9 个系统、56,700 个仿真回合。GPT-6 Astra 以 Mind 52.7%、Act 39.0%、Mind2Act 12.0% 居 Agent 榜首；4 个 VLA 的 Act 达 12.0%–19.6% 但 Mind 不超过 5.4%，Mind2Act 最高仅 π0.5 的 3.6%。基准还逐回合定位失败首因，并给出时延与成本账：Agent 单次调用 11.0–35.6 秒、端到端策略 77–488 毫秒，GPT-6 Astra 单回合 API 费用 25.13 美元。代码（MIT）https://github.com/Mind2Act/Mind2Act_World，论文 arXiv 2611.26444",
-      "selected_on": "2026-11-23"
-    },
-    {
-      "name": "昇腾算力训出了双榜SOTA的具身世界模型，华为云这次想把整套底座开放出来",
-      "type": "news",
-      "platform": "量子位",
-      "url": "https://www.qbitai.com/2026/11/511610.html",
-      "summary": "量子位 2026-11-20 报道：华为云 11 月 16 日发布昇腾原生具身世界模型 CloudRobo-WM1.2，在 RoboTwin 2.0 与 LIBERO-Pro 2.0 两项具身智能评测中分别取得 88.98% 与 81.73% 的平均成功率，双双第一；计划在 11 月 30 日开放模型权重、推理代码与后训练代码，团队可直接接自有数据调试验证，不必从零搭建训练链路。该模型在昇腾算力上训练，并从模型架构、训练框架、核心算子到推理部署围绕具身/视觉模型做软硬件协同优化，覆盖世界模型预训练、强化学习到真机执行全链路。第三方独立测试中 5 种机器人本体、13 项操作任务的平均成功率比第二名高 23 个百分点，并能在插接滑脱后依据新观测画面动态重试，体现对物理交互结果的预判能力。",
-      "popularity": {
-        "views": 0,
-        "likes": 0,
-        "comments": 0
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "medium",
-        "docs_quality": "medium",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "wide",
-        "scenarios": [
-          "视觉模型训练",
-          "视觉模型部署",
-          "机器视觉",
-          "具身智能"
-        ],
-        "maturity": "medium"
-      },
-      "freshness": {
-        "publish_date": "2026-11-20T16:04:58"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "collected_on": "2026-11-22",
-      "filtered": false,
-      "total_score": 48.75,
-      "detail_scores": {
-        "popularity": 0.0,
-        "usability": 60.0,
-        "practicality": 71.0,
-        "freshness": 80
-      },
-      "title_zh": "量子位｜昇腾算力训出双榜 SOTA 具身世界模型 CloudRobo-WM1.2，华为云拟开放整套底座",
-      "summary_zh": "华为云 11 月 16 日发布昇腾原生具身世界模型 CloudRobo-WM1.2，在 RoboTwin 2.0 与 LIBERO-Pro 2.0 上分别取得 88.98% 与 81.73% 的平均成功率并列第一，并计划 11 月 30 日开放模型权重、推理代码与后训练代码，团队接自有数据即可调参验证。该模型从架构、训练框架、核心算子到推理部署全程围绕昇腾做软硬件协同优化，覆盖世界模型预训练、强化学习到真机执行；第三方独立测试中 5 种机器人本体、13 项操作任务的平均成功率领先第二名 23 个百分点，并能在插接滑脱后依据新画面动态重试。",
-      "selected_on": "2026-11-23"
-    },
-    {
-      "name": "编程智能体指挥机器人，该怎么考？1156个任务、三种考法，把失败定位到每一步",
-      "type": "news",
-      "platform": "机器之心",
-      "url": "https://www.jiqizhixin.com/articles/2026-11-22-3",
-      "summary": "来自西北大学、卡内基梅隆大学等 8 所高校的团队发布 Embodied First Exam（EFE，具身第一考），用统一框架评测编程智能体控制仿真机器人：1156 个任务、35 个任务集、47 款机器人，其中新建 9 个任务集覆盖可变形物体精细操作、动态对抗与目标理解/安全判断；从中筛出 456 个高难度核心任务，评测 10 个编程智能体。考试分特权、标准、实时三种模式——标准模式下智能体只能看相机画面与传感器，连续头球十次任务在特权模式有 6 个智能体满分、标准模式全部失败；192 项标准模式测试中约四分之一有八成以上失败落在同一阶段。论文 arXiv 2611.12177，项目与榜单 embodied-first-exam.ai，代码 github.com/mll-lab-nu/embodied-first-exam。",
-      "popularity": {
-        "views": 0,
-        "likes": 0,
-        "comments": 0
-      },
-      "usability": {
-        "difficulty": "hard",
-        "deployment": "medium",
-        "docs_quality": "excellent",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "VLA",
-          "视觉模型训练",
-          "机器视觉",
-          "具身智能评测"
-        ],
-        "maturity": "experimental"
-      },
-      "freshness": {
-        "publish_date": "2026-11-22"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "collected_on": "2026-11-22",
-      "filtered": false,
-      "total_score": 45.0,
-      "detail_scores": {
-        "popularity": 0.0,
-        "usability": 53.0,
-        "practicality": 47.0,
-        "freshness": 100
-      },
-      "title_zh": "机器之心｜编程智能体指挥机器人怎么考？EFE 具身第一考用 1156 个任务、三种考法定位每一步失败",
-      "summary_zh": "西北大学、卡内基梅隆大学等 8 所高校发布 Embodied First Exam（EFE，具身第一考），用统一框架评测编程智能体控制仿真机器人：共 1156 个任务、35 个任务集、47 款机器人，筛出 456 个高难度核心任务考 10 个编程智能体；分特权、标准、实时三种模式，标准模式下智能体只能看相机画面与传感器，连续头球十次任务在特权模式有 6 个智能体满分、标准模式全部失败；同时把任务拆成阶段以定位每步失败原因。论文 arXiv 2611.12177，代码 https://github.com/mll-lab-nu/embodied-first-exam",
-      "selected_on": "2026-11-23"
-    },
-    {
-      "name": "米哈游发了个VLA论文：Gamer 用 Qwen3-VL 做《崩坏：星穹铁道》长程自主操作",
-      "type": "news",
-      "platform": "量子位",
-      "url": "https://c.m.163.com/news/a/LC7GMJG20511DSSR.html",
-      "summary": "米哈游与 RainBowLuoCS 团队公开 VLA 论文 Gamer：以 Qwen3-VL-8B 为骨干，走 CPT+SFT+TA-GRPO 强化学习三段训练，配合 Streaming-vLLM 低延迟推理，在《崩坏：星穹铁道》约50小时长程任务中实现 95% 自主完成率，对比基线 17.1%，验证纯视觉输入驱动的长程游戏操作智能体可行性。",
-      "popularity": {
-        "views": 5600,
-        "likes": 140,
-        "comments": 22
-      },
-      "usability": {
-        "difficulty": "hard",
-        "deployment": "medium",
-        "docs_quality": "medium",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "VLA",
-          "视觉-语言-动作",
-          "强化学习",
-          "长程任务"
-        ],
-        "maturity": "experimental"
-      },
-      "freshness": {
-        "publish_date": "2026-11-21T00:24:00"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "collected_on": "2026-11-20",
-      "filtered": false,
-      "total_score": 72.75,
-      "detail_scores": {
-        "popularity": 100,
-        "usability": 44.0,
-        "practicality": 47.0,
-        "freshness": 100
-      },
-      "title_zh": "米哈游 VLA 论文 Gamer：用 Qwen3-VL 长程自主游玩《崩坏：星穹铁道》",
-      "summary_zh": "米哈游崩坏 AI 团队公开 VLA 论文 Gamer：以 Qwen3-VL-8B 为骨干，经持续预训练 + 监督微调 + TA-GRPO 强化学习三段训练，配合 Streaming-vLLM 低延迟推理，仅凭屏幕画面与任务指令输出键鼠操作，在约 50 小时的五篇章长程评估中自主运行时间占比超过 95%（基线 17.1%），全程不读取游戏内部接口。代码：https://github.com/RainBowLuoCS/Gamer",
-      "_source": "pending",
-      "selected_on": "2026-11-23"
-    },
-    {
       "name": "GPT-6.2 Sol全球上线，ChatGPT聊天模式内部测试中看图从47.4%冲到71.7%",
       "type": "产品动态",
       "platform": "新智元",
@@ -1806,6 +1560,251 @@
       "selected_on": "2026-12-10",
       "title_zh": "觅蜂助力破壳Poke-Aurora，以数据支撑零样本泛化",
       "summary_zh": "机器之心报道觅蜂为Poke-Aurora提供真机训练数据，支撑视觉观测、动作轨迹与环境反馈一致的多源训练，助力模型获得零样本泛化能力。"
+    },
+    {
+      "name": "高通X阿加犀：具身智能屏幕AI智能检测在新型显示产线落地",
+      "type": "news",
+      "platform": "新华网",
+      "url": "https://www.news.cn/tech/20261209/43d1ffcd6c6b4503a40e16bd4a823dd1/c.html",
+      "summary": "高通联合成都阿加犀基于跃龙IQ10算力平台构建AI视觉质检体系，融合亚像素重建、像素级分割与多画面融合。车载屏产线15批次验证平均检出率97.67%，漏检率<0.15%，效率提升4—7倍。",
+      "popularity": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "medium",
+        "docs_quality": "medium",
+        "requires_coding": false
+      },
+      "practicality": {
+        "scope": "wide",
+        "scenarios": [
+          "缺陷检测",
+          "工业检测",
+          "机器视觉",
+          "新型显示"
+        ],
+        "maturity": "stable"
+      },
+      "freshness": {
+        "publish_date": "2026-12-09T15:09:00"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "collected_on": "2026-12-11",
+      "filtered": false,
+      "total_score": 55.0,
+      "detail_scores": {
+        "popularity": 0.0,
+        "usability": 60.0,
+        "practicality": 80.0,
+        "freshness": 100
+      },
+      "selected_on": "2026-12-11",
+      "title_zh": "高通×阿加犀：AI 视觉质检落地新型显示产线，检出率 97.67%",
+      "summary_zh": "高通联合成都阿加犀依托跃龙 IQ10 算力平台构建“AI 检测服务器+软件平台”一体画质检体系，融合亚像素重建、像素级分割与多画面融合。车载屏产线连续 15 批次验证平均检出率 97.67%，漏检率低于 0.15%，效率提升 4—7 倍，已覆盖成盒、偏光片贴附、模组组装等 4 个工位。"
+    },
+    {
+      "name": "温岭企业装上AI眼：微米级齿轮轴承视觉全检，漏检率万分之三",
+      "type": "news",
+      "platform": "光明网",
+      "url": "https://difang.gmw.cn/zj/2026-12/10/content_39147394.htm",
+      "summary": "台州数本科技为温岭精密加工产线打造AI视觉检测平台：光度立体算法消除反光、缺陷分割模型锁定瑕疵，齿轮重复精度3微米、轴承漏检率万分之三、节拍<2秒；已建400万条缺陷样本库。",
+      "popularity": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "medium",
+        "docs_quality": "medium",
+        "requires_coding": false
+      },
+      "practicality": {
+        "scope": "wide",
+        "scenarios": [
+          "缺陷检测",
+          "工业检测",
+          "三维视觉",
+          "机器视觉"
+        ],
+        "maturity": "stable"
+      },
+      "freshness": {
+        "publish_date": "2026-12-10T10:29:00"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "collected_on": "2026-12-11",
+      "filtered": false,
+      "total_score": 55.0,
+      "detail_scores": {
+        "popularity": 0.0,
+        "usability": 60.0,
+        "practicality": 80.0,
+        "freshness": 100
+      },
+      "selected_on": "2026-12-11",
+      "title_zh": "温岭造“AI 眼”：微米级齿轮轴承视觉全检，漏检率万分之三",
+      "summary_zh": "台州数本科技为精密加工产线打造 AI 视觉检测平台：工业相机与 3D 相机作“眼睛”，光度立体算法消除反光，缺陷分割模型锁定瑕疵。齿轮重复精度 3 微米、轴承漏检率万分之三、节拍压缩至 2 秒内；三年积累近 400 万条缺陷样本，某轴承企业质检人力成本下降 56%。"
+    },
+    {
+      "name": "埃科光电：国产工业传感切入高端检测，2.5D成像与线光谱共焦破局",
+      "type": "news",
+      "platform": "中国工控网",
+      "url": "https://www.gongkong.com/news/202612/455598.html",
+      "summary": "埃科光电2026前三季度营收5.82亿元同比增74%。以线扫相机、采集卡、2.5D光度立体成像、SG系列线光谱共焦传感器（Z向重复精度50nm）和智能对焦系统，覆盖锂电、半导体、新型显示高端检测场景。",
+      "popularity": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "medium",
+        "docs_quality": "medium",
+        "requires_coding": false
+      },
+      "practicality": {
+        "scope": "wide",
+        "scenarios": [
+          "工业检测",
+          "机器视觉",
+          "缺陷检测",
+          "半导体检测"
+        ],
+        "maturity": "stable"
+      },
+      "freshness": {
+        "publish_date": "2026-12-10T09:26:00"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "collected_on": "2026-12-11",
+      "filtered": false,
+      "total_score": 55.0,
+      "detail_scores": {
+        "popularity": 0.0,
+        "usability": 60.0,
+        "practicality": 80.0,
+        "freshness": 100
+      },
+      "selected_on": "2026-12-11",
+      "title_zh": "埃科光电：国产工业传感器向高端检测突围，2.5D 成像与线光谱共焦破局",
+      "summary_zh": "2026 年前三季度营收 5.82 亿元、同比增 74%。公司以高分辨率线扫相机、高速采集卡、2.5D 光度立体成像、SG 系列线光谱共焦传感器（Z 向重复精度 50nm）和高速智能对焦系统，覆盖锂电、半导体、新型显示高端检测场景，推动关键成像与测量环节国产替代。"
+    },
+    {
+      "name": "YOLO26+光谱AI：华联机械辣椒智能分拣实现辣度无损在线检测",
+      "type": "news",
+      "platform": "中国农业机械化信息网",
+      "url": "http://www.came.net.cn/secondLevelPage/info/218/228873",
+      "summary": "华联机械与浙江大学生工食品学院联合研发鲜食辣椒高通量智能分拣系统：基于YOLO26深度学习模型在线检测尺寸、形状、颜色与表面缺陷，飞拍式线扫成像结合透射光谱实现辣度无损检测，不取样不停线。",
+      "popularity": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "medium",
+        "docs_quality": "medium",
+        "requires_coding": false
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "缺陷检测",
+          "机器视觉",
+          "目标检测",
+          "光谱检测"
+        ],
+        "maturity": "stable"
+      },
+      "freshness": {
+        "publish_date": "2026-12-10T00:00:00"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "collected_on": "2026-12-11",
+      "filtered": false,
+      "total_score": 51.25,
+      "detail_scores": {
+        "popularity": 0.0,
+        "usability": 60.0,
+        "practicality": 65.0,
+        "freshness": 100
+      },
+      "selected_on": "2026-12-11",
+      "title_zh": "YOLO26+光谱 AI：辣椒智能分拣实现辣度无损在线检测",
+      "summary_zh": "华联机械与浙江大学生工食品学院联合研发鲜食辣椒高通量智能分拣系统：基于 YOLO26 深度学习模型在线检测尺寸、形状、颜色与表面缺陷；飞拍式线扫成像结合透射光谱实现辣度无损检测，不破损、不取样、不停线，并支持不同品种判别模型快速迁移。"
+    },
+    {
+      "name": "CMVU视觉早报：广成创新4D结构光相机与埃科光电100G光纤采集卡发布",
+      "type": "news",
+      "platform": "机器视觉产业联盟",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzU5ODgwNTc2Nw==&mid=2247597265&idx=1&sn=6945ce88d522acb446aed9386f183d8c",
+      "summary": "广成创新推出GCI X2000GT大视野4D结构光相机（1398×2034mm视野、176万像素、重复精度<0.1mm、30Hz）；埃科光电发布Vulcan-CoF高速图像采集卡，将CoaXPress协议完整迁移至光纤链路。",
+      "popularity": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "medium",
+        "docs_quality": "medium",
+        "requires_coding": false
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "三维视觉",
+          "点云处理",
+          "工业检测",
+          "机器视觉"
+        ],
+        "maturity": "stable"
+      },
+      "freshness": {
+        "publish_date": "2026-12-11T08:00:00"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "collected_on": "2026-12-11",
+      "filtered": false,
+      "total_score": 51.25,
+      "detail_scores": {
+        "popularity": 0.0,
+        "usability": 60.0,
+        "practicality": 65.0,
+        "freshness": 100
+      },
+      "selected_on": "2026-12-11",
+      "title_zh": "CMVU 视觉早报：大视野 4D 结构光相机与 100G 光纤采集卡发布",
+      "summary_zh": "机器视觉产业联盟 12 月 11 日早报：广成创新推出 GCI X2000GT 大视野高精度 4D 结构光相机，视野 1398×2034mm、176 万像素、重复精度低于 0.1mm、30Hz 帧率，适配机器人引导与动态测量；埃科光电发布 Vulcan-CoF 高速采集卡，将 CoaXPress 协议完整迁移至光纤链路，软件生态平滑沿用。"
     }
   ],
   "pending_items": [
@@ -2256,6 +2255,190 @@
         "usability": 44.0,
         "practicality": 47.0,
         "freshness": 100
+      }
+    },
+    {
+      "name": "从人工目检到AI智检：澳帕曼五代AI验带机，检测速度提升7倍",
+      "type": "news",
+      "platform": "中国日报网",
+      "url": "https://cnews.chinadaily.com.cn/a/202612/07/WS6b164851e4b0e14252fcf9f7.html",
+      "summary": "昆山澳帕曼五年五代迭代国产AI验带机，依托工业相机、多光谱光源与深度神经网络识别数十类织带瑕疵，7条AI视觉检测产线检测速度较人工提升约7倍，方案推广至10余家工厂并横向拓展皮革质检。",
+      "popularity": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "medium",
+        "docs_quality": "medium",
+        "requires_coding": false
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "缺陷检测",
+          "工业检测",
+          "机器视觉",
+          "纺织检测"
+        ],
+        "maturity": "stable"
+      },
+      "freshness": {
+        "publish_date": "2026-12-07T12:38:00"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "collected_on": "2026-12-11",
+      "filtered": false,
+      "total_score": 47.25,
+      "detail_scores": {
+        "popularity": 0.0,
+        "usability": 60.0,
+        "practicality": 65.0,
+        "freshness": 80
+      }
+    },
+    {
+      "name": "百度开源文心Unlimited SVG：0.5B激活参数实现可编辑矢量图生成",
+      "type": "news",
+      "platform": "量子位",
+      "url": "https://finance.sina.com.cn/wm/2026-12-01/doc-inkarnqa7446309.shtml",
+      "summary": "百度文心多模态团队开源文心Unlimited SVG，仅需约0.5B激活参数即可将普通图片重绘为可编辑SVG矢量稿，放大32倍仍保持线条清晰，支持论文插图、建筑图纸与CAD工程图。",
+      "popularity": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "simple",
+        "docs_quality": "medium",
+        "requires_coding": false
+      },
+      "practicality": {
+        "scope": "wide",
+        "scenarios": [
+          "图像生成",
+          "多模态",
+          "视觉语言模型",
+          "图形编辑"
+        ],
+        "maturity": "experimental"
+      },
+      "freshness": {
+        "publish_date": "2026-12-01T16:59:00"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "collected_on": "2026-12-11",
+      "filtered": false,
+      "total_score": 44.75,
+      "detail_scores": {
+        "popularity": 0.0,
+        "usability": 69.0,
+        "practicality": 62.0,
+        "freshness": 60
+      }
+    },
+    {
+      "name": "北京人形TG-WGI-RSI登顶英伟达RoboLab机器人基础模型榜单",
+      "type": "news",
+      "platform": "腾讯新闻",
+      "url": "https://news.qq.com/rain/a/20261210A0D8W700",
+      "summary": "北京人形机器人创新中心基于慧思开物大小脑平台研发的TG-WGI-RSI，作为基于Robotics RSI框架的VLA模型登顶NVIDIA RoboLab RFMs赛道，取得61.0%任务成功率与75.1综合得分，领先第二名10个百分点。",
+      "popularity": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0
+      },
+      "usability": {
+        "difficulty": "hard",
+        "deployment": "medium",
+        "docs_quality": "medium",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "VLA",
+          "机器人视觉",
+          "具身智能",
+          "视觉-语言-动作"
+        ],
+        "maturity": "experimental"
+      },
+      "freshness": {
+        "publish_date": "2026-12-10T18:33:00"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "collected_on": "2026-12-11",
+      "filtered": false,
+      "total_score": 42.75,
+      "detail_scores": {
+        "popularity": 0.0,
+        "usability": 44.0,
+        "practicality": 47.0,
+        "freshness": 100
+      }
+    },
+    {
+      "name": "小鹏X-World 1.6搭建虚拟城市：世界模型多榜第一，吞吐提升2.05倍",
+      "type": "news",
+      "platform": "量子位",
+      "url": "https://news.qq.com/rain/a/20261203A0EKF900",
+      "summary": "小鹏科技日发布驾驶世界模型X-World 1.6与跨本体世界动作模型WorldGPT：拆分静态重建与动态生成构建可交互虚拟城市，FDE下降20.9%，推理吞吐达基线2.05倍；WorldGPT在四个领域公开评测斩获12个第一。",
+      "popularity": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0
+      },
+      "usability": {
+        "difficulty": "hard",
+        "deployment": "medium",
+        "docs_quality": "medium",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "wide",
+        "scenarios": [
+          "自动驾驶",
+          "世界模型",
+          "VLA",
+          "机器人视觉"
+        ],
+        "maturity": "experimental"
+      },
+      "freshness": {
+        "publish_date": "2026-12-03T20:23:00"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "collected_on": "2026-12-11",
+      "filtered": false,
+      "total_score": 42.5,
+      "detail_scores": {
+        "popularity": 0.0,
+        "usability": 44.0,
+        "practicality": 62.0,
+        "freshness": 80
       }
     }
   ]
