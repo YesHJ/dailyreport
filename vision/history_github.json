@@ -1,321 +1,6 @@
 {
   "selected_items": [
     {
-      "name": "monurcan/simit_paper",
-      "type": "tool",
-      "platform": "GitHub",
-      "url": "https://github.com/monurcan/simit_paper",
-      "summary": "SIMIT: Self-Improving 视觉语言模型s via Imagination at Test-Time, official implementation of the paper (语言: Python) [标签: llm, multimodal-llm, self-improvement, test-time-training, vision-language-model]",
-      "popularity": {
-        "views": 10,
-        "likes": 10,
-        "comments": 0
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "medium",
-        "docs_quality": "excellent",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "视觉语言模型",
-          "多模态"
-        ],
-        "maturity": "medium"
-      },
-      "freshness": {
-        "publish_date": "2026-10-02T19:02:45"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "metadata": {
-        "stars": 10,
-        "forks": 0,
-        "open_issues": 0,
-        "language": "Python",
-        "license": "apache-2.0",
-        "topics": [
-          "llm",
-          "multimodal-llm",
-          "self-improvement",
-          "test-time-training",
-          "vision-language-model",
-          "vlm"
-        ],
-        "created_at": "2026-10-02T19:02:45Z",
-        "pushed_at": "2026-11-06T17:29:51Z"
-      },
-      "filtered": false,
-      "total_score": 37.28,
-      "detail_scores": {
-        "popularity": 10.1,
-        "usability": 69.0,
-        "practicality": 52.0,
-        "freshness": 20
-      },
-      "_source": "pending",
-      "collected_on": "2026-11-13",
-      "title_zh": "SIMIT：让视觉语言模型在测试时用「想象」自我改进（论文官方实现）",
-      "summary_zh": "论文《SIMIT: Self-Improving Vision-Language Models via Imagination at Test-Time》官方代码，Python / Apache-2.0，10 star，项目主页 https://monurcan.github.io/simit ；仓库标签聚焦 multimodal-llm、self-improvement、test-time-training、vision-language-model，属测试时训练方向的 VLM 自我改进方法。",
-      "selected_on": "2026-11-17"
-    },
-    {
-      "name": "cmir79/CvInspect",
-      "type": "tool",
-      "platform": "GitHub",
-      "url": "https://github.com/cmir79/CvInspect",
-      "summary": "Machine-vision 检测 工具包 for .NET on OpenCVSharp — rotation/scale template matching, caliper line & circle finders, blob, WPF teaching controls, vendor-free GigE acquisition (语言: C#) [标签: blob-detecti...",
-      "popularity": {
-        "views": 10,
-        "likes": 10,
-        "comments": 1
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "medium",
-        "docs_quality": "medium",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "工业检测",
-          "工业视觉",
-          "目标检测"
-        ],
-        "maturity": "medium"
-      },
-      "freshness": {
-        "publish_date": "2026-09-01T23:08:52"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "metadata": {
-        "stars": 10,
-        "forks": 1,
-        "open_issues": 0,
-        "language": "C#",
-        "license": "apache-2.0",
-        "topics": [
-          "blob-detection",
-          "caliper",
-          "computer-vision",
-          "csharp",
-          "dotnet",
-          "edge-detection",
-          "gige",
-          "image-processing",
-          "industrial-camera",
-          "industrial-inspection",
-          "inspection",
-          "machine-vision",
-          "metrology",
-          "netstandard",
-          "opencv",
-          "opencvsharp",
-          "pattern-matching",
-          "template-matching",
-          "unity",
-          "wpf"
-        ],
-        "created_at": "2026-09-01T23:08:52Z",
-        "pushed_at": "2026-11-02T04:32:25Z"
-      },
-      "filtered": false,
-      "total_score": 37.03,
-      "detail_scores": {
-        "popularity": 15.1,
-        "usability": 60.0,
-        "practicality": 54.0,
-        "freshness": 20
-      },
-      "_source": "pending",
-      "collected_on": "2026-11-14",
-      "title_zh": "CvInspect：基于 OpenCvSharp 的 .NET 工业视觉检测工具包",
-      "summary_zh": "面向 .NET / netstandard 的机器视觉检测工具包，构建在 OpenCvSharp 之上：支持旋转+缩放模板匹配、卡尺找线与找圆、Blob 分析、WPF 示教控件以及不绑定相机厂商的 GigE 采集，覆盖 industrial-inspection、metrology、pattern-matching 等场景；C# 实现，Apache-2.0，10 star。",
-      "selected_on": "2026-11-17"
-    },
-    {
-      "name": "gexinh/vlm-probe",
-      "type": "tool",
-      "platform": "GitHub",
-      "url": "https://github.com/gexinh/vlm-probe",
-      "summary": "模型-bound lens, attention, and causal probes for 视觉语言模型s (语言: Python)",
-      "popularity": {
-        "views": 10,
-        "likes": 10,
-        "comments": 0
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "medium",
-        "docs_quality": "excellent",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "视觉语言模型"
-        ],
-        "maturity": "medium"
-      },
-      "freshness": {
-        "publish_date": "2026-09-19T05:40:57"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "metadata": {
-        "stars": 10,
-        "forks": 0,
-        "open_issues": 0,
-        "language": "Python",
-        "license": "other",
-        "topics": [],
-        "created_at": "2026-09-19T05:40:57Z",
-        "pushed_at": "2026-11-05T00:15:30Z"
-      },
-      "filtered": false,
-      "total_score": 36.78,
-      "detail_scores": {
-        "popularity": 10.1,
-        "usability": 69.0,
-        "practicality": 50.0,
-        "freshness": 20
-      },
-      "_source": "pending",
-      "collected_on": "2026-11-13",
-      "title_zh": "VLMProbe：视觉语言模型的模型绑定透镜、注意力与因果探针工具",
-      "summary_zh": "VLMProbe 为 VLM 提供 model-bound lens、注意力与因果探针等可解释性分析能力，支持 Python 3.10–3.12，已发布 PyPI 包 vlmprobe 与 Hugging Face Space（https://huggingface.co/spaces/gexinh/vlm-probe），对应 arXiv:2610.33072；采用 PolyForm Noncommercial 1.0.0 非商用许可，稳定版在实验室仓库 ubc-tea/vlm-probe。",
-      "selected_on": "2026-11-17"
-    },
-    {
-      "name": "zhangyi-magic/BUTR",
-      "type": "tool",
-      "platform": "GitHub",
-      "url": "https://github.com/zhangyi-magic/BUTR",
-      "summary": "[NeurIPS 2026] The official implementation for BUTR: Dynamic Query as Budgeting for Tiny 目标检测 (语言: Python)",
-      "popularity": {
-        "views": 12,
-        "likes": 12,
-        "comments": 1
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "medium",
-        "docs_quality": "medium",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "目标检测"
-        ],
-        "maturity": "medium"
-      },
-      "freshness": {
-        "publish_date": "2026-09-14T08:51:24"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "metadata": {
-        "stars": 12,
-        "forks": 1,
-        "open_issues": 2,
-        "language": "Python",
-        "license": "apache-2.0",
-        "topics": [],
-        "created_at": "2026-09-14T08:51:24Z",
-        "pushed_at": "2026-11-11T02:42:03Z"
-      },
-      "filtered": false,
-      "total_score": 36.64,
-      "detail_scores": {
-        "popularity": 17.12,
-        "usability": 60.0,
-        "practicality": 50.0,
-        "freshness": 20
-      },
-      "_source": "pending",
-      "collected_on": "2026-11-11",
-      "title_zh": "BUTR：把动态查询当作预算的小目标检测（NeurIPS 2026 官方实现）",
-      "summary_zh": "NeurIPS 2026 论文《BUTR: Dynamic Query as Budgeting for Tiny Object Detection》官方实现，Python / Apache-2.0，12 star，面向小目标检测的「动态查询即预算」建模思路。",
-      "selected_on": "2026-11-17"
-    },
-    {
-      "name": "fscdc/MMFlash",
-      "type": "tool",
-      "platform": "GitHub",
-      "url": "https://github.com/fscdc/MMFlash",
-      "summary": "[arXiv 2026] MMFlash: Faster Speculative Decoding for 视觉语言模型s (语言: Python)",
-      "popularity": {
-        "views": 40,
-        "likes": 40,
-        "comments": 0
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "medium",
-        "docs_quality": "medium",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "视觉语言模型"
-        ],
-        "maturity": "medium"
-      },
-      "freshness": {
-        "publish_date": "2026-11-12T10:40:56"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "metadata": {
-        "stars": 40,
-        "forks": 0,
-        "open_issues": 0,
-        "language": "Python",
-        "license": "mit",
-        "topics": [],
-        "created_at": "2026-11-12T10:40:56Z",
-        "pushed_at": "2026-11-16T07:06:21Z"
-      },
-      "filtered": false,
-      "total_score": 55.62,
-      "detail_scores": {
-        "popularity": 40.4,
-        "usability": 60.0,
-        "practicality": 50.0,
-        "freshness": 80
-      },
-      "title_zh": "MMFlash：面向视觉语言模型的更快投机解码（NUS，arXiv 2026）",
-      "summary_zh": "新加坡国立大学开源的 VLM 投机解码框架：草稿模型不再重新编码图像/视频，直接读取已融合视觉上下文的目标模型隐状态，推理开销不随视觉 token 数增长；并提出视觉依赖感知的草稿训练与长视频稀疏草稿上下文（attention sink + 文本 + 步长采样视觉 token + 近期窗口）。在 Qwen3.5-4B/9B 上显著提速、Qwen3.8-27B 单张 H200 批大小 1 下最高 4.7×，权重已上 HuggingFace，可直接跑在原生 SGLang 0.5.23 / vLLM 0.33.0（DFLASH）上，无需打补丁。https://github.com/fscdc/MMFlash",
-      "collected_on": "2026-11-18",
-      "selected_on": "2026-11-18"
-    },
-    {
       "name": "patrasc237/EEG-DL",
       "type": "tool",
       "platform": "GitHub",
@@ -2751,78 +2436,23 @@
       "selected_on": "2026-12-10",
       "title_zh": "GeoReader：让视觉语言模型学习隐式几何以做空间推理",
       "summary_zh": "面向视觉语言模型的隐式几何学习方法，通过潜在几何表征提升空间推理与空间理解能力。"
-    }
-  ],
-  "pending_items": [
-    {
-      "name": "mit-zardini-lab/leanncd",
-      "type": "tool",
-      "platform": "GitHub",
-      "url": "https://github.com/mit-zardini-lab/leanncd",
-      "summary": "Lean 4 formalization of heterogeneous taped categories (Grab, Drop, Glue: Formalizing 深度学习's Data Flows) (语言: Lean)",
-      "collected_on": "2026-12-08",
-      "popularity": {
-        "views": 50,
-        "likes": 50,
-        "comments": 4
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "medium",
-        "docs_quality": "medium",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "深度学习"
-        ],
-        "maturity": "medium"
-      },
-      "freshness": {
-        "publish_date": "2026-12-01T23:22:22"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "metadata": {
-        "stars": 50,
-        "forks": 4,
-        "open_issues": 0,
-        "language": "Lean",
-        "license": "",
-        "topics": [],
-        "created_at": "2026-12-01T23:22:22Z",
-        "pushed_at": "2026-12-02T22:31:27Z"
-      },
-      "filtered": false,
-      "total_score": 64.65,
-      "detail_scores": {
-        "popularity": 70.5,
-        "usability": 60.0,
-        "practicality": 50.0,
-        "freshness": 80
-      }
     },
     {
-      "name": "push-based/ai-life-performance-coach",
+      "name": "alexshpunt/pi-agent-computer-use",
       "type": "tool",
       "platform": "GitHub",
-      "url": "https://github.com/push-based/ai-life-performance-coach",
-      "summary": "Second Brain: Set goals across projects, areas, and habits, break them into deliverable workstreams from years down to days, reuse finished work as Intermediate Packets, and synthesize sources for ...",
-      "collected_on": "2026-12-08",
+      "url": "https://github.com/alexshpunt/pi-agent-computer-use",
+      "summary": "Computer use for the Pi coding agent — Windows apps, browsers and desktops through native UI trees, screenshots and real input. (语言: TypeScript) [标签: accessibility, agent-tools, ai-agent, browser-a...",
+      "collected_on": "2026-12-11",
       "popularity": {
-        "views": 53,
-        "likes": 53,
+        "views": 111,
+        "likes": 111,
         "comments": 9
       },
       "usability": {
         "difficulty": "medium",
-        "deployment": "medium",
-        "docs_quality": "excellent",
+        "deployment": "simple",
+        "docs_quality": "medium",
         "requires_coding": true
       },
       "practicality": {
@@ -2833,7 +2463,7 @@
         "maturity": "medium"
       },
       "freshness": {
-        "publish_date": "2026-11-03T08:47:58"
+        "publish_date": "2026-10-02T12:20:37"
       },
       "pricing": {
         "has_paid_features": false
@@ -2842,44 +2472,119 @@
         "blocked_in_china": false
       },
       "metadata": {
-        "stars": 53,
+        "stars": 111,
         "forks": 9,
-        "open_issues": 6,
+        "open_issues": 0,
         "language": "TypeScript",
         "license": "mit",
         "topics": [
-          "ai-tutor",
-          "angular",
-          "gemini",
-          "gemma",
-          "knowledge-base",
-          "knowledge-distillation",
-          "knowledge-graph",
-          "knowledge-management",
-          "learning",
-          "learning-by-doing",
-          "learning-exercise",
-          "learning-project",
-          "learning-resources",
-          "nx",
-          "obsidian",
-          "ollama",
-          "para-method",
-          "second-brain",
-          "second-brain-vault",
-          "typescript"
+          "accessibility",
+          "agent-tools",
+          "ai-agent",
+          "browser-automation",
+          "computer-use",
+          "cua",
+          "desktop-automation",
+          "electron",
+          "pi",
+          "pi-coding-agent",
+          "pi-extension",
+          "pi-package",
+          "playwright",
+          "typescript",
+          "ui-automation",
+          "vision",
+          "webview2",
+          "windows",
+          "windows-automation",
+          "wsl"
         ],
-        "created_at": "2026-11-03T08:47:58Z",
-        "pushed_at": "2026-12-07T19:19:44Z"
+        "created_at": "2026-10-02T12:20:37Z",
+        "pushed_at": "2026-12-08T09:24:10Z"
       },
       "filtered": false,
-      "total_score": 63.31,
+      "total_score": 63.75,
       "detail_scores": {
-        "popularity": 98.53000000000002,
+        "popularity": 100,
         "usability": 69.0,
         "practicality": 50.0,
         "freshness": 20
-      }
+      },
+      "selected_on": "2026-12-11",
+      "title_zh": "Pi Agent Computer Use：用截图与 UI 树驱动电脑操作的视觉感知智能体",
+      "summary_zh": "为 Pi 编程智能体增加电脑操作能力，通过原生 UI 自动化树与屏幕截图感知 Windows 应用、浏览器和桌面。支持区域图标识别、OCR、视口跟踪与帧录制，以元素提示标注截图，让智能体按提示精准点击而非猜测坐标。"
+    },
+    {
+      "name": "NVlabs/alpamayo2-edge-robotics",
+      "type": "tool",
+      "platform": "GitHub",
+      "url": "https://github.com/NVlabs/alpamayo2-edge-robotics",
+      "summary": "NVIDIA Alpamayo 2 Edge for 机器人 is a 2B-parameter reasoning 视觉-语言-动作 模型 for spatial reasoning and instruction-following navigation across robot embodiments. (语言: Python) [标签: alpamayo, fine-tuning, ...",
+      "collected_on": "2026-12-11",
+      "popularity": {
+        "views": 30,
+        "likes": 30,
+        "comments": 0
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "medium",
+        "docs_quality": "excellent",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "视觉-语言-动作",
+          "视觉语言模型",
+          "机器人视觉"
+        ],
+        "maturity": "medium"
+      },
+      "freshness": {
+        "publish_date": "2026-12-03T02:03:05"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "metadata": {
+        "stars": 30,
+        "forks": 0,
+        "open_issues": 0,
+        "language": "Python",
+        "license": "apache-2.0",
+        "topics": [
+          "alpamayo",
+          "fine-tuning",
+          "humanoid-robots",
+          "mixture-of-experts",
+          "mobile-robots",
+          "nvidia",
+          "physical-ai",
+          "robot-navigation",
+          "robotics",
+          "spatial-reasoning",
+          "trajectory-prediction",
+          "vision-language-action",
+          "vla"
+        ],
+        "created_at": "2026-12-03T02:03:05Z",
+        "pushed_at": "2026-12-10T21:30:10Z"
+      },
+      "filtered": false,
+      "total_score": 51.84,
+      "detail_scores": {
+        "popularity": 30.299999999999997,
+        "usability": 69.0,
+        "practicality": 54.0,
+        "freshness": 60
+      },
+      "selected_on": "2026-12-11",
+      "title_zh": "NVIDIA Alpamayo 2 Edge：2B 参数视觉-语言-动作模型，跨本体具身导航",
+      "summary_zh": "NVIDIA 推出 2.6B 参数视觉-语言-动作（VLA）模型，基于 Cosmos 3 Edge 骨干，在真实与合成导航数据上训练，覆盖室内外具身导航。给定相机历史帧与语言目标，预测 8 个路点供控制器执行；已在 Unitree G1 上零样本部署，并开源 PyTorch 推理与 Habitat 闭环评测。"
     },
     {
       "name": "LVultimatefun/DDBR",
@@ -2947,179 +2652,22 @@
         "usability": 69.0,
         "practicality": 54.0,
         "freshness": 60
-      }
+      },
+      "selected_on": "2026-12-11",
+      "title_zh": "DDBR：面向 VLA 训练的 VLM 轨迹质检与数据集整理平台",
+      "summary_zh": "开源、本体无关的机器人轨迹质检与数据整理平台，用因果 S1→S5 VLM 有向无环图与拼接安全护栏替代脆弱的运动学阈值，避免硬切帧破坏 VLA 训练的动作连续性。提供纯上下文 VLM Lab（无需微调）、双语 NLE 工作台、30fps BAFT 2D 跟踪，以及 LeRobot v3 原子化导出。"
     },
     {
-      "name": "Arafat-shuvo/Deep-Learning-with-PyTorch",
+      "name": "FacePhys/PsyPhys-Bench",
       "type": "tool",
       "platform": "GitHub",
-      "url": "https://github.com/Arafat-shuvo/Deep-Learning-with-PyTorch",
-      "summary": "PyTorch: A comprehensive learning 框架 for mastering 深度学习, neural networks, 计算机视觉, and modern AI architectures through hands-on implementations, practical projects, and research-oriented experiments....",
-      "collected_on": "2026-12-08",
+      "url": "https://github.com/FacePhys/PsyPhys-Bench",
+      "summary": "Can 视觉语言模型s Perceive Psychological and Physiological States from Faces? (语言: Python)",
+      "collected_on": "2026-12-11",
       "popularity": {
-        "views": 21,
-        "likes": 21,
-        "comments": 10
-      },
-      "usability": {
-        "difficulty": "hard",
-        "deployment": "medium",
-        "docs_quality": "medium",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "深度学习"
-        ],
-        "maturity": "medium"
-      },
-      "freshness": {
-        "publish_date": "2026-11-03T19:10:49"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "metadata": {
-        "stars": 21,
-        "forks": 10,
-        "open_issues": 12,
-        "language": "Python",
-        "license": "mit",
-        "topics": [],
-        "created_at": "2026-11-03T19:10:49Z",
-        "pushed_at": "2026-12-05T07:14:11Z"
-      },
-      "filtered": false,
-      "total_score": 48.86,
-      "detail_scores": {
-        "popularity": 71.21000000000001,
-        "usability": 44.0,
-        "practicality": 50.0,
-        "freshness": 20
-      }
-    },
-    {
-      "name": "Iron-LYK/Awesome-Embodied-Memory",
-      "type": "tool",
-      "platform": "GitHub",
-      "url": "https://github.com/Iron-LYK/Awesome-Embodied-Memory",
-      "summary": "A curated collection of Embodied memory research for WAM, VLA, and agentic 机器人 — with papers, code, and an interactive website.",
-      "collected_on": "2026-12-08",
-      "popularity": {
-        "views": 24,
-        "likes": 24,
+        "views": 31,
+        "likes": 31,
         "comments": 0
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "medium",
-        "docs_quality": "excellent",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "视觉-语言-动作",
-          "机器人视觉"
-        ],
-        "maturity": "medium"
-      },
-      "freshness": {
-        "publish_date": "2026-11-07T13:44:54"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "metadata": {
-        "stars": 24,
-        "forks": 0,
-        "open_issues": 0,
-        "language": "",
-        "license": "other",
-        "topics": [],
-        "created_at": "2026-11-07T13:44:54Z",
-        "pushed_at": "2026-12-06T03:11:45Z"
-      },
-      "filtered": false,
-      "total_score": 41.52,
-      "detail_scores": {
-        "popularity": 24.240000000000002,
-        "usability": 69.0,
-        "practicality": 52.0,
-        "freshness": 20
-      }
-    },
-    {
-      "name": "jiayun-xiong/deep-learning-notes",
-      "type": "tool",
-      "platform": "GitHub",
-      "url": "https://github.com/jiayun-xiong/deep-learning-notes",
-      "summary": "深度学习学习笔记 (语言: Jupyter Notebook)",
-      "collected_on": "2026-12-08",
-      "popularity": {
-        "views": 24,
-        "likes": 24,
-        "comments": 0
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "medium",
-        "docs_quality": "poor",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "机器视觉应用"
-        ],
-        "maturity": "medium"
-      },
-      "freshness": {
-        "publish_date": "2026-11-03T10:52:58"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "metadata": {
-        "stars": 24,
-        "forks": 0,
-        "open_issues": 0,
-        "language": "Jupyter Notebook",
-        "license": "",
-        "topics": [],
-        "created_at": "2026-11-03T10:52:58Z",
-        "pushed_at": "2026-11-24T08:49:01Z"
-      },
-      "filtered": false,
-      "total_score": 35.77,
-      "detail_scores": {
-        "popularity": 24.240000000000002,
-        "usability": 48.0,
-        "practicality": 50.0,
-        "freshness": 20
-      }
-    },
-    {
-      "name": "WestWaters/hermes-live-translator",
-      "type": "tool",
-      "platform": "GitHub",
-      "url": "https://github.com/WestWaters/hermes-live-translator",
-      "summary": "Hermes Live Translator , 实时 live translation and facetime calls with voice audio and vision/视频 模型s to run locally with agents. (语言: Python) [标签: comunication, facetime-ai, hermes-agent, hermes-plug...",
-      "collected_on": "2026-12-08",
-      "popularity": {
-        "views": 22,
-        "likes": 22,
-        "comments": 3
       },
       "usability": {
         "difficulty": "medium",
@@ -3130,13 +2678,12 @@
       "practicality": {
         "scope": "medium",
         "scenarios": [
-          "目标检测",
-          "视频理解"
+          "视觉语言模型"
         ],
         "maturity": "medium"
       },
       "freshness": {
-        "publish_date": "2026-11-11T16:57:29"
+        "publish_date": "2026-11-24T02:52:14"
       },
       "pricing": {
         "has_paid_features": false
@@ -3145,37 +2692,26 @@
         "blocked_in_china": false
       },
       "metadata": {
-        "stars": 22,
-        "forks": 3,
+        "stars": 31,
+        "forks": 0,
         "open_issues": 0,
         "language": "Python",
-        "license": "mit",
-        "topics": [
-          "comunication",
-          "facetime-ai",
-          "hermes-agent",
-          "hermes-plugin",
-          "language",
-          "language-detection",
-          "language-models",
-          "local-ai",
-          "local-llm",
-          "streaming",
-          "translation",
-          "translation-tool",
-          "translator"
-        ],
-        "created_at": "2026-11-11T16:57:29Z",
-        "pushed_at": "2026-11-26T20:53:22Z"
+        "license": "apache-2.0",
+        "topics": [],
+        "created_at": "2026-11-24T02:52:14Z",
+        "pushed_at": "2026-12-10T03:42:35Z"
       },
       "filtered": false,
-      "total_score": 51.17,
+      "total_score": 48.89,
       "detail_scores": {
-        "popularity": 37.22,
+        "popularity": 31.310000000000002,
         "usability": 60.0,
-        "practicality": 52.0,
+        "practicality": 50.0,
         "freshness": 60
-      }
+      },
+      "selected_on": "2026-12-11",
+      "title_zh": "PsyPhys-Bench：视觉语言模型能否从人脸读懂心理与生理状态？",
+      "summary_zh": "评测视觉语言模型（VLM）从人脸感知心理与生理状态的基准，更新版收录 31 个 VLM、45 次运行。提供信号层与状态层两套测试集、重建校验工具与排行榜，实验显示多数模型在人脸注意力线索上的表现仅略高于随机水平。"
     },
     {
       "name": "Im-xRay/KHKT27",
@@ -3241,6 +2777,65 @@
         "usability": 69.0,
         "practicality": 50.0,
         "freshness": 60
+      },
+      "selected_on": "2026-12-11",
+      "title_zh": "KHKT27：在 ESP32-S3 上纯本地运行的 INT8 YOLOv8n 视觉分拣系统",
+      "summary_zh": "面向农产品成熟度与病害分拣的边缘视觉项目，将 15 类 YOLOv8n 量化为 3.20MiB INT8 模型直接跑在 ESP32-S3 微控制器上，无需云、PC 或树莓派。OV2640 采集图像，TFLite Micro 推理，舵机按未熟/成熟/病害三档分拣；INT8 单帧 2.73ms。"
+    }
+  ],
+  "pending_items": [
+    {
+      "name": "Iron-LYK/Awesome-Embodied-Memory",
+      "type": "tool",
+      "platform": "GitHub",
+      "url": "https://github.com/Iron-LYK/Awesome-Embodied-Memory",
+      "summary": "A curated collection of Embodied memory research for WAM, VLA, and agentic 机器人 — with papers, code, and an interactive website.",
+      "collected_on": "2026-12-08",
+      "popularity": {
+        "views": 33,
+        "likes": 33,
+        "comments": 0
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "medium",
+        "docs_quality": "excellent",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "视觉-语言-动作",
+          "机器人视觉"
+        ],
+        "maturity": "medium"
+      },
+      "freshness": {
+        "publish_date": "2026-11-07T13:44:54"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "metadata": {
+        "stars": 33,
+        "forks": 0,
+        "open_issues": 0,
+        "language": "",
+        "license": "other",
+        "topics": [],
+        "created_at": "2026-11-07T13:44:54Z",
+        "pushed_at": "2026-12-06T03:11:45Z"
+      },
+      "filtered": false,
+      "total_score": 44.25,
+      "detail_scores": {
+        "popularity": 33.33,
+        "usability": 69.0,
+        "practicality": 52.0,
+        "freshness": 20
       }
     }
   ]
