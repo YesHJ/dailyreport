@@ -1,245 +1,6 @@
 {
   "selected_items": [
     {
-      "name": "刚刚，DeepSeek V1作者创业项目曝光：开源Agent",
-      "type": "news",
-      "platform": "量子位",
-      "url": "https://www.qbitai.com/2026/11/511570.html",
-      "summary": "前DeepSeek-VL项目负责人Tony Zhang（Simplex AI）公布并开源个人智能体Linger，核心为Another Me记忆中枢，可本地整理邮箱、日历与会议形成个人知识库，LoCoMo长期记忆基准准确率95%。其PolyStrata分层MoE推理引擎让12GB显存的RTX 3060跑起125B模型，达45.5 tokens/秒，并提供自动选型安装的Model Autopilot。",
-      "popularity": {
-        "views": 78000,
-        "likes": 152,
-        "comments": 68
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "simple",
-        "docs_quality": "medium",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "wide",
-        "scenarios": [
-          "本地大模型部署",
-          "个人智能体",
-          "办公自动化"
-        ],
-        "maturity": "medium"
-      },
-      "freshness": {
-        "publish_date": "2026-11-21T14:32:31"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "filtered": false,
-      "total_score": 84.5,
-      "detail_scores": {
-        "popularity": 100,
-        "usability": 69.0,
-        "practicality": 69.0,
-        "freshness": 100
-      },
-      "title_zh": "量子位｜DeepSeek V1 作者创业开源个人智能体 Linger",
-      "summary_zh": "前 DeepSeek-VL 项目负责人 Tony Zhang 通过 Simplex AI 开源个人智能体 Linger，核心为本地记忆中枢 Another Me，自动整理收件箱、日历、会议形成个人知识库，LoCoMo 长期记忆基准准确率 95%，并可接管桌面与浏览器、组建 Agent 团队、语音转录。其 PolyStrata 分层 MoE 推理引擎在 GPU 显存/内存/SSD 间动态调度专家模块，12GB 显存的 RTX 3060 即可运行 125B 参数模型，达 45.5 tokens/秒，另有 Model Autopilot 自动选型安装本地模型。",
-      "collected_on": "2026-11-21",
-      "selected_on": "2026-11-22"
-    },
-    {
-      "name": "智能体 AI 架构：当前挑战与未来机遇",
-      "type": "news",
-      "platform": "InfoQ",
-      "url": "https://www.infoq.cn/article/TrWuo2vEZRl2xB2XXZNX",
-      "summary": "文章系统梳理智能体AI架构：上下文工程与记忆系统、MCP/A2A协议、限界上下文下的智能体集成，以及性能、安全（提示注入、工具投毒）、可观测性与平台化趋势，面向架构师与AI工程团队。",
-      "popularity": {
-        "views": 16624,
-        "likes": 0,
-        "comments": 0
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "simple",
-        "docs_quality": "high",
-        "requires_coding": false
-      },
-      "practicality": {
-        "scope": "large",
-        "scenarios": [
-          "Agent工程化",
-          "架构设计",
-          "大模型落地"
-        ],
-        "maturity": "stable"
-      },
-      "freshness": {
-        "publish_date": "2026-11-21T00:00:00"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "collected_on": "2026-11-22",
-      "filtered": false,
-      "total_score": 81.0,
-      "detail_scores": {
-        "popularity": 100,
-        "usability": 66.0,
-        "practicality": 58.0,
-        "freshness": 100
-      },
-      "title_zh": "智能体 AI 架构：当前挑战与未来机遇（InfoQ）",
-      "summary_zh": "系统梳理智能体 AI 架构的方法论与落地痛点：上下文工程与记忆系统、MCP/A2A 协议、限界上下文下的智能体拆分与集成，以及性能、安全（提示注入、工具投毒）、可观测性与平台化演进趋势，面向架构师与 AI 工程团队。",
-      "selected_on": "2026-11-23"
-    },
-    {
-      "name": "黎曼猜想被证明？！Claude加持，34岁数学家放出Lean证明",
-      "type": "news",
-      "platform": "量子位",
-      "url": "https://www.qbitai.com/2026/11/511727.html",
-      "summary": "Anthropic数学家Levent Alpöge宣称在Claude协助下找到广义黎曼猜想证明方法，并公布Lean形式化材料，社区围绕可机器验证性、AI在长链推理中的作用展开讨论，形式化工具链成为关注重点。",
-      "popularity": {
-        "views": 0,
-        "likes": 0,
-        "comments": 0
-      },
-      "usability": {
-        "difficulty": "hard",
-        "deployment": "simple",
-        "docs_quality": "medium",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "narrow",
-        "scenarios": [
-          "大模型推理",
-          "AI辅助科研"
-        ],
-        "maturity": "experimental"
-      },
-      "freshness": {
-        "publish_date": "2026-11-21T00:00:00"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "collected_on": "2026-11-22",
-      "filtered": false,
-      "total_score": 40.25,
-      "detail_scores": {
-        "popularity": 0.0,
-        "usability": 53.0,
-        "practicality": 28.0,
-        "freshness": 100
-      },
-      "title_zh": "黎曼猜想被证明？Claude 加持，34 岁数学家放出 Lean 证明（量子位）",
-      "summary_zh": "Anthropic 数学家 Levent Alpöge 宣称在 Claude 协助下得到广义黎曼猜想的证明思路，并公布 Lean 形式化材料；社区围绕可机器验证性、AI 在长链推理中的作用展开讨论，形式化工具链成为新的关注重点。",
-      "selected_on": "2026-11-23"
-    },
-    {
-      "name": "刚刚，Claude参与证明黎曼猜想，通过独立验证！",
-      "type": "news",
-      "platform": "机器之心",
-      "url": "https://www.jiqizhixin.com/articles/2026-11-22-2",
-      "summary": "机器之心跟进Claude辅助的广义黎曼猜想证明进展：形式化材料经Lean内核等独立检查器验证，报道梳理了验证标准、AI在定理证明中的可用边界以及社区对可复核性的争议。",
-      "popularity": {
-        "views": 0,
-        "likes": 0,
-        "comments": 0
-      },
-      "usability": {
-        "difficulty": "hard",
-        "deployment": "simple",
-        "docs_quality": "medium",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "narrow",
-        "scenarios": [
-          "AI辅助科研",
-          "大模型推理"
-        ],
-        "maturity": "experimental"
-      },
-      "freshness": {
-        "publish_date": "2026-11-22T22:24:00"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "collected_on": "2026-11-22",
-      "filtered": false,
-      "total_score": 40.25,
-      "detail_scores": {
-        "popularity": 0.0,
-        "usability": 53.0,
-        "practicality": 28.0,
-        "freshness": 100
-      },
-      "title_zh": "Claude 参与证明黎曼猜想，通过独立验证（机器之心）",
-      "summary_zh": "机器之心跟进 Claude 辅助的广义黎曼猜想证明进展：形式化材料已通过 Lean 内核等独立检查器验证，报道梳理了验证标准、AI 在定理证明中的可用边界，以及社区对可复核性的争议。",
-      "selected_on": "2026-11-23"
-    },
-    {
-      "name": "Hy4 flash：腾讯开源，首日调用登顶，224B参数只激活12B的部署指南",
-      "type": "news",
-      "platform": "掘金",
-      "url": "https://www.juejin.cn/post/7709479579865497640",
-      "summary": "掘金技术社区整理的开源与部署信息：腾讯混元Hy4 flash于11月16日发布、11月18日开源Hy4 flash、Hy4 flash-FP8与Hy4 flash Base三个版本，总参数224B（含64B Engram）、每token激活12B，支持多模态与100万token上下文。官方披露上线首日Token调用量突破50万亿并登顶OpenRouter LLM日榜，输入0.5元/百万token、输出2元、缓存命中低至0.02元。",
-      "popularity": {
-        "views": 12000,
-        "likes": 34,
-        "comments": 12
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "simple",
-        "docs_quality": "medium",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "wide",
-        "scenarios": [
-          "大模型部署",
-          "API成本优化",
-          "多模态"
-        ],
-        "maturity": "stable"
-      },
-      "freshness": {
-        "publish_date": "2026-11-19T10:25:32"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "filtered": false,
-      "total_score": 82.75,
-      "detail_scores": {
-        "popularity": 100,
-        "usability": 69.0,
-        "practicality": 78.0,
-        "freshness": 80
-      },
-      "collected_on": "2026-11-21",
-      "_source": "pending",
-      "title_zh": "掘金：腾讯开源 Hy4 flash，224B 总参数仅激活 12B",
-      "summary_zh": "掘金部署指南梳理腾讯混元 Hy4 flash 于 11 月 16 日发布、11 月 18 日开源三个版本，总参数 224B（含 64B Engram）、每 token 激活 12B，支持多模态与百万 token 上下文，上线首日调用量登顶 OpenRouter。原文：https://www.juejin.cn/post/7709479579865497640",
-      "selected_on": "2026-11-27"
-    },
-    {
       "name": "刚刚，alphaXiv甩出AI Agent专属预印本服务器",
       "type": "news",
       "platform": "机器之心",
@@ -2389,38 +2150,36 @@
       "title_zh": "豆包工作日活破 1200 万：AI 同事进入企业核心业务",
       "summary_zh": "豆包工作上线 4 个月 DAU 突破 1200 万，AI 同事已进入供应链、会议等核心场景：认养一头牛用 4 名 AI 同事跟进奶源到物流，测算时间从每天 4 小时降至 30 分钟、78% 重复下单由 AI 完成；元气森林一名产品经理一天教会 AI 同事后服务约 95 人。",
       "selected_on": "2026-12-18"
-    }
-  ],
-  "pending_items": [
+    },
     {
-      "name": "清华姚期智团队新作：代数世界模型 AWM，ARC-AGI-3 全通",
-      "type": "研究进展",
-      "platform": "量子位",
-      "url": "https://www.qbitai.com/2026-11-507031.html",
-      "summary": "清华姚期智团队提出代数世界模型 AWM，用“探索—凝炼—证明”三段式在 Lean 4 中形式化环境规律，在 ARC-AGI-3 上通过全部 183 关、准确率 99.9%，所需动作数仅为人类基准的 43%，论文已挂出（arXiv 2610.40503）。",
+      "name": "AI的答案可以变，但业务结果不能失控：生产级Agent的六大架构原则",
+      "type": "news",
+      "platform": "InfoQ",
+      "url": "https://www.infoq.cn/article/rp3Kj2wys3tjSHaHCO4S",
+      "summary": "综合Microsoft、Google Cloud与Anthropic的Agent架构指南，提出生产级Agent六大架构原则：职责范围与控制、接口上下文与事实依据、行动边界与安全、执行可靠性、评估与监督、可观测性与生命周期治理；主张把Agent视为确定性控制结构中的概率性决策组件，并以I-9核验工作流为例落地。",
       "popularity": {
-        "views": 72000,
-        "likes": 1500,
-        "comments": 240
+        "views": 950,
+        "likes": 46,
+        "comments": 12
       },
       "usability": {
-        "difficulty": "hard",
-        "deployment": "medium",
-        "docs_quality": "medium",
-        "requires_coding": true
+        "difficulty": "medium",
+        "deployment": "simple",
+        "docs_quality": "excellent",
+        "requires_coding": false
       },
       "practicality": {
-        "scope": "medium",
+        "scope": "wide",
         "scenarios": [
-          "抽象推理与通用智能体评测",
-          "形式化验证驱动的世界模型",
-          "少样本环境规律学习",
-          "智能体规划效率优化"
+          "Agent架构",
+          "生产可靠性",
+          "合规",
+          "评测监督"
         ],
-        "maturity": "experimental"
+        "maturity": "stable"
       },
       "freshness": {
-        "publish_date": "2026-11-01T16:02:00"
+        "publish_date": "2026-12-17T00:00:00"
       },
       "pricing": {
         "has_paid_features": false
@@ -2429,15 +2188,209 @@
         "blocked_in_china": false
       },
       "filtered": false,
-      "total_score": 64.75,
+      "total_score": 89.5,
       "detail_scores": {
         "popularity": 100,
-        "usability": 44.0,
-        "practicality": 47.0,
-        "freshness": 60
+        "usability": 78.0,
+        "practicality": 80.0,
+        "freshness": 100
       },
-      "collected_on": "2026-11-01"
+      "title_zh": "AI 的答案可以变，业务结果不能失控：生产级 Agent 的六大架构原则",
+      "summary_zh": "综合 Microsoft、Google Cloud 与 Anthropic 的 Agent 架构指南，提出生产级 Agent 六大原则：职责范围与控制、接口上下文与事实依据、行动边界与安全、执行可靠性、评估与监督、可观测性与生命周期治理；主张把 Agent 视为确定性控制结构中的概率性决策组件，并以 I-9 核验工作流为例落地。",
+      "selected_on": "2026-12-18"
     },
+    {
+      "name": "AI音乐SOTA模型开源，ACE Music v1技术秘密大公开",
+      "type": "news",
+      "platform": "机器之心",
+      "url": "https://www.163.com/dy/article/LEBO86AS05568W0A.html",
+      "summary": "登顶Artificial Analysis音乐榜的ACE Music v1开源Flash版：基于Qwen3.5-2B-Base，用Looped Transformer让24层模型获得32层计算深度、DSpark投机解码提速约2倍、符号化思维链先写ABC乐谱再演唱；8GB显存可跑，RTX 5090首包延迟4.4秒。代码/权重已上线GitHub与HuggingFace。",
+      "popularity": {
+        "views": 1300,
+        "likes": 58,
+        "comments": 11
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "simple",
+        "docs_quality": "excellent",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "wide",
+        "scenarios": [
+          "音乐生成",
+          "本地推理",
+          "开源模型"
+        ],
+        "maturity": "stable"
+      },
+      "freshness": {
+        "publish_date": "2026-12-17T12:23:45"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "filtered": false,
+      "total_score": 89.0,
+      "detail_scores": {
+        "popularity": 100,
+        "usability": 78.0,
+        "practicality": 78.0,
+        "freshness": 100
+      },
+      "title_zh": "AI 音乐 SOTA 模型开源：ACE Music v1 技术细节公开",
+      "summary_zh": "登顶 Artificial Analysis 音乐榜的 ACE Music v1 开源 Flash 版：基于 Qwen3.5-2B-Base，用 Looped Transformer 让 24 层模型获得 32 层计算深度、DSpark 投机解码提速约 2 倍、符号化思维链先写 ABC 乐谱再演唱；8GB 显存可跑，RTX 5090 首包延迟 4.4 秒，代码与权重已上线 GitHub 和 Hugging Face。",
+      "selected_on": "2026-12-18"
+    },
+    {
+      "name": "OpenAI Skydive一夜创飞具身智能，宇树才是\"大睡理论\"面壁人",
+      "type": "news",
+      "platform": "量子位",
+      "url": "https://www.qbitai.com/2026/12/517765.html",
+      "summary": "OpenAI发布实时电脑操作AI智能体Skydive（基于GPT-6.1 Terra），OSWorld 2.1任务耗时从11分钟降至2分钟、响应速度提升17-26倍；开发者接上摄像头后可零样本指挥机械臂，引发具身智能圈震动。",
+      "popularity": {
+        "views": 1500,
+        "likes": 55,
+        "comments": 12
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "simple",
+        "docs_quality": "medium",
+        "requires_coding": false
+      },
+      "practicality": {
+        "scope": "wide",
+        "scenarios": [
+          "电脑操作智能体",
+          "具身智能",
+          "机器人控制"
+        ],
+        "maturity": "stable"
+      },
+      "freshness": {
+        "publish_date": "2026-12-17T17:34:39"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "filtered": false,
+      "total_score": 86.75,
+      "detail_scores": {
+        "popularity": 100,
+        "usability": 69.0,
+        "practicality": 78.0,
+        "freshness": 100
+      },
+      "title_zh": "OpenAI Skydive 一夜创飞具身智能：电脑操作智能体零样本指挥机械臂",
+      "summary_zh": "OpenAI 发布实时电脑操作 AI 智能体 Skydive（基于 GPT-6.1 Terra），OSWorld 2.1 任务耗时从约 11 分钟降至 2 分钟、响应速度提升 17–26 倍；开发者给它接上摄像头与控制界面后，可零样本指挥机械臂抓物、装礼盒、清理桌面，在具身智能圈引发震动。",
+      "selected_on": "2026-12-18"
+    },
+    {
+      "name": "从领跑到经营一门好生意，火山引擎的AI多元宇宙",
+      "type": "news",
+      "platform": "36氪",
+      "url": "https://36kr.com/p/4115687438403072",
+      "summary": "火山引擎2026 Force大会发布Seedance 2.6、Seed3D 3.0与世界模型Seed-World 1.0；重点推出Managed Agents云上托管Agent服务，联合Harness把多模态模型做成可唤起子Agent的服务，两个月产生近500万Session；字节大模型业务ARR突破500亿元。",
+      "popularity": {
+        "views": 1200,
+        "likes": 48,
+        "comments": 13
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "simple",
+        "docs_quality": "medium",
+        "requires_coding": false
+      },
+      "practicality": {
+        "scope": "wide",
+        "scenarios": [
+          "视频生成",
+          "托管Agent",
+          "多模态创作"
+        ],
+        "maturity": "stable"
+      },
+      "freshness": {
+        "publish_date": "2026-12-17T10:17:00"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "filtered": false,
+      "total_score": 86.75,
+      "detail_scores": {
+        "popularity": 100,
+        "usability": 69.0,
+        "practicality": 78.0,
+        "freshness": 100
+      },
+      "title_zh": "从领跑到经营一门好生意：火山引擎的 AI 多元宇宙",
+      "summary_zh": "火山引擎 2026 Force 大会发布 Seedance 2.6、Seed3D 3.0 与世界模型 Seed-World 1.0；重点推出 Managed Agents 云上托管 Agent 服务，联合 Harness 把多模态模型做成可唤起子 Agent 的服务，两个月产生近 500 万 Session；字节大模型业务 ARR 突破 500 亿元。",
+      "selected_on": "2026-12-18"
+    },
+    {
+      "name": "从Harness到Loop：阿福Agent小队如何处理持续涌入的线上Badcase",
+      "type": "news",
+      "platform": "InfoQ",
+      "url": "https://www.infoq.cn/article/x0Vl4gjL1QQvfMmsVVD3",
+      "summary": "蚂蚁集团阿福团队分享把线上badcase处理交给Agent的工程实践：先用Harness让单Agent（基于Claude Code/Codex）自主迭代修复验证、用训练集/验证集分离防作弊，再设计内外两层Loop多Agent小队协同；平均处理耗时从12.6天降至1-3天，覆盖20%线上badcase。",
+      "popularity": {
+        "views": 1100,
+        "likes": 52,
+        "comments": 15
+      },
+      "usability": {
+        "difficulty": "hard",
+        "deployment": "simple",
+        "docs_quality": "excellent",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "wide",
+        "scenarios": [
+          "Agent工程",
+          "Harness",
+          "多Agent协同",
+          "评测防作弊"
+        ],
+        "maturity": "stable"
+      },
+      "freshness": {
+        "publish_date": "2026-12-17T00:00:00"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "filtered": false,
+      "total_score": 85.5,
+      "detail_scores": {
+        "popularity": 100,
+        "usability": 62.0,
+        "practicality": 80.0,
+        "freshness": 100
+      },
+      "title_zh": "从 Harness 到 Loop：阿福 Agent 小队如何处理持续涌入的线上 Badcase",
+      "summary_zh": "蚂蚁集团阿福团队分享把线上 badcase 处理交给 Agent 的工程实践：先用 Harness 让单 Agent（基于 Claude Code/Codex）自主迭代修复验证、用训练集与验证集分离防作弊，再设计内外两层 Loop 多 Agent 小队协同；平均处理耗时从 12.6 天降至 1–3 天，覆盖 20% 线上 badcase。",
+      "collected_on": "2026-12-18",
+      "selected_on": "2026-12-18"
+    }
+  ],
+  "pending_items": [
     {
       "name": "智元发布具身模型 GO-3 Preview，登顶三大榜单并将于年底开源",
       "type": "行业动态",
@@ -6280,50 +6233,6 @@
       }
     },
     {
-      "name": "DeepSeek开源昇腾推理代码之后，轮到用国产大模型反过来优化国产芯片",
-      "type": "news",
-      "platform": "量子位",
-      "url": "https://www.qbitai.com/2026/12/517805.html",
-      "summary": "无问芯穹12月17日发布开源社区EvoInf，首批开源EvoKernel、EvoInfer、EvoEngine三个Agent，可自主编写与优化算子、推理链路和专属推理引擎，完成昇腾等四大国产芯片Day0适配，GLM-5.3-Flash最高3.33倍端到端加速；国产模型DeepSeek V4-Flash优化成本不到对照模型一半。",
-      "popularity": {
-        "views": 52000,
-        "likes": 1800,
-        "comments": 210
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "simple",
-        "docs_quality": "medium",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "wide",
-        "scenarios": [
-          "国产算力",
-          "推理优化",
-          "AI智能体"
-        ],
-        "maturity": "stable"
-      },
-      "freshness": {
-        "publish_date": "2026-12-17T18:54:26"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "filtered": false,
-      "total_score": 86.75,
-      "detail_scores": {
-        "popularity": 100,
-        "usability": 69.0,
-        "practicality": 78.0,
-        "freshness": 100
-      }
-    },
-    {
       "name": "桌面Agent产品谱系全梳理2026：十二款代表产品及八类任务",
       "type": "news",
       "platform": "CSDN",
@@ -6409,50 +6318,6 @@
         "popularity": 100,
         "usability": 60.0,
         "practicality": 80.0,
-        "freshness": 100
-      }
-    },
-    {
-      "name": "从Harness到Loop：阿福Agent小队如何处理持续涌入的线上Badcase",
-      "type": "news",
-      "platform": "InfoQ",
-      "url": "https://www.infoq.cn/article/x0Vl4gjL1QQvfMmsVVD3",
-      "summary": "蚂蚁集团阿福团队QCon分享：先用Harness让单Agent自主完成分析、改prompt、部署、验证，通过训练集/验证集分离与擂主挑战者机制防作弊；再以Loop把badcase全流程交给Agent小队，处理耗时从12.6天降至1-3天，覆盖20%线上问题，提出human on the loop的协作范式。",
-      "popularity": {
-        "views": 22000,
-        "likes": 780,
-        "comments": 95
-      },
-      "usability": {
-        "difficulty": "hard",
-        "deployment": "medium",
-        "docs_quality": "excellent",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "wide",
-        "scenarios": [
-          "Agent工程",
-          "评测防作弊",
-          "SRE"
-        ],
-        "maturity": "stable"
-      },
-      "freshness": {
-        "publish_date": "2026-12-17T09:30:00"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "filtered": false,
-      "total_score": 82.75,
-      "detail_scores": {
-        "popularity": 100,
-        "usability": 53.0,
-        "practicality": 78.0,
         "freshness": 100
       }
     },
@@ -6672,6 +6537,315 @@
       "detail_scores": {
         "popularity": 100,
         "usability": 44.0,
+        "practicality": 45.0,
+        "freshness": 100
+      }
+    },
+    {
+      "name": "GPT-6.3炸场之后，AI视频的「中间层」正在塌陷",
+      "type": "news",
+      "platform": "36氪",
+      "url": "https://36kr.com/p/4116904126482432",
+      "summary": "新一代视频基模（GPT-6.3等）加速吞噬靠流水线与模板赚差价的AI视频中间层；Higgsfield、LibTV等平台转而封装可视化运镜控制面板、接驳多模型，把生成、编辑、资产与管线管理整合成创作工作流，探讨强基模时代中间产品的生存空间。",
+      "popularity": {
+        "views": 900,
+        "likes": 38,
+        "comments": 10
+      },
+      "usability": {
+        "difficulty": "easy",
+        "deployment": "simple",
+        "docs_quality": "medium",
+        "requires_coding": false
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "AI视频",
+          "创作工作流",
+          "多模型平台"
+        ],
+        "maturity": "medium"
+      },
+      "freshness": {
+        "publish_date": "2026-12-17T00:00:00"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "filtered": false,
+      "total_score": 82.85,
+      "detail_scores": {
+        "popularity": 97.0,
+        "usability": 81.0,
+        "practicality": 54.0,
+        "freshness": 100
+      }
+    },
+    {
+      "name": "Skydive开源平替Opensky跨平台部署实战（接Gemini Live与本地Ollama）",
+      "type": "news",
+      "platform": "掘金",
+      "url": "https://juejin.cn/post/7719779943513735208",
+      "summary": "开源跨平台桌面操控智能体Opensky（MIT协议，v0.8.0）支持macOS/Windows/Linux语音或文本操控窗口，可接Gemini Live、本地Ollama+Whisper等12种模型底座；提供敏感动作逐次审批、控件编号点击与本地workflows回放，文章详述三种模型接入与安全加固实战。",
+      "popularity": {
+        "views": 760,
+        "likes": 34,
+        "comments": 7
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "simple",
+        "docs_quality": "excellent",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "wide",
+        "scenarios": [
+          "桌面智能体",
+          "本地部署",
+          "多模型接入"
+        ],
+        "maturity": "stable"
+      },
+      "freshness": {
+        "publish_date": "2026-12-17T00:00:00"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "filtered": false,
+      "total_score": 81.98,
+      "detail_scores": {
+        "popularity": 76.6,
+        "usability": 78.0,
+        "practicality": 78.0,
+        "freshness": 100
+      }
+    },
+    {
+      "name": "DeepSeek开源昇腾推理代码之后，轮到用国产大模型反过来优化国产芯片",
+      "type": "news",
+      "platform": "量子位",
+      "url": "https://www.qbitai.com/2026/12/517805.html",
+      "summary": "无问芯穹12月17日开源以领域知识驱动Agent持续进化的社区EvoInf，首批开源EvoKernel、EvoInfer、EvoEngine三大Agent项目，覆盖算子优化到推理引擎构建，完成昇腾/沐曦/海光/摩尔线程四大国产芯片Day0适配，GLM单并发加速2.2-4.2倍。",
+      "popularity": {
+        "views": 1000,
+        "likes": 42,
+        "comments": 9
+      },
+      "usability": {
+        "difficulty": "hard",
+        "deployment": "simple",
+        "docs_quality": "excellent",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "算子优化",
+          "推理引擎",
+          "国产算力适配"
+        ],
+        "maturity": "experimental"
+      },
+      "freshness": {
+        "publish_date": "2026-12-17T18:54:26"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "filtered": false,
+      "total_score": 75.85,
+      "detail_scores": {
+        "popularity": 97.0,
+        "usability": 62.0,
+        "practicality": 45.0,
+        "freshness": 100
+      }
+    },
+    {
+      "name": "清华把一整间教室开源了！OpenMAIC深读：AI老师、戏精同学、幕后导演全配齐",
+      "type": "news",
+      "platform": "CSDN",
+      "url": "https://blog.csdn.net/qq_41081984/article/details/172567124",
+      "summary": "清华开源多智能体互动课堂系统OpenMAIC（Open Multi-Agent Interactive Classroom）：由AI老师、助教、AI同学与Pi Director总导演协作，生成可播放、可互动、可导出的课程；通过21种受控动作执行课堂行为，提供Agent工作台，基于Next.js+PostgreSQL，可用Docker本地部署。",
+      "popularity": {
+        "views": 820,
+        "likes": 38,
+        "comments": 8
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "medium",
+        "docs_quality": "excellent",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "多智能体",
+          "教育应用",
+          "开源系统"
+        ],
+        "maturity": "stable"
+      },
+      "freshness": {
+        "publish_date": "2026-12-16T00:00:00"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "filtered": false,
+      "total_score": 74.86,
+      "detail_scores": {
+        "popularity": 86.20000000000002,
+        "usability": 69.0,
+        "practicality": 63.0,
+        "freshness": 80
+      }
+    },
+    {
+      "name": "Agent上下文不用每次重读了！ATTUNER直读现成Skill与记忆KV Cache",
+      "type": "news",
+      "platform": "机器之心",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-16-2",
+      "summary": "宁波东方理工等提出ATTUNER：冻结原模型与离线KV缓存，仅在在线查询投影加不到0.05%参数的低秩适配器，通过分布蒸馏学会正确读取位置无关缓存（PIC），推理零缓存重算；在Qwen3-4B/8B七个基准上质量接近全量预填充，最高提速3.73倍，已在GitHub开源。",
+      "popularity": {
+        "views": 850,
+        "likes": 40,
+        "comments": 8
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "simple",
+        "docs_quality": "excellent",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "Agent上下文复用",
+          "KV Cache",
+          "推理加速"
+        ],
+        "maturity": "experimental"
+      },
+      "freshness": {
+        "publish_date": "2026-12-16T00:00:00"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "filtered": false,
+      "total_score": 73.3,
+      "detail_scores": {
+        "popularity": 88.5,
+        "usability": 78.0,
+        "practicality": 45.0,
+        "freshness": 80
+      }
+    },
+    {
+      "name": "不只是Memory：Ontology如何让Coding Agent越用越懂项目？",
+      "type": "news",
+      "platform": "InfoQ",
+      "url": "https://www.infoq.cn/article/72edR9C3EYF0VLu9aU5e",
+      "summary": "腾讯团队分享用本体（Ontology）建模项目领域概念与约束、以RSI整合执行反馈、以Memory复用知识的三层路径；在研发Loop中构建工程事实/项目语义/bug_fixed三层互索引图谱，内部Bug定位试验成功率从58%提升到65%，TencentDB-Agent-Memory已在GitHub开源。",
+      "popularity": {
+        "views": 880,
+        "likes": 43,
+        "comments": 9
+      },
+      "usability": {
+        "difficulty": "hard",
+        "deployment": "simple",
+        "docs_quality": "excellent",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "Coding Agent",
+          "Ontology",
+          "Agent记忆",
+          "研发Loop"
+        ],
+        "maturity": "experimental"
+      },
+      "freshness": {
+        "publish_date": "2026-12-16T00:00:00"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "filtered": false,
+      "total_score": 72.29,
+      "detail_scores": {
+        "popularity": 96.8,
+        "usability": 62.0,
+        "practicality": 47.0,
+        "freshness": 80
+      }
+    },
+    {
+      "name": "从冻结表征到端到端学习，清华叉院联合千寻智能、MIT等探索世界动作模型新范式",
+      "type": "news",
+      "platform": "机器之心",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-17-2",
+      "summary": "清华叉院联合千寻智能、MIT提出端到端世界动作模型训练配方E2EWAM，扩展至1.6B参数、在约6400小时跨具身数据预训练；LIBERO-Plus成功率84.46%、RoboTwin 2.0达56.78%，位于性能与规模帕累托前沿，双臂真机稳定超越OpenWAM-α与π0.5。",
+      "popularity": {
+        "views": 800,
+        "likes": 35,
+        "comments": 7
+      },
+      "usability": {
+        "difficulty": "hard",
+        "deployment": "simple",
+        "docs_quality": "excellent",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "世界动作模型",
+          "具身智能",
+          "机器人操作"
+        ],
+        "maturity": "experimental"
+      },
+      "freshness": {
+        "publish_date": "2026-12-17T00:00:00"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "filtered": false,
+      "total_score": 70.15,
+      "detail_scores": {
+        "popularity": 78.0,
+        "usability": 62.0,
         "practicality": 45.0,
         "freshness": 100
       }
