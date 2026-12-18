@@ -1,247 +1,6 @@
 {
   "selected_items": [
     {
-      "name": "答对全靠背，Agent 只是假装搜索！仅 24% 准确率 | EMNLP'26 Oral（RDQA）",
-      "type": "news",
-      "platform": "新智元",
-      "url": "https://www.aiera.com.cn/asi-item.html?id=tg2d1e56",
-      "summary": "UT Arlington、华东师大、GaTech 在 EMNLP 2026 主会 Oral 提出 RDQA（Raw Data Question Answering）：不预置检索索引、不把源文件交给模型，1350 道题（文档 545 / 视频 605 / 音频 200）要求 Agent 自行在开放网页找到原始文件、调用解析工具（PDF 抽取、视频抽帧、音频转写）并定位到具体页、单元格或时间戳。12 个通用 Agent 中经参数泄漏率调整的准确率最高仅 24.0%（Hermes Agent + Gemini 3 Flash），四名人类平均 57.5%，参考基线 RDQA-Skill 为 41.1%（PLR 2.4%）；OpenClaw + Qwen3.6 Plus 的 PLR 高达 96%。论文见 aclanthology.org/2026.emnlp-main.1855/，代码见 github.com/Dextergao14/RDQA。",
-      "popularity": {
-        "views": 3936,
-        "likes": 0,
-        "comments": 0
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "simple",
-        "docs_quality": "high",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "多模态Agent评测",
-          "视频帧定位",
-          "文档视觉理解"
-        ],
-        "maturity": "medium"
-      },
-      "freshness": {
-        "publish_date": "2026-11-24T10:12:00+08:00"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "collected_on": "2026-11-25",
-      "filtered": false,
-      "total_score": 51.81,
-      "detail_scores": {
-        "popularity": 39.36,
-        "usability": 66.0,
-        "practicality": 54.0,
-        "freshness": 50
-      },
-      "title_zh": "新智元：EMNLP 2026 主会 Oral 提出 RDQA，通用 Agent 按源文件作答的准确率仅 24%",
-      "summary_zh": "新智元报道，UT Arlington、华东师大与佐治亚理工学院在 EMNLP 2026 主会 Oral 提出 RDQA（Raw Data Question Answering）：不预置检索索引、也不把源文件交给模型，1350 道题（文档 545、视频 605、音频 200）要求 Agent 自己在开放网页找到原始文件、调用解析工具（PDF 抽取、表格读取、视频抽帧、音频转写），并定位到具体页码、单元格或时间戳；若答案已以纯文本形式出现在公开网页，题目会被改写或删除。12 个「6 基座 × 2 脚手架」组合中，经参数泄漏率调整后的准确率 Acc_adj 最高仅 24.0%（Hermes Agent + Gemini 3 Flash，PLR 29.0%），开源最高为 OpenClaw + Kimi K2.5 的 21.4%；四名人类答题者在同等开放网页条件下平均 57.5%。参考基线 RDQA-Skill（Hermes + GPT-5.2 加「证据定位循环」）Acc_adj 41.1%、PLR 低至 2.4%，而 OpenClaw + Qwen3.6 Plus 的 PLR 高达 96%、Acc_adj 只有 0.5%。轨迹分析显示文档题以 FILE-LEAK 为主（Claude Opus 4.6 达 93.1%）、视频题以 WEB-LEAK 为主（73.6%），即多数「答对」来自参数记忆或网页摘要而非原始媒体。论文见 aclanthology.org/2026.emnlp-main.1855/，代码与评测脚本见 github.com/Dextergao14/RDQA。",
-      "selected_on": "2026-11-25"
-    },
-    {
-      "name": "高德发布世界模型 ABot-World 0.5，支持音画同步、可实时重塑的 AI 物理世界",
-      "type": "news",
-      "platform": "量子位",
-      "url": "https://www.qbitai.com/2026-11-512454.html",
-      "summary": "高德（阿里）发布新一代通用交互式世界模型 ABot-World 0.5，基于 Phys AI Data 数据管线，可模拟刚体碰撞、柔性形变与运动惯性等真实物理反馈，首次支持音画同步生成并允许用自然语言实时重塑场景，在 WBench 的物理性与总分上排名第一。可用于具身智能批量生成抓取、叠衣服、擦桌子等拟真训练数据。模型分 Iris（本地部署，消费级显卡可运行）与 Halo（云端，通过 Reactor 平台 API 调用）两档，代码开源于 github.com/amap-cvlab/ABot-World。",
-      "popularity": {
-        "views": 0,
-        "likes": 0,
-        "comments": 0
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "simple",
-        "docs_quality": "medium",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "wide",
-        "scenarios": [
-          "具身训练数据生成",
-          "世界模型仿真",
-          "实时交互生成"
-        ],
-        "maturity": "medium"
-      },
-      "freshness": {
-        "publish_date": "2026-11-24T18:30:42+08:00"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "collected_on": "2026-11-25",
-      "filtered": false,
-      "total_score": 44.5,
-      "detail_scores": {
-        "popularity": 0.0,
-        "usability": 69.0,
-        "practicality": 69.0,
-        "freshness": 50
-      },
-      "title_zh": "高德发布通用交互式世界模型 ABot-World 0.5：音画同步、可用自然语言实时重塑物理世界",
-      "summary_zh": "量子位报道，高德（阿里）发布新一代通用交互式世界模型 ABot-World 0.5，基于 Phys AI Data 数据管线，对刚体碰撞、柔性形变与运动惯性给出真实物理反馈，首次支持音画同步生成，并允许用自然语言实时重塑场景，在评测基准 WBench 的物理性与总分上排名第一。对视觉方向的实际意义在于具身智能训练数据：可批量生成抓取、叠衣服、擦桌子等拟真数据。模型分两档——Iris 支持本地部署、消费级显卡即可运行，Halo 走云端并通过 Reactor 平台提供 API；代码开源于 github.com/amap-cvlab/ABot-World，另有在线体验站 abot-world.amap.com。",
-      "selected_on": "2026-11-25"
-    },
-    {
-      "name": "具身行业，终于等来了自己的通用智能时刻（自变量 WALL-OSS-1.0）",
-      "type": "news",
-      "platform": "量子位",
-      "url": "https://www.qbitai.com/2026-11-512264.html",
-      "summary": "自变量机器人发布通用视觉-语言-动作基础模型 WALL-OSS-1.0：在 312 项开放式任务上零样本成功率 55.1%，未经微调比经过多任务微调的 π0.5 高 70.8%，语义任务 78% 对 44%；轻量版 WALL-OSS-Lite 在 RoboDojo 仿真以 42.59 分排名第一。技术路线为视觉-语言-动作联合预训练两阶段方案加动作专家，X-Tokenizer 将动作 token 化并实时分块，单次推理延迟低于 60ms。数据侧以无本体数据为主，配合遥操作、开源、人工接管与 Agent 驱动的数据飞轮（数万小时）。已在国内头部物流产线用于翻包裹、对条码、筛异常件：约 10 小时数据即可上岗（传统需 1000+ 小时），换站点保留 90%+ 能力（传统约 10%），并开放 WALL-API-1.0 与 XR Harness。",
-      "popularity": {
-        "views": 0,
-        "likes": 0,
-        "comments": 0
-      },
-      "usability": {
-        "difficulty": "hard",
-        "deployment": "medium",
-        "docs_quality": "medium",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "wide",
-        "scenarios": [
-          "机器人操作",
-          "物流分拣",
-          "VLA 模型部署"
-        ],
-        "maturity": "medium"
-      },
-      "freshness": {
-        "publish_date": "2026-11-24T09:51:56+08:00"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "collected_on": "2026-11-25",
-      "filtered": false,
-      "total_score": 38.25,
-      "detail_scores": {
-        "popularity": 0.0,
-        "usability": 44.0,
-        "practicality": 69.0,
-        "freshness": 50
-      },
-      "title_zh": "自变量发布通用视觉-语言-动作基础模型 WALL-OSS-1.0：312 项任务零样本成功率 55.1%",
-      "summary_zh": "量子位报道，自变量机器人开源通用 VLA 基础模型 WALL-OSS-1.0：在 312 项开放式任务上零样本成功率 55.1%，未经微调就比经过多任务微调的 π0.5 高出 70.8%，语义类任务 78% 对 44%；轻量版 WALL-OSS-Lite 在 RoboDojo 仿真以 42.59 分排名第一。技术路线是视觉-语言-动作联合预训练的两阶段方案加动作专家，X-Tokenizer 把动作token 化并做实时分块，单次推理延迟低于 60ms；数据侧以「无本体」数据为主，配合遥操作、开源、人工接管与 Agent 驱动接管的数据飞轮（累计数万小时），模型家族覆盖 AR/Gen/Lite/Nano。落地已进国内头部物流产线做翻包裹、对条码、筛异常件：上岗只需约 10 小时数据（传统路线 1000+ 小时），换站点能力保留 90%+（传统约 10%），并开放 WALL-API-1.0 与 XR Harness 两套接口。",
-      "selected_on": "2026-11-25"
-    },
-    {
-      "name": "看视频、建世界、做实验：清华Asking the World让AI用物理回答问题",
-      "type": "news",
-      "platform": "机器之心",
-      "url": "https://news.qq.com/rain/a/20261110A08A2G00",
-      "summary": "清华团队提出ATW：先用视觉语言模型从视频恢复可执行的物理世界，再选择操作并用物理工具计算运动，无需额外训练或微调即可「用物理回答问题」。相比Astra等大模型，调用Gemini-3-Flash等轻量VLM成本更低，为视觉仿真与检测场景提供新思路。",
-      "popularity": {
-        "views": 0,
-        "likes": 0,
-        "comments": 0
-      },
-      "usability": {
-        "difficulty": "hard",
-        "deployment": "medium",
-        "docs_quality": "medium",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "narrow",
-        "scenarios": [
-          "机器视觉",
-          "具身智能",
-          "仿真"
-        ],
-        "maturity": "experimental"
-      },
-      "freshness": {
-        "publish_date": "2026-11-10T13:59:00"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "filtered": false,
-      "total_score": 30.5,
-      "detail_scores": {
-        "popularity": 0.0,
-        "usability": 44.0,
-        "practicality": 30.0,
-        "freshness": 60
-      },
-      "collected_on": "2026-11-11",
-      "selected_on": null,
-      "_source": "pending",
-      "title_zh": "清华 Asking the World：先从视频重建可运行物理世界，再用自主实验回答物理问题",
-      "summary_zh": "机器之心报道（腾讯新闻官方账号转载）。清华团队在 PhysMind 之后提出 ATW（Asking the World）框架：先从视频恢复几何、运动以及摩擦、质量比、碰撞恢复系数等参数，建成既可继续仿真又允许改条件的「可执行世界」；再由智能体分「世界建模」与「世界探测」两阶段自主决定选哪些物体与物理模型、调用哪些视觉工具、跑什么实验——属性判断查参数、运动预测延长仿真、反事实问题复制场景后施加干预，证据不足就换一段继续查。以 Gemini-3-Flash 为基座，CLEVRER 总体逐题准确率 80.82%（比同一模型直接看视频回答高 46.50 个百分点、比 PhysMind 高 8.27 个百分点），覆盖多材料的 ContPhy 达 70.56%（高 28.10 个百分点）；实拍台球、弹跳球、玩具车三类场景 60 段视频 60 个问题准确率 71.67%，而直接回答只有 33.33%。配套自研 PolyWorld Engine 基于 Warp，覆盖刚体、软体、布料、绳索、流体及耦合交互；方法无需额外训练或微调。主页 asking-the-world.github.io，代码 github.com/zengsx23/Asking-the-World，论文 arxiv.org/abs/2609.39135。"
-    },
-    {
-      "name": "机器人大世界持续迭代，亦庄构建人机共融新生态",
-      "type": "news",
-      "platform": "维科网",
-      "url": "https://mp.ofweek.com/auto/a656714038697",
-      "summary": "北京发布具身智能机器人三年行动方案，把视觉语言动作模型（VLA）、世界模型、强化学习列为并行攻关路线；亦庄已有VLA模型XR-1、星海图G0.5等成果，RoboMIND数据集全球下载量突破5000万次。",
-      "popularity": {
-        "views": 0,
-        "likes": 0,
-        "comments": 0
-      },
-      "usability": {
-        "difficulty": "easy",
-        "deployment": "simple",
-        "docs_quality": "medium",
-        "requires_coding": false
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "具身智能政策解读",
-          "VLA技术路线",
-          "机器人数据采集"
-        ],
-        "maturity": "medium"
-      },
-      "freshness": {
-        "publish_date": "2026-11-25T14:44:00+08:00"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "collected_on": "2026-11-25",
-      "filtered": false,
-      "total_score": 43.75,
-      "detail_scores": {
-        "popularity": 0.0,
-        "usability": 81.0,
-        "practicality": 54.0,
-        "freshness": 50
-      },
-      "title_zh": "机器人大世界持续迭代，亦庄构建人机共融新生态",
-      "summary_zh": "北京发布具身智能机器人三年行动方案，把视觉语言动作模型（VLA）、世界模型、强化学习列为并行攻关路线；亦庄已有VLA模型XR-1、星海图G0.5等成果，RoboMIND数据集全球下载量突破5000万次。",
-      "selected_on": "2026-11-26"
-    },
-    {
       "name": "高德发布世界模型 ABot-World 0.5，WBench 物理性与总分第一",
       "type": "news",
       "platform": "量子位",
@@ -1804,6 +1563,251 @@
       "selected_on": "2026-12-18",
       "title_zh": "浙大博士的JEPA还没发，开源复现版本都有2个了",
       "summary_zh": "两个开源JEPA复现亮相：open_solved_jepa对齐潜在空间的物理状态变化，Roll-JEPA用时间分解潜预测；后者在LIBERO 40任务成功率96.70%。"
+    },
+    {
+      "name": "汽车损坏识别检测系统-网页端、小程序端与UI桌面端-YOLOv8、v10、v11、v12、26深度学习",
+      "type": "news",
+      "platform": "掘金",
+      "url": "https://juejin.cn/post/7719840121114263602",
+      "summary": "基于YOLOv8至YOLO26构建汽车损伤检测系统，数据集11675张，YOLO26验证mAP50达92.90%；覆盖模型训练、自动标注、在线训练与网页/小程序/桌面三端部署。",
+      "popularity": {
+        "views": 1800,
+        "likes": 52,
+        "comments": 9
+      },
+      "usability": {
+        "difficulty": "easy",
+        "deployment": "simple",
+        "docs_quality": "excellent",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "wide",
+        "scenarios": [
+          "目标检测",
+          "缺陷检测",
+          "模型部署",
+          "机器视觉"
+        ],
+        "maturity": "stable"
+      },
+      "freshness": {
+        "publish_date": "2026-12-17T09:00:00"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "collected_on": "2026-12-18",
+      "filtered": false,
+      "total_score": 92.5,
+      "detail_scores": {
+        "popularity": 100,
+        "usability": 90.0,
+        "practicality": 80.0,
+        "freshness": 100
+      },
+      "selected_on": "2026-12-18",
+      "title_zh": "汽车损坏识别检测系统：YOLOv8 至 YOLO26 三端部署实战",
+      "summary_zh": "基于 11675 张汽车损伤图像训练 YOLOv8 至 YOLO26 模型，YOLO26 验证 mAP50 达 92.90%；配套自动标注、在线训练与网页端、小程序端、桌面端推理部署。"
+    },
+    {
+      "name": "腾讯混元发布Hy Image3.5，支撑精准可控的专业创作工作流",
+      "type": "news",
+      "platform": "量子位",
+      "url": "https://www.qbitai.com/2026/12/517675.html",
+      "summary": "腾讯混元发布图像生成模型Hy Image3.5，支持文生图、图生图、透明图与视觉指代编辑，最高2K分辨率，腾讯云API定价0.20元/张，已接入多款创作与办公应用。",
+      "popularity": {
+        "views": 4800,
+        "likes": 88,
+        "comments": 19
+      },
+      "usability": {
+        "difficulty": "easy",
+        "deployment": "simple",
+        "docs_quality": "medium",
+        "requires_coding": false
+      },
+      "practicality": {
+        "scope": "wide",
+        "scenarios": [
+          "视觉模型",
+          "图像生成",
+          "图像编辑",
+          "视觉内容创作"
+        ],
+        "maturity": "stable"
+      },
+      "freshness": {
+        "publish_date": "2026-12-17T11:24:00"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "collected_on": "2026-12-18",
+      "filtered": false,
+      "total_score": 90.25,
+      "detail_scores": {
+        "popularity": 100,
+        "usability": 81.0,
+        "practicality": 80.0,
+        "freshness": 100
+      },
+      "selected_on": "2026-12-18",
+      "title_zh": "腾讯混元发布 Hy Image3.5，支撑精准可控的专业创作工作流",
+      "summary_zh": "腾讯混元发布 Hy Image3.5 图像生成模型，支持文生图、图生图、透明图生成与视觉指代编辑，最高 2K 分辨率，腾讯云 API 定价 0.20 元/张，已接入多款创作与办公应用。"
+    },
+    {
+      "name": "推理成本不到7分钱！36B国产具身模型刷新榜单，现免费开放API",
+      "type": "news",
+      "platform": "量子位",
+      "url": "https://www.qbitai.com/2026/12/517829.html",
+      "summary": "擎羽科技开放36B具身视觉语言模型Fi-1-Preview API：联合学习二维视觉定位与三维指尖动作，跨本体跨任务零样本，LIBERO-Pro 2.0抗扰动得分86.5%，单任务推理成本约0.029美元。",
+      "popularity": {
+        "views": 5200,
+        "likes": 96,
+        "comments": 24
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "simple",
+        "docs_quality": "medium",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "wide",
+        "scenarios": [
+          "VLM",
+          "机器人视觉",
+          "三维感知",
+          "具身智能"
+        ],
+        "maturity": "stable"
+      },
+      "freshness": {
+        "publish_date": "2026-12-17T19:50:19"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "collected_on": "2026-12-18",
+      "filtered": false,
+      "total_score": 87.25,
+      "detail_scores": {
+        "popularity": 100,
+        "usability": 69.0,
+        "practicality": 80.0,
+        "freshness": 100
+      },
+      "selected_on": "2026-12-18",
+      "title_zh": "推理成本不到 7 分钱：36B 国产具身视觉语言模型开放免费 API",
+      "summary_zh": "擎羽科技开放 36B 具身视觉语言模型 Fi-1-Preview 的 API：联合学习二维视觉定位与三维指尖动作，支持跨本体、跨任务零样本；LIBERO-Pro 2.0 抗扰动得分 86.5%，单任务推理成本约 0.029 美元。"
+    },
+    {
+      "name": "二维数据训不出高维物理模型！专访时空张量郑道勤：空间感知需要“先计算、后成像”",
+      "type": "news",
+      "platform": "维科网",
+      "url": "https://robot.ofweek.com/2026-12/ART-8321201-8610-30717201.html",
+      "summary": "时空张量发布7D空间张量传感器“天眼·Tensopt”，把测距、成像与时序对齐前移到硬件底层，输出XYZ+RGB+时间真值，近距精度±3毫米、抗10万lux强光，用于具身数采与车载感知。",
+      "popularity": {
+        "views": 2600,
+        "likes": 55,
+        "comments": 11
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "medium",
+        "docs_quality": "medium",
+        "requires_coding": false
+      },
+      "practicality": {
+        "scope": "wide",
+        "scenarios": [
+          "三维视觉",
+          "空间感知",
+          "工业检测",
+          "自动驾驶感知"
+        ],
+        "maturity": "stable"
+      },
+      "freshness": {
+        "publish_date": "2026-12-17T14:12:00"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "collected_on": "2026-12-18",
+      "filtered": false,
+      "total_score": 85.0,
+      "detail_scores": {
+        "popularity": 100,
+        "usability": 60.0,
+        "practicality": 80.0,
+        "freshness": 100
+      },
+      "selected_on": "2026-12-18",
+      "title_zh": "二维数据训不出高维物理模型：时空张量推出 7D 空间张量传感器",
+      "summary_zh": "时空张量发布“天眼·Tensopt”7D 空间张量传感器，将测距、成像与时序对齐前移到硬件底层，直接输出 XYZ+RGB+时间真值；近距精度 ±3 毫米、抗 10 万 lux 强光，可用于具身数采与车载感知。"
+    },
+    {
+      "name": "友思特新品 | Stereolabs 推出 ZED R 系列：面向越野与工业设备的坚固型 AI 相机",
+      "type": "news",
+      "platform": "机器视觉网",
+      "url": "https://www.china-vision.org/news-detail/241568.html",
+      "summary": "Stereolabs ZED R系列AI相机采用IP69K外壳、车规级120dB HDR传感器与GMSL2接口，支持神经深度估计、目标检测与ZED SLAM，最多八台硬件同步，面向工程机械、农业与港口视觉感知。",
+      "popularity": {
+        "views": 2100,
+        "likes": 41,
+        "comments": 5
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "simple",
+        "docs_quality": "medium",
+        "requires_coding": false
+      },
+      "practicality": {
+        "scope": "wide",
+        "scenarios": [
+          "三维视觉",
+          "工业检测",
+          "机器人视觉",
+          "边缘部署"
+        ],
+        "maturity": "stable"
+      },
+      "freshness": {
+        "publish_date": "2026-12-17T10:17:05"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "collected_on": "2026-12-18",
+      "filtered": false,
+      "total_score": 83.35,
+      "detail_scores": {
+        "popularity": 87.00000000000001,
+        "usability": 69.0,
+        "practicality": 80.0,
+        "freshness": 100
+      },
+      "selected_on": "2026-12-18",
+      "title_zh": "Stereolabs 推出 ZED R 系列：面向越野与工业设备的坚固型 AI 相机",
+      "summary_zh": "Stereolabs ZED R 采用 IP69K 外壳、车规级 120dB HDR 传感器与 GMSL2 接口，支持神经深度估计、目标检测与 ZED SLAM，最多八台相机硬件同步，面向工程机械、农业与港口视觉感知。"
     }
   ],
   "pending_items": [
@@ -2486,51 +2490,6 @@
       }
     },
     {
-      "name": "36氪首发丨前智元早期团队获奇绩投资，推出全身 UMI 数采设备",
-      "type": "news",
-      "platform": "36氪",
-      "url": "https://36kr.com/p/4116188484077318",
-      "summary": "歌渡科技Whole Body UMI以双RGB与双鱼眼相机融合IMU实现毫米级VSLAM，微秒级硬同步六路数据，导出ROS Bag/LeRobot用于机器人视觉模型训练。",
-      "popularity": {
-        "views": 0,
-        "likes": 0,
-        "comments": 0
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "medium",
-        "docs_quality": "medium",
-        "requires_coding": false
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "视觉数据采集",
-          "VSLAM",
-          "具身训练"
-        ],
-        "maturity": "stable"
-      },
-      "freshness": {
-        "publish_date": "2026-12-17T18:43:00"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "collected_on": "2026-12-18",
-      "filtered": false,
-      "total_score": 50.75,
-      "detail_scores": {
-        "popularity": 0.0,
-        "usability": 60.0,
-        "practicality": 63.0,
-        "freshness": 100
-      }
-    },
-    {
       "name": "营收冲10亿！上市公司「博众精工」孵化的机器人企业「灵猴机器人」完成股改",
       "type": "news",
       "platform": "维科网",
@@ -2621,51 +2580,6 @@
       }
     },
     {
-      "name": "从冻结表征到端到端学习，清华叉院联合千寻智能、MIT等探索世界动作模型新范式",
-      "type": "news",
-      "platform": "机器之心",
-      "url": "https://www.jiqizhixin.com/articles/2026-12-17-2",
-      "summary": "清华叉院、千寻智能与MIT等提出E2EWAM，在世界动作模型中端到端联合学习视觉潜表征，解决慢特征捷径问题，跨具身预训练与真机评测展现数据扩展规律。",
-      "popularity": {
-        "views": 0,
-        "likes": 0,
-        "comments": 0
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "medium",
-        "docs_quality": "medium",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "世界动作模型",
-          "视觉表征",
-          "机器人操作"
-        ],
-        "maturity": "experimental"
-      },
-      "freshness": {
-        "publish_date": "2026-12-17T10:00:00"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "collected_on": "2026-12-18",
-      "filtered": false,
-      "total_score": 46.25,
-      "detail_scores": {
-        "popularity": 0.0,
-        "usability": 60.0,
-        "practicality": 45.0,
-        "freshness": 100
-      }
-    },
-    {
       "name": "Agentic Robot时代来了？二十余家机构联合提出OpenSauce，打造机器人技能版Hugging Face",
       "type": "news",
       "platform": "机器之心",
@@ -2707,6 +2621,277 @@
         "popularity": 0.0,
         "usability": 60.0,
         "practicality": 45.0,
+        "freshness": 100
+      }
+    },
+    {
+      "name": "基于YOLOv8、v10、v11、v12、26深度学习工地运输车识别检测系统-网页端·微信小程序·PyQt桌面端协同实现",
+      "type": "news",
+      "platform": "掘金",
+      "url": "https://juejin.cn/post/7719705983438962726",
+      "summary": "面向挖掘机、自卸卡车与装载机的YOLO多模型检测系统：2655张数据集，YOLO26验证mAP50为93.88%，支持自动标注、在线训练及网页/小程序/PyQt三端协同部署。",
+      "popularity": {
+        "views": 1500,
+        "likes": 45,
+        "comments": 7
+      },
+      "usability": {
+        "difficulty": "easy",
+        "deployment": "simple",
+        "docs_quality": "excellent",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "目标检测",
+          "工业视觉",
+          "边缘部署"
+        ],
+        "maturity": "stable"
+      },
+      "freshness": {
+        "publish_date": "2026-12-16T10:00:00"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "collected_on": "2026-12-18",
+      "filtered": false,
+      "total_score": 82.75,
+      "detail_scores": {
+        "popularity": 95.0,
+        "usability": 90.0,
+        "practicality": 63.0,
+        "freshness": 80
+      }
+    },
+    {
+      "name": "我的AI应用-宠物识别：YOLO26n+USB摄像头的零代码实时检测闭环",
+      "type": "news",
+      "platform": "掘金",
+      "url": "https://juejin.cn/post/7719886403434758187",
+      "summary": "复用FastAPI/Celery/ultralytics底座搭建宠物识别：Web标注与分层切分后训练yolo26n，USB摄像头CPU实时推理，ByteTrack追踪与MQTT推送结果，给出完整部署与版本避坑清单。",
+      "popularity": {
+        "views": 1200,
+        "likes": 38,
+        "comments": 6
+      },
+      "usability": {
+        "difficulty": "easy",
+        "deployment": "simple",
+        "docs_quality": "excellent",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "目标检测",
+          "实时视觉",
+          "训练部署"
+        ],
+        "maturity": "stable"
+      },
+      "freshness": {
+        "publish_date": "2026-12-17T08:00:00"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "collected_on": "2026-12-18",
+      "filtered": false,
+      "total_score": 82.25,
+      "detail_scores": {
+        "popularity": 80.0,
+        "usability": 90.0,
+        "practicality": 63.0,
+        "freshness": 100
+      }
+    },
+    {
+      "name": "告别繁琐标定与外部集成：看 Gocator 如何实现2D+3D与AI的一站式检测！",
+      "type": "news",
+      "platform": "中国工控网",
+      "url": "https://www.gongkong.com/news/202612/455883.html",
+      "summary": "LMI Gocator在GoPxL单一平台完成2D+3D多模态校准与自定义AI模型在线推理：线激光5微米分辨率、20kHz扫描用于电池焊缝，2D智能相机边缘深度学习检测划痕凹坑。",
+      "popularity": {
+        "views": 1900,
+        "likes": 37,
+        "comments": 6
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "medium",
+        "docs_quality": "medium",
+        "requires_coding": false
+      },
+      "practicality": {
+        "scope": "wide",
+        "scenarios": [
+          "工业检测",
+          "2D+3D视觉",
+          "缺陷检测",
+          "边缘AI"
+        ],
+        "maturity": "stable"
+      },
+      "freshness": {
+        "publish_date": "2026-12-17T16:31:00"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "collected_on": "2026-12-18",
+      "filtered": false,
+      "total_score": 80.8,
+      "detail_scores": {
+        "popularity": 86.00000000000001,
+        "usability": 60.0,
+        "practicality": 80.0,
+        "freshness": 100
+      }
+    },
+    {
+      "name": "36氪首发丨前智元早期团队获奇绩投资，推出全身 UMI 数采设备",
+      "type": "news",
+      "platform": "36氪",
+      "url": "https://36kr.com/p/4116188484077318",
+      "summary": "歌渡科技推出Whole Body UMI可穿戴数采系统：双RGB与双鱼眼相机融合IMU做毫米级头部VSLAM，微秒级硬同步六路图像，导出ROS Bag/LeRobot/HDF5供机器人训练，已小批量量产。",
+      "popularity": {
+        "views": 3600,
+        "likes": 68,
+        "comments": 17
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "medium",
+        "docs_quality": "medium",
+        "requires_coding": false
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "机器人视觉",
+          "VSLAM",
+          "视觉数据采集"
+        ],
+        "maturity": "stable"
+      },
+      "freshness": {
+        "publish_date": "2026-12-17T18:43:00"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "collected_on": "2026-12-18",
+      "filtered": false,
+      "total_score": 80.75,
+      "detail_scores": {
+        "popularity": 100,
+        "usability": 60.0,
+        "practicality": 63.0,
+        "freshness": 100
+      }
+    },
+    {
+      "name": "从冻结表征到端到端学习，清华叉院联合千寻智能、MIT等探索世界动作模型新范式",
+      "type": "news",
+      "platform": "机器之心",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-17-2",
+      "summary": "清华叉院、千寻智能与MIT等提出E2EWAM，在世界动作模型中端到端联合学习视觉潜表征，解决慢特征捷径问题，跨具身预训练与真机评测展现数据扩展规律。",
+      "popularity": {
+        "views": 3200,
+        "likes": 74,
+        "comments": 12
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "medium",
+        "docs_quality": "medium",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "世界动作模型",
+          "视觉表征",
+          "机器人操作"
+        ],
+        "maturity": "experimental"
+      },
+      "freshness": {
+        "publish_date": "2026-12-17T10:00:00"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "collected_on": "2026-12-18",
+      "filtered": false,
+      "total_score": 76.25,
+      "detail_scores": {
+        "popularity": 100,
+        "usability": 60.0,
+        "practicality": 45.0,
+        "freshness": 100
+      }
+    },
+    {
+      "name": "翌视科技LVM3040：重构异型塑料管件关键尺寸与形貌检测的三维数字防线",
+      "type": "news",
+      "platform": "机器视觉网",
+      "url": "https://www.china-vision.org/cases-detail/241559.html",
+      "summary": "翌视科技LVM3040 3D线激光相机用于异型塑料管件在线检测：3微米Z轴重复精度、600–10000Hz轮廓采集，非接触重构点云并量化管径、圆度与缩水塌边等缺陷。",
+      "popularity": {
+        "views": 1600,
+        "likes": 35,
+        "comments": 4
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "medium",
+        "docs_quality": "medium",
+        "requires_coding": false
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "工业检测",
+          "三维视觉",
+          "缺陷检测"
+        ],
+        "maturity": "stable"
+      },
+      "freshness": {
+        "publish_date": "2026-12-16T11:06:51"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "collected_on": "2026-12-18",
+      "filtered": false,
+      "total_score": 72.05,
+      "detail_scores": {
+        "popularity": 71.0,
+        "usability": 60.0,
+        "practicality": 63.0,
         "freshness": 100
       }
     }
