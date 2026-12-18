@@ -1,348 +1,6 @@
 {
   "selected_items": [
     {
-      "name": "l-wn/ClusterChat",
-      "type": "tool",
-      "platform": "GitHub",
-      "url": "https://github.com/l-wn/ClusterChat",
-      "summary": "A 聊天机器人, with a 大语言模型 split across its users, entirely in the browser. (语言: JavaScript) [标签: chatbot, distributed-inference, llm, open-models, open-source]",
-      "popularity": {
-        "views": 56,
-        "likes": 56,
-        "comments": 4
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "medium",
-        "docs_quality": "excellent",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "对话交互",
-          "推理部署"
-        ],
-        "maturity": "medium"
-      },
-      "freshness": {
-        "publish_date": "2026-10-09T14:22:32"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "metadata": {
-        "stars": 56,
-        "forks": 4,
-        "open_issues": 2,
-        "language": "JavaScript",
-        "license": "agpl-3.0",
-        "topics": [
-          "chatbot",
-          "distributed-inference",
-          "llm",
-          "open-models",
-          "open-source",
-          "p2p",
-          "webgpu",
-          "webrtc"
-        ],
-        "created_at": "2026-10-09T14:22:32Z",
-        "pushed_at": "2026-11-10T01:07:13Z"
-      },
-      "collected_on": "2026-10-30",
-      "filtered": false,
-      "total_score": 57.22,
-      "detail_scores": {
-        "popularity": 76.56,
-        "usability": 69.0,
-        "practicality": 52.0,
-        "freshness": 20
-      },
-      "selected_on": "2026-11-19",
-      "title_zh": "ClusterChat：把一个大模型拆开分摊到浏览器用户之间协同推理",
-      "summary_zh": "纯浏览器实现的聊天机器人，用 WebGPU 加 WebRTC/P2P 把一个开源大模型的推理负载拆分到多个访问者设备上协同完成，探索去中心化推理形态。（JavaScript，56 stars）"
-    },
-    {
-      "name": "frandymbangwei-ux/spam-mail-detector-ml",
-      "type": "tool",
-      "platform": "GitHub",
-      "url": "https://github.com/frandymbangwei-ux/spam-mail-detector-ml",
-      "summary": "Spam Mail Detector ML: 机器学习 Email 分类 and Spam 检测 (语言: Go) [标签: accuracy-score, algorithm, artificial-intelligence-algorithms, artificial-intelligence-models, artificial-intelligence-projects]",
-      "popularity": {
-        "views": 153,
-        "likes": 153,
-        "comments": 0
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "medium",
-        "docs_quality": "excellent",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "自然语言处理"
-        ],
-        "maturity": "medium"
-      },
-      "freshness": {
-        "publish_date": "2026-11-15T20:43:26"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "metadata": {
-        "stars": 153,
-        "forks": 0,
-        "open_issues": 0,
-        "language": "Go",
-        "license": "",
-        "topics": [
-          "accuracy-score",
-          "algorithm",
-          "artificial-intelligence-algorithms",
-          "artificial-intelligence-models",
-          "artificial-intelligence-projects",
-          "bash-script",
-          "detectany-kind",
-          "logistic-regression",
-          "nlp-machine-learning",
-          "numpy",
-          "spam",
-          "spam-classification",
-          "spam-detection",
-          "spam-filtering",
-          "spam-mail",
-          "spam-mail-classifier",
-          "spam-protection",
-          "tensorflow",
-          "tensorflow2",
-          "tfidf-vectorizer"
-        ],
-        "created_at": "2026-11-15T20:43:26Z",
-        "pushed_at": "2026-11-17T20:34:57Z"
-      },
-      "filtered": false,
-      "total_score": 75.75,
-      "detail_scores": {
-        "popularity": 100,
-        "usability": 69.0,
-        "practicality": 50.0,
-        "freshness": 80
-      },
-      "title_zh": "Spam Mail Detector ML：机器学习邮件分类与垃圾邮件检测",
-      "summary_zh": "用机器学习把邮件判为垃圾邮件或正常邮件的 Go 项目，提供 PowerShell 安装脚本、准确率评测示例与在线演示页，适合做入门级文本分类与邮件风控实践，153 Star。",
-      "selected_on": "2026-11-19",
-      "collected_on": "2026-11-17"
-    },
-    {
-      "name": "kaankiziltug/logo-design-skill",
-      "type": "tool",
-      "platform": "GitHub",
-      "url": "https://github.com/kaankiziltug/logo-design-skill",
-      "summary": "A comprehensive logo-design skill for Claude, Gemini CLI, Codex and other AI 智能体s: principles, process, SVG craft, testing tools and a 1,400+ logo reference 库. (语言: HTML) [标签: agent-skills, brandin...",
-      "popularity": {
-        "views": 7177,
-        "likes": 7177,
-        "comments": 575
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "simple",
-        "docs_quality": "excellent",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "AI Agent",
-          "代码生成"
-        ],
-        "maturity": "stable"
-      },
-      "freshness": {
-        "publish_date": "2026-09-26T08:23:34"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "metadata": {
-        "stars": 7177,
-        "forks": 575,
-        "open_issues": 2,
-        "language": "HTML",
-        "license": "mit",
-        "topics": [
-          "agent-skills",
-          "branding",
-          "claude",
-          "claude-skills",
-          "codex",
-          "gemini-cli",
-          "logo-design",
-          "svg"
-        ],
-        "created_at": "2026-09-26T08:23:34Z",
-        "pushed_at": "2026-11-13T16:32:36Z"
-      },
-      "collected_on": "2026-10-29",
-      "filtered": false,
-      "total_score": 68.75,
-      "detail_scores": {
-        "popularity": 100,
-        "usability": 78.0,
-        "practicality": 61.0,
-        "freshness": 20
-      },
-      "title_zh": "Logo Design Skill：给 Claude 等智能体装上标志设计技能",
-      "summary_zh": "面向 Claude、Gemini CLI、Codex CLI、Cursor、GitHub Copilot 等支持 Agent Skills 的智能体的标志设计技能包，含设计原则、流程、SVG 工艺、测试工具与 1400+ logo 参考库，MIT 协议，7177 Star。",
-      "selected_on": "2026-11-19"
-    },
-    {
-      "name": "deepseek-ai/DeepEP-Ascend",
-      "type": "tool",
-      "platform": "GitHub",
-      "url": "https://github.com/deepseek-ai/DeepEP-Ascend",
-      "summary": "A 高性能 communication 库 for 机器学习 训练 and 推理 on Huawei Ascend NPUs. (语言: C++)",
-      "popularity": {
-        "views": 297,
-        "likes": 297,
-        "comments": 68
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "simple",
-        "docs_quality": "medium",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "模型训练",
-          "推理部署"
-        ],
-        "maturity": "medium"
-      },
-      "freshness": {
-        "publish_date": "2026-09-30T00:44:59"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "metadata": {
-        "stars": 297,
-        "forks": 68,
-        "open_issues": 23,
-        "language": "C++",
-        "license": "",
-        "topics": [],
-        "created_at": "2026-09-30T00:44:59Z",
-        "pushed_at": "2026-11-03T01:45:19Z"
-      },
-      "collected_on": "2026-10-29",
-      "filtered": false,
-      "total_score": 64.25,
-      "detail_scores": {
-        "popularity": 100,
-        "usability": 69.0,
-        "practicality": 52.0,
-        "freshness": 20
-      },
-      "title_zh": "DeepEP-Ascend：昇腾 NPU 上的 MoE 专家并行通信库",
-      "summary_zh": "深度求索开源的华为昇腾 NPU 高性能训练与推理通信库，提供 MoE dispatch/combine 的 EP all-to-all、FP8 dispatch、流水线并行与 CP/DP Bucket 集合通信，公开 buffer API 与 NVIDIA 版 DeepEP 对齐。",
-      "selected_on": "2026-11-19"
-    },
-    {
-      "name": "beckettharriman/openfill",
-      "type": "tool",
-      "platform": "GitHub",
-      "url": "https://github.com/beckettharriman/openfill",
-      "summary": "Generative Fill, Remove object, Generative Expand and Text to Image for PhotoCraft and GIMP 3. Free, local, on your own GPU through ComfyUI. (语言: Python) [标签: comfyui, flux, generative-ai, generati...",
-      "popularity": {
-        "views": 301,
-        "likes": 301,
-        "comments": 17
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "medium",
-        "docs_quality": "medium",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "图像生成"
-        ],
-        "maturity": "medium"
-      },
-      "freshness": {
-        "publish_date": "2026-10-14T20:51:20"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "metadata": {
-        "stars": 301,
-        "forks": 17,
-        "open_issues": 9,
-        "language": "Python",
-        "license": "apache-2.0",
-        "topics": [
-          "comfyui",
-          "flux",
-          "generative-ai",
-          "generative-fill",
-          "gimp",
-          "gimp-3",
-          "gimp-plugin",
-          "gimp3",
-          "image-editing",
-          "inpainting",
-          "lama",
-          "local-ai",
-          "object-removal",
-          "outpainting",
-          "photo-editing",
-          "photoshop-alternative",
-          "python",
-          "sdxl",
-          "stable-diffusion"
-        ],
-        "created_at": "2026-10-14T20:51:20Z",
-        "pushed_at": "2026-11-08T17:38:24Z"
-      },
-      "collected_on": "2026-10-29",
-      "filtered": false,
-      "total_score": 61.5,
-      "detail_scores": {
-        "popularity": 100,
-        "usability": 60.0,
-        "practicality": 50.0,
-        "freshness": 20
-      },
-      "title_zh": "OpenFill：为 GIMP 3 与 PhotoCraft 加上本地生成式填充",
-      "summary_zh": "通过 ComfyUI 在自己的 GPU 上完成生成式填充、移除物体、画面扩展与文生图，给 GIMP 3.2 和 PhotoCraft 0.12-0.20 提供可替代 Photoshop 的本地方案，Apache-2.0，目前 Beta 阶段。",
-      "selected_on": "2026-11-19"
-    },
-    {
       "name": "andrew-morris/neuronaut",
       "type": "tool",
       "platform": "GitHub",
@@ -3512,6 +3170,356 @@
       "selected_on": "2026-12-10",
       "title_zh": "Z-Image-Turbo 4GB 显存运行方案（Pascal 笔记本实测）",
       "summary_zh": "非官方实测方案：在 4GB GTX 1050 Ti、16GB RAM 的 Windows 笔记本上，用 stable-diffusion.cpp 加 cuDNN VAE 以 Q8_0 全质量运行 Z-Image-Turbo，并逐项记录速度与画质数据。仓库：https://github.com/alexturkey/z-image-turbo-pascal-4gb。"
+    },
+    {
+      "name": "ZSeven-W/craft-flow",
+      "type": "tool",
+      "platform": "GitHub",
+      "url": "https://github.com/ZSeven-W/craft-flow",
+      "summary": "AI-native creative studio for Google Antigravity. Use your Google Flow credits to generate images and videos without an API key or Chrome extension. Edit layers, SVG text and timelines locally. Lyr...",
+      "popularity": {
+        "views": 361,
+        "likes": 361,
+        "comments": 27
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "simple",
+        "docs_quality": "excellent",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "图像生成",
+          "视频生成"
+        ],
+        "maturity": "medium"
+      },
+      "freshness": {
+        "publish_date": "2026-12-14T08:46:08"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "metadata": {
+        "stars": 361,
+        "forks": 27,
+        "open_issues": 5,
+        "language": "JavaScript",
+        "license": "other",
+        "topics": [
+          "ai-native",
+          "ai-video",
+          "antigravity",
+          "creative-studio",
+          "flow-music",
+          "gemini",
+          "google-antigravity",
+          "google-flow",
+          "image-generation",
+          "lyria-4",
+          "mcp",
+          "mcp-app",
+          "mcp-server",
+          "music-generation",
+          "open-source",
+          "svg-editor",
+          "video-editing",
+          "video-generation"
+        ],
+        "created_at": "2026-12-14T08:46:08Z",
+        "pushed_at": "2026-12-17T13:17:23Z"
+      },
+      "filtered": false,
+      "total_score": 78.5,
+      "detail_scores": {
+        "popularity": 100,
+        "usability": 78.0,
+        "practicality": 52.0,
+        "freshness": 80
+      },
+      "title_zh": "craft-flow：面向 Google Antigravity 的 AI 原生创意工作台",
+      "summary_zh": "基于 Google Flow 额度直接生成图像与视频，无需 API Key 或 Chrome 扩展；可在本地编辑图层、SVG 文本与时间轴，并集成 Lyria 音乐生成与 MCP 服务。适合用 Antigravity 做多模态内容创作的开发者，注意其依赖 Google Flow 额度与第三方服务条款。",
+      "selected_on": "2026-12-18"
+    },
+    {
+      "name": "OneBoxCream/DyLoMo-DiT",
+      "type": "tool",
+      "platform": "GitHub",
+      "url": "https://github.com/OneBoxCream/DyLoMo-DiT",
+      "summary": "Official implementation of DyLoMo-DiT: Dynamic Looped Mixture-of-Experts 扩散 Transformers (语言: Python) [标签: diffusion-models, diffusion-transformer, generative-models, image-generation, imagenet]",
+      "popularity": {
+        "views": 346,
+        "likes": 346,
+        "comments": 33
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "medium",
+        "docs_quality": "excellent",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "图像生成"
+        ],
+        "maturity": "medium"
+      },
+      "freshness": {
+        "publish_date": "2026-11-18T10:46:50"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "metadata": {
+        "stars": 346,
+        "forks": 33,
+        "open_issues": 5,
+        "language": "Python",
+        "license": "apache-2.0",
+        "topics": [
+          "diffusion-models",
+          "diffusion-transformer",
+          "generative-models",
+          "image-generation",
+          "imagenet",
+          "mixture-of-experts",
+          "pytorch",
+          "text-to-image"
+        ],
+        "created_at": "2026-11-18T10:46:50Z",
+        "pushed_at": "2026-11-29T02:42:57Z"
+      },
+      "filtered": false,
+      "total_score": 71.75,
+      "detail_scores": {
+        "popularity": 100,
+        "usability": 69.0,
+        "practicality": 50.0,
+        "freshness": 60
+      },
+      "title_zh": "DyLoMo-DiT：动态循环混合专家扩散 Transformer 官方实现",
+      "summary_zh": "论文 DyLoMo-DiT 的官方 PyTorch 实现，将动态循环机制与混合专家（MoE）结构引入扩散 Transformer，面向图像生成与 ImageNet 任务，Apache-2.0 许可。适合研究生成模型架构与文生图的开发者复现实验，需要一定深度学习基础。",
+      "selected_on": "2026-12-18"
+    },
+    {
+      "name": "Linus-Ma/CryptoPerpML",
+      "type": "tool",
+      "platform": "GitHub",
+      "url": "https://github.com/Linus-Ma/CryptoPerpML",
+      "summary": "深度学习 CTA system for cryptocurrency perpetual futures. Quantitative 研究 and systematic 交易 with PyTorch, walk-forward validation, event-driven 回测ing, 投资组合 risk controls and 自主 cloud paper 交易. Includes...",
+      "popularity": {
+        "views": 265,
+        "likes": 265,
+        "comments": 5
+      },
+      "usability": {
+        "difficulty": "hard",
+        "deployment": "medium",
+        "docs_quality": "excellent",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "数据处理"
+        ],
+        "maturity": "medium"
+      },
+      "freshness": {
+        "publish_date": "2026-12-14T04:07:05"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "metadata": {
+        "stars": 265,
+        "forks": 5,
+        "open_issues": 0,
+        "language": "Python",
+        "license": "",
+        "topics": [
+          "algorithmic-trading",
+          "backtesting",
+          "crypto-trading",
+          "cta",
+          "data-engineering",
+          "deep-learning",
+          "machine-learning",
+          "paper-trading",
+          "perpetual-futures",
+          "portfolio-management",
+          "pytorch",
+          "quantitative-finance",
+          "quantitative-research",
+          "risk-management",
+          "systematic-trading"
+        ],
+        "created_at": "2026-12-14T04:07:05Z",
+        "pushed_at": "2026-12-14T04:07:15Z"
+      },
+      "filtered": false,
+      "total_score": 71.75,
+      "detail_scores": {
+        "popularity": 100,
+        "usability": 53.0,
+        "practicality": 50.0,
+        "freshness": 80
+      },
+      "title_zh": "CryptoPerpML：基于 PyTorch 的加密货币永续合约深度学习 CTA 系统",
+      "summary_zh": "面向加密货币永续合约的深度学习 CTA 框架，涵盖量化研究、PyTorch 模型、walk-forward 验证、事件驱动回测、投资组合风控与云端模拟交易。适合量化研究者搭建系统化交易流水线；项目未标注许可证，策略仅供研究，实盘风险自负。",
+      "selected_on": "2026-12-18"
+    },
+    {
+      "name": "CristianHilerio25/spam-mail-detector-ml",
+      "type": "tool",
+      "platform": "GitHub",
+      "url": "https://github.com/CristianHilerio25/spam-mail-detector-ml",
+      "summary": "机器学习 Spam Mail 检测 Engine for Desktop 部署 (语言: HTML) [标签: accuracy-score, algorithm, artificial-intelligence-algorithms, artificial-intelligence-models, artificial-intelligence-projects]",
+      "popularity": {
+        "views": 164,
+        "likes": 164,
+        "comments": 1
+      },
+      "usability": {
+        "difficulty": "hard",
+        "deployment": "medium",
+        "docs_quality": "excellent",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "自然语言处理"
+        ],
+        "maturity": "medium"
+      },
+      "freshness": {
+        "publish_date": "2026-11-26T23:58:05"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "metadata": {
+        "stars": 164,
+        "forks": 1,
+        "open_issues": 0,
+        "language": "HTML",
+        "license": "mit",
+        "topics": [
+          "accuracy-score",
+          "algorithm",
+          "artificial-intelligence-algorithms",
+          "artificial-intelligence-models",
+          "artificial-intelligence-projects",
+          "bash-script",
+          "detectany-kind",
+          "logistic-regression",
+          "nlp-machine-learning",
+          "numpy",
+          "spam",
+          "spam-classification",
+          "spam-detection",
+          "spam-filtering",
+          "spam-mail",
+          "spam-mail-classifier",
+          "spam-protection",
+          "tensorflow",
+          "tensorflow2",
+          "tfidf-vectorizer"
+        ],
+        "created_at": "2026-11-26T23:58:05Z",
+        "pushed_at": "2026-12-17T22:41:56Z"
+      },
+      "filtered": false,
+      "total_score": 67.75,
+      "detail_scores": {
+        "popularity": 100,
+        "usability": 53.0,
+        "practicality": 50.0,
+        "freshness": 60
+      },
+      "title_zh": "spam-mail-detector-ml：可桌面部署的机器学习垃圾邮件检测器",
+      "summary_zh": "使用 TF-IDF 与逻辑回归/TensorFlow 构建的垃圾邮件分类引擎，支持本地桌面部署并附准确率评估，MIT 许可。适合 NLP 初学者学习文本分类与模型落地流程；仓库主语言标注为 HTML，工程化程度有限，生产使用需自行验证。",
+      "collected_on": "2026-12-09",
+      "selected_on": "2026-12-18"
+    },
+    {
+      "name": "OpenMOSS/MOSS-Image",
+      "type": "tool",
+      "platform": "GitHub",
+      "url": "https://github.com/OpenMOSS/MOSS-Image",
+      "summary": "Official repository for MOSS-Image, a 5B-parameter base DiT 模型 with high-quality text rendering, layout 生成, and efficient 微调. (语言: Python) [标签: controllable-generation, foundation-models, image-gen...",
+      "popularity": {
+        "views": 3312,
+        "likes": 3312,
+        "comments": 194
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "medium",
+        "docs_quality": "excellent",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "图像生成",
+          "模型微调"
+        ],
+        "maturity": "stable"
+      },
+      "freshness": {
+        "publish_date": "2026-10-16T01:18:13"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "metadata": {
+        "stars": 3312,
+        "forks": 194,
+        "open_issues": 41,
+        "language": "Python",
+        "license": "apache-2.0",
+        "topics": [
+          "controllable-generation",
+          "foundation-models",
+          "image-generation",
+          "text-rendering",
+          "text-to-image"
+        ],
+        "created_at": "2026-10-16T01:18:13Z",
+        "pushed_at": "2026-12-01T14:47:07Z"
+      },
+      "filtered": false,
+      "total_score": 66.5,
+      "detail_scores": {
+        "popularity": 100,
+        "usability": 69.0,
+        "practicality": 61.0,
+        "freshness": 20
+      },
+      "title_zh": "MOSS-Image：南开开源 5B 参数文字渲染专用 DiT 图像生成模型",
+      "summary_zh": "OpenMOSS 官方仓库，开源 5B 参数基础 DiT 模型，主打高质量文字渲染、布局生成与高效微调，Apache-2.0 许可。适合需要中文/多语言文字出图与可控生成的开发者，可作为文生图基座进行二次微调，推理需较高显存。",
+      "collected_on": "2026-10-29",
+      "selected_on": "2026-12-18"
     }
   ],
   "pending_items": [
@@ -3965,79 +3973,6 @@
       }
     },
     {
-      "name": "CristianHilerio25/spam-mail-detector-ml",
-      "type": "tool",
-      "platform": "GitHub",
-      "url": "https://github.com/CristianHilerio25/spam-mail-detector-ml",
-      "summary": "机器学习 Spam Mail 检测 Engine for Desktop 部署 (语言: HTML) [标签: accuracy-score, algorithm, artificial-intelligence-algorithms, artificial-intelligence-models, artificial-intelligence-projects]",
-      "popularity": {
-        "views": 164,
-        "likes": 164,
-        "comments": 1
-      },
-      "usability": {
-        "difficulty": "hard",
-        "deployment": "medium",
-        "docs_quality": "excellent",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "自然语言处理"
-        ],
-        "maturity": "medium"
-      },
-      "freshness": {
-        "publish_date": "2026-11-26T23:58:05"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "metadata": {
-        "stars": 164,
-        "forks": 1,
-        "open_issues": 0,
-        "language": "HTML",
-        "license": "mit",
-        "topics": [
-          "accuracy-score",
-          "algorithm",
-          "artificial-intelligence-algorithms",
-          "artificial-intelligence-models",
-          "artificial-intelligence-projects",
-          "bash-script",
-          "detectany-kind",
-          "logistic-regression",
-          "nlp-machine-learning",
-          "numpy",
-          "spam",
-          "spam-classification",
-          "spam-detection",
-          "spam-filtering",
-          "spam-mail",
-          "spam-mail-classifier",
-          "spam-protection",
-          "tensorflow",
-          "tensorflow2",
-          "tfidf-vectorizer"
-        ],
-        "created_at": "2026-11-26T23:58:05Z",
-        "pushed_at": "2026-12-08T16:18:07Z"
-      },
-      "filtered": false,
-      "total_score": 67.75,
-      "detail_scores": {
-        "popularity": 100,
-        "usability": 53.0,
-        "practicality": 50.0,
-        "freshness": 60
-      }
-    },
-    {
       "name": "irraz/vulnerator-ai",
       "type": "tool",
       "platform": "GitHub",
@@ -4270,6 +4205,342 @@
         "popularity": 83.58000000000001,
         "usability": 69.0,
         "practicality": 50.0,
+        "freshness": 20
+      }
+    },
+    {
+      "name": "vercel-labs/ui",
+      "type": "tool",
+      "platform": "GitHub",
+      "url": "https://github.com/vercel-labs/ui",
+      "summary": "A 库 of behaviors for 智能体s to build and drive the next 生成 of user interfaces. (语言: TypeScript) [标签: accessibility, agent, agents, ai, angular]",
+      "popularity": {
+        "views": 9114,
+        "likes": 9114,
+        "comments": 341
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "simple",
+        "docs_quality": "medium",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "AI Agent"
+        ],
+        "maturity": "stable"
+      },
+      "freshness": {
+        "publish_date": "2026-10-26T17:39:27"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "metadata": {
+        "stars": 9114,
+        "forks": 341,
+        "open_issues": 218,
+        "language": "TypeScript",
+        "license": "apache-2.0",
+        "topics": [
+          "accessibility",
+          "agent",
+          "agents",
+          "ai",
+          "angular",
+          "aria",
+          "behaviors",
+          "component",
+          "component-library",
+          "headless",
+          "mcp",
+          "react",
+          "solid",
+          "svelte",
+          "vue",
+          "web-components",
+          "webmcp"
+        ],
+        "created_at": "2026-10-26T17:39:27Z",
+        "pushed_at": "2026-12-17T20:54:06Z"
+      },
+      "filtered": false,
+      "total_score": 66.0,
+      "detail_scores": {
+        "popularity": 100,
+        "usability": 69.0,
+        "practicality": 59.0,
+        "freshness": 20
+      },
+      "collected_on": "2026-11-16"
+    },
+    {
+      "name": "farhanshn/spam",
+      "type": "tool",
+      "platform": "GitHub",
+      "url": "https://github.com/farhanshn/spam",
+      "summary": "An 端到端 机器学习 project for email spam 检测 using the Spambase 数据集. Includes exploratory data 分析, data pre处理, feature engineering, and 分类 模型 development using Logistic Regression and Random Forest. Focus...",
+      "popularity": {
+        "views": 116,
+        "likes": 116,
+        "comments": 1
+      },
+      "usability": {
+        "difficulty": "hard",
+        "deployment": "medium",
+        "docs_quality": "medium",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "模型训练",
+          "数据处理"
+        ],
+        "maturity": "medium"
+      },
+      "freshness": {
+        "publish_date": "2026-11-18T13:22:00"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "metadata": {
+        "stars": 116,
+        "forks": 1,
+        "open_issues": 0,
+        "language": "Jupyter Notebook",
+        "license": "mit",
+        "topics": [
+          "deep-learning",
+          "exploitation",
+          "jupyter-notebook",
+          "jupyter-notebooks",
+          "jupyterlab",
+          "logistic-regression",
+          "machine-learning",
+          "modeltraining",
+          "numpy",
+          "pandas",
+          "preprocessing",
+          "python",
+          "random-forest",
+          "scikit-learn",
+          "scikit-learn-python",
+          "spam",
+          "spam-classification",
+          "spam-detection"
+        ],
+        "created_at": "2026-11-18T13:22:00Z",
+        "pushed_at": "2026-12-10T22:37:57Z"
+      },
+      "filtered": false,
+      "total_score": 66.0,
+      "detail_scores": {
+        "popularity": 100,
+        "usability": 44.0,
+        "practicality": 52.0,
+        "freshness": 60
+      }
+    },
+    {
+      "name": "SeismicNG/IonFramework",
+      "type": "tool",
+      "platform": "GitHub",
+      "url": "https://github.com/SeismicNG/IonFramework",
+      "summary": "Ion框架: An event-driven, stream-处理 平台 utilizing machine-learning to serve as a 实时 data orchestrator and gateway. (语言: JavaScript)",
+      "popularity": {
+        "views": 114,
+        "likes": 114,
+        "comments": 0
+      },
+      "usability": {
+        "difficulty": "hard",
+        "deployment": "medium",
+        "docs_quality": "medium",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "数据处理"
+        ],
+        "maturity": "medium"
+      },
+      "freshness": {
+        "publish_date": "2026-12-06T06:28:44"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "metadata": {
+        "stars": 114,
+        "forks": 0,
+        "open_issues": 0,
+        "language": "JavaScript",
+        "license": "mit",
+        "topics": [],
+        "created_at": "2026-12-06T06:28:44Z",
+        "pushed_at": "2026-12-06T06:48:12Z"
+      },
+      "filtered": false,
+      "total_score": 65.5,
+      "detail_scores": {
+        "popularity": 100,
+        "usability": 44.0,
+        "practicality": 50.0,
+        "freshness": 60
+      }
+    },
+    {
+      "name": "onehumanbeing/esp32-iphone-agent",
+      "type": "tool",
+      "platform": "GitHub",
+      "url": "https://github.com/onehumanbeing/esp32-iphone-agent",
+      "summary": "Manina AI: let an AI 模型 use a real iPhone with a $7 ESP32: AirPlay eyes, USB HID hands, any OpenAI-compatible vision 模型. No Mac, no developer account, no jailbreak. (语言: Swift) [标签: ai-agent, airpl...",
+      "popularity": {
+        "views": 6232,
+        "likes": 6232,
+        "comments": 855
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "medium",
+        "docs_quality": "medium",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "AI Agent",
+          "图像理解",
+          "代码生成"
+        ],
+        "maturity": "stable"
+      },
+      "freshness": {
+        "publish_date": "2026-10-11T19:10:25"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "metadata": {
+        "stars": 6232,
+        "forks": 855,
+        "open_issues": 33,
+        "language": "Swift",
+        "license": "mit",
+        "topics": [
+          "ai-agent",
+          "airplay",
+          "claude-code",
+          "computer-use",
+          "esp32",
+          "esp32-s3",
+          "ios",
+          "ios-automation",
+          "iphone",
+          "iphone-automation",
+          "llm",
+          "manina-ai",
+          "mcp",
+          "mcp-server",
+          "mobile-agent",
+          "phone-agent",
+          "screen-mirroring",
+          "seeed-xiao",
+          "usb-hid",
+          "xiao-esp32s3"
+        ],
+        "created_at": "2026-10-11T19:10:25Z",
+        "pushed_at": "2026-12-17T06:34:56Z"
+      },
+      "filtered": false,
+      "total_score": 64.75,
+      "detail_scores": {
+        "popularity": 100,
+        "usability": 60.0,
+        "practicality": 63.0,
+        "freshness": 20
+      },
+      "collected_on": "2026-10-29"
+    },
+    {
+      "name": "Luxvanyu/prompt-craft",
+      "type": "tool",
+      "platform": "GitHub",
+      "url": "https://github.com/Luxvanyu/prompt-craft",
+      "summary": "把「想画的东西」变成能出图的提示词：先定七维、再测参考图、写完过十四道关、出图量差值。反推一张参考图默认出 Layout（位置能写成数字，附 16px 框对齐与叠框核验），多格页与角色卡走 MOSS 分格页引擎，4:1 超长群像走双层嵌套（G103–G106）。含切块看图、二十问盲读、反推前测三件工具。规则来自 174 张出图实验 + 10958 条真实提示词，编号到 G106。MOSS /...",
+      "popularity": {
+        "views": 234,
+        "likes": 234,
+        "comments": 3
+      },
+      "usability": {
+        "difficulty": "hard",
+        "deployment": "medium",
+        "docs_quality": "medium",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "AI Agent",
+          "图像生成"
+        ],
+        "maturity": "medium"
+      },
+      "freshness": {
+        "publish_date": "2026-11-10T16:17:44"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "metadata": {
+        "stars": 234,
+        "forks": 3,
+        "open_issues": 1,
+        "language": "Python",
+        "license": "mit",
+        "topics": [
+          "agent-skill",
+          "ai-art",
+          "anima",
+          "claude-skill",
+          "danbooru-tags",
+          "image-prompt",
+          "krea",
+          "moss",
+          "novelai",
+          "prompt-engineering",
+          "text-to-image"
+        ],
+        "created_at": "2026-11-10T16:17:44Z",
+        "pushed_at": "2026-12-02T05:17:27Z"
+      },
+      "filtered": false,
+      "total_score": 58.0,
+      "detail_scores": {
+        "popularity": 100,
+        "usability": 44.0,
+        "practicality": 52.0,
         "freshness": 20
       }
     }
