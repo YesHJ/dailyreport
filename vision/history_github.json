@@ -1,340 +1,6 @@
 {
   "selected_items": [
     {
-      "name": "Tencent/WePocketModel",
-      "type": "tool",
-      "platform": "GitHub",
-      "url": "https://github.com/Tencent/WePocketModel",
-      "summary": "A compact, unified 多模态 模型 family with a single shared vision–language backbone, built for on-device and in-app intelligence. (语言: Python) [标签: embedding-models, generation-models, jevs-models, mult...",
-      "popularity": {
-        "views": 82,
-        "likes": 82,
-        "comments": 1
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "medium",
-        "docs_quality": "excellent",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "视觉语言模型",
-          "多模态"
-        ],
-        "maturity": "medium"
-      },
-      "freshness": {
-        "publish_date": "2026-11-16T11:50:51"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "metadata": {
-        "stars": 82,
-        "forks": 1,
-        "open_issues": 0,
-        "language": "Python",
-        "license": "other",
-        "topics": [
-          "embedding-models",
-          "generation-models",
-          "jevs-models",
-          "multimodal-models",
-          "unified-model",
-          "vision-language-model"
-        ],
-        "created_at": "2026-11-16T11:50:51Z",
-        "pushed_at": "2026-11-23T11:12:06Z"
-      },
-      "collected_on": "2026-11-24",
-      "filtered": false,
-      "total_score": 72.6,
-      "detail_scores": {
-        "popularity": 87.82000000000002,
-        "usability": 69.0,
-        "practicality": 52.0,
-        "freshness": 80
-      },
-      "title_zh": "腾讯 WePocketModel：一套视觉-语言主干同时做检索、生成与决策的端侧统一多模态模型（2B/4B）",
-      "summary_zh": "腾讯开源 WePM 1.0（Apache 2.0，2B 与 4B 两档），核心是一个共享的视觉-语言主干同时支撑三类能力：L2 归一化的多模态向量（图像检索、文本检索、候选排序）、生成能力（OCR、图像描述、视觉问答、摘要与助手回复）以及决策输出（选项选择、序数打分、二元判断）。4B 主干在 BF16 下权重约 8GB，目标是替代端侧同时驻留的多个专用模型；训练侧用 MGVB 多粒度视觉预算、监督形式对齐与损失尺度协调来化解异构任务冲突。已放出技术报告 arxiv 2611.27365、Hugging Face 权重（Transformers 与 GGUF 两种格式）与推理快速开始，适合手机/PC 离线多模态检索与理解的端侧部署。",
-      "selected_on": "2026-11-24"
-    },
-    {
-      "name": "groundingpi/GroundingPI",
-      "type": "tool",
-      "platform": "GitHub",
-      "url": "https://github.com/groundingpi/GroundingPI",
-      "summary": "A 4B grounding 基础模型 for physical intelligence. Unifies 检测, referring, pointing, OCR, GUI, and layout grounding, achieving SOTA overall across 34 基准测试s and improving robot generalization and data ef...",
-      "popularity": {
-        "views": 443,
-        "likes": 443,
-        "comments": 14
-      },
-      "usability": {
-        "difficulty": "easy",
-        "deployment": "medium",
-        "docs_quality": "excellent",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "目标检测",
-          "文字识别",
-          "视觉-语言-动作"
-        ],
-        "maturity": "medium"
-      },
-      "freshness": {
-        "publish_date": "2026-09-30T08:15:37"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "metadata": {
-        "stars": 443,
-        "forks": 14,
-        "open_issues": 4,
-        "language": "Python",
-        "license": "apache-2.0",
-        "topics": [
-          "embodied-ai",
-          "gui-grounding",
-          "object-detection",
-          "ocr",
-          "physical-intelligence",
-          "pointing",
-          "robot-learning",
-          "vision-language-model",
-          "visual-grounding",
-          "vla"
-        ],
-        "created_at": "2026-09-30T08:15:37Z",
-        "pushed_at": "2026-10-31T13:19:48Z"
-      },
-      "collected_on": "2026-10-29",
-      "filtered": false,
-      "total_score": 67.75,
-      "detail_scores": {
-        "popularity": 100,
-        "usability": 81.0,
-        "practicality": 54.0,
-        "freshness": 20
-      },
-      "title_zh": "GroundingPI：4B 视觉定位基础模型，统一检测/指代定位/指点/OCR/GUI/版面，34 项基准综合 SOTA",
-      "summary_zh": "GroundingPI 是面向物理智能（physical intelligence）的 4B 视觉定位基础模型，把点、框、掩码等统一为视觉基元（visual primitives），在一个模型内覆盖目标检测、referring 表达式定位、指点、OCR、GUI 元素定位与版面分析，官方口径是在 34 个基准上综合取得 SOTA，并在受控评测中提升机器人任务泛化能力与数据效率。项目提供 arxiv 2609.39601、HuggingFace 与 ModelScope 权重及项目页 groundingpi.github.io，可直接用于机器人抓取前的目标定位、屏幕/文档理解等视觉落地场景。",
-      "selected_on": "2026-11-24"
-    },
-    {
-      "name": "viniciusscience/fishid-studio",
-      "type": "tool",
-      "platform": "GitHub",
-      "url": "https://github.com/viniciusscience/fishid-studio",
-      "summary": "Open-source 计算机视觉 & 深度学习 平台 for Marine Fish Identification, Fisheries Electronic 监控 (EM), 视频 跟踪 (ByteTrack + SAM 2) & Biometry | Visão Computacional e Monitoramento Pesqueiro (语言: Python) [标签: byte...",
-      "popularity": {
-        "views": 21,
-        "likes": 21,
-        "comments": 6
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "simple",
-        "docs_quality": "excellent",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "图像分割",
-          "目标跟踪",
-          "视频理解"
-        ],
-        "maturity": "medium"
-      },
-      "freshness": {
-        "publish_date": "2026-11-22T19:41:30"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "metadata": {
-        "stars": 21,
-        "forks": 6,
-        "open_issues": 31,
-        "language": "Python",
-        "license": "mit",
-        "topics": [
-          "bytetrack",
-          "computer-vision",
-          "conservation-tech",
-          "convnext",
-          "deep-learning",
-          "electronic-monitoring",
-          "explainable-ai",
-          "fastapi",
-          "fish-identification",
-          "fisheries",
-          "grad-cam",
-          "image-segmentation",
-          "machine-learning",
-          "marine-biology",
-          "object-tracking",
-          "open-science",
-          "python",
-          "sam2",
-          "sdg14",
-          "streamlit"
-        ],
-        "created_at": "2026-11-22T19:41:30Z",
-        "pushed_at": "2026-11-24T21:53:35Z"
-      },
-      "collected_on": "2026-11-25",
-      "filtered": false,
-      "total_score": 64.36,
-      "detail_scores": {
-        "popularity": 51.21000000000001,
-        "usability": 78.0,
-        "practicality": 54.0,
-        "freshness": 80
-      },
-      "title_zh": "FishID Studio：面向海洋鱼类识别与渔业电子监控的开源计算机视觉平台",
-      "summary_zh": "UNIVALI 与 LEMA 应用海洋研究实验室硕士课题开源项目（MIT 协议）。用 ConvNeXt-Tiny 对 10 种大型洄游鱼类（金枪鱼、旗鱼、剑鱼、鲯鳅等）做实时物种分类，输出俗名、学名、分类群与 Top-3 概率；用 Grad-CAM 提供可解释性，用 YOLO-World + SAM 2 做自动分割、ByteTrack 做视频跟踪，输入支持照片、手机摄像头和视频，面向渔业电子监控（EM）与生物测量。后端 FastAPI，前端 Streamlit + PixiJS v8 WebGL 动画水族界面，配 GitHub Actions CI 与 Zenodo DOI，仓库约 11.7 MB、31 个 open issue，11-22 创建、11-24 仍在更新。",
-      "selected_on": "2026-11-25"
-    },
-    {
-      "name": "Nitidio/nitid",
-      "type": "tool",
-      "platform": "GitHub",
-      "url": "https://github.com/Nitidio/nitid",
-      "summary": "Nitid 目标检测 that's actually 开源. One 库. DETR made simple. (语言: Python) [标签: computer-vision, detr, edge-ai, instance-segmentation, object-detection]",
-      "popularity": {
-        "views": 16,
-        "likes": 16,
-        "comments": 1
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "simple",
-        "docs_quality": "excellent",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "目标检测",
-          "图像分割"
-        ],
-        "maturity": "medium"
-      },
-      "freshness": {
-        "publish_date": "2026-11-06T15:55:23"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "metadata": {
-        "stars": 16,
-        "forks": 1,
-        "open_issues": 8,
-        "language": "Python",
-        "license": "apache-2.0",
-        "topics": [
-          "computer-vision",
-          "detr",
-          "edge-ai",
-          "instance-segmentation",
-          "object-detection",
-          "openvino",
-          "pytorch",
-          "semantic-segmentation"
-        ],
-        "created_at": "2026-11-06T15:55:23Z",
-        "pushed_at": "2026-11-24T17:24:24Z"
-      },
-      "collected_on": "2026-11-25",
-      "filtered": false,
-      "total_score": 50.85,
-      "detail_scores": {
-        "popularity": 21.16,
-        "usability": 78.0,
-        "practicality": 52.0,
-        "freshness": 60
-      },
-      "title_zh": "nitid：真正开源的 DETR 目标检测库，边缘优先、Apache 2.0 权重可商用",
-      "summary_zh": "一个库覆盖目标检测、实例分割、语义分割三类任务，统一完成训练、验证、导出与推理。代码与官方预训练权重全部 Apache 2.0，可直接闭源商用，README 明确打出「No AGPL, no surprises」。模型为边缘场景设计，跑在摄像头旁边的硬件而非只依赖数据中心 GPU/NPU；每个 checkpoint 自包含配置与类别名，单文件即可复现校验；直接读取 COCO 与 YOLO 目录布局、免去格式转换并容忍真实数据集的不一致；同一 checkpoint 可导出 OpenVINO、ONNX、TorchScript、TensorRT。提供 GitHub Pages 文档站、Colab 推理笔记本，要求 Python 3.10+。",
-      "selected_on": "2026-11-25"
-    },
-    {
-      "name": "avbiswas/computer_vision_recipes",
-      "type": "tool",
-      "platform": "GitHub",
-      "url": "https://github.com/avbiswas/computer_vision_recipes",
-      "summary": "avbiswas/computer_vision_recipes - GitHub 热门视觉/深度学习仓库 (语言: Python)",
-      "popularity": {
-        "views": 17,
-        "likes": 17,
-        "comments": 4
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "medium",
-        "docs_quality": "medium",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "机器视觉应用"
-        ],
-        "maturity": "medium"
-      },
-      "freshness": {
-        "publish_date": "2026-11-15T02:45:57"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "metadata": {
-        "stars": 17,
-        "forks": 4,
-        "open_issues": 0,
-        "language": "Python",
-        "license": "",
-        "topics": [],
-        "created_at": "2026-11-15T02:45:57Z",
-        "pushed_at": "2026-11-21T22:08:33Z"
-      },
-      "collected_on": "2026-11-25",
-      "filtered": false,
-      "total_score": 50.65,
-      "detail_scores": {
-        "popularity": 37.17,
-        "usability": 60.0,
-        "practicality": 50.0,
-        "freshness": 60
-      },
-      "title_zh": "Computer Vision Recipes：CLIP、YOLO+VLM、跟踪与世界模型四个 CV 实战配方",
-      "summary_zh": "配套 YouTube 频道 Neural Breakdown with AVB 的教程仓库，四个各自独立、自带代码与说明的工程目录：meme_search 用在无文字表情包上微调的 CLIP，把「描述一个情境」直接映射成模板并预填文本框；pdf_parser 用微调 YOLO 检测页面版面区域，再交给小 VLM 把每个区域转成结构化 markdown/JSON；tennis 用蒸馏后的小模型从赛事转播视频跟踪球、球员与场地线；world_model/lightroom 用 VQ-VAE tokenizer加 Genie 式 Transformer，按你的动作预测下一帧，得到一个可玩的 2D 房间「梦境」。适合个人开发者学习CLIP 检索、版面检测 + VLM 文档解析、视频跟踪与轻量世界模型落地；主仓库未标注开源协议，作者同时引导通过 Patreon 获取全部代码与讲义。",
-      "selected_on": "2026-11-25"
-    },
-    {
       "name": "francisco-cst-oliveira/citrus-inspection-vision",
       "type": "tool",
       "platform": "GitHub",
@@ -2797,6 +2463,343 @@
       "selected_on": "2026-12-18",
       "title_zh": "Deixis：可指向、框选与拖拽的小型多语言视觉语言模型",
       "summary_zh": "面向屏幕操作的小尺寸多语言 VLM，支持指向、框选、拖拽与拒绝操作，配套开放权重、数据生成代码和 DeixisBench 评测工具。"
+    },
+    {
+      "name": "Solenvo/sparrow",
+      "type": "tool",
+      "platform": "GitHub",
+      "url": "https://github.com/Solenvo/sparrow",
+      "summary": "实时 目标检测 and 实例分割 in just 2.72M parameters. Apache 2.0 code and weights (语言: Python) [标签: computer-vision, edge-ai, instance-segmentation, multi-object-tracking, object-detection]",
+      "collected_on": "2026-12-18",
+      "popularity": {
+        "views": 31,
+        "likes": 31,
+        "comments": 0
+      },
+      "usability": {
+        "difficulty": "easy",
+        "deployment": "simple",
+        "docs_quality": "excellent",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "wide",
+        "scenarios": [
+          "目标检测",
+          "实例分割",
+          "边缘部署",
+          "多目标跟踪"
+        ],
+        "maturity": "stable"
+      },
+      "freshness": {
+        "publish_date": "2026-12-12T17:49:37"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "metadata": {
+        "stars": 31,
+        "forks": 0,
+        "open_issues": 0,
+        "language": "Python",
+        "license": "apache-2.0",
+        "topics": [
+          "computer-vision",
+          "edge-ai",
+          "instance-segmentation",
+          "multi-object-tracking",
+          "object-detection",
+          "onnx",
+          "onnxruntime",
+          "python",
+          "pytorch",
+          "webgpu"
+        ],
+        "created_at": "2026-12-12T17:49:37Z",
+        "pushed_at": "2026-12-17T15:47:06Z"
+      },
+      "filtered": false,
+      "total_score": 67.89,
+      "detail_scores": {
+        "popularity": 31.310000000000002,
+        "usability": 90.0,
+        "practicality": 80.0,
+        "freshness": 80
+      },
+      "selected_on": "2026-12-18",
+      "title_zh": "Sparrow：2.72M 参数的实时目标检测与实例分割模型",
+      "summary_zh": "仅 2.72M 参数即可完成 80 类目标检测、像素级实例分割与视频跟踪；COCO mask AP 34.86、box AP 40.37，代码与权重采用 Apache-2.0，支持 ONNX Runtime 与 WebGPU 部署。"
+    },
+    {
+      "name": "LonelyHerbivore/halcon-mcp",
+      "type": "tool",
+      "platform": "GitHub",
+      "url": "https://github.com/LonelyHerbivore/halcon-mcp",
+      "summary": "HALCON MCP — 面向 AI Agent 的工业机器视觉全流程开发工具链  An 端到端 工业 机器视觉 development 工具包 for AI agents. (语言: Python) [标签: halcon, hdevelop, machine-vision, mcp, mvtec]",
+      "collected_on": "2026-12-18",
+      "popularity": {
+        "views": 10,
+        "likes": 10,
+        "comments": 6
+      },
+      "usability": {
+        "difficulty": "easy",
+        "deployment": "simple",
+        "docs_quality": "excellent",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "wide",
+        "scenarios": [
+          "工业检测",
+          "HALCON",
+          "机器视觉开发",
+          "缺陷检测"
+        ],
+        "maturity": "stable"
+      },
+      "freshness": {
+        "publish_date": "2026-10-23T14:01:49"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "metadata": {
+        "stars": 10,
+        "forks": 6,
+        "open_issues": 0,
+        "language": "Python",
+        "license": "apache-2.0",
+        "topics": [
+          "halcon",
+          "hdevelop",
+          "machine-vision",
+          "mcp",
+          "mvtec",
+          "windows"
+        ],
+        "created_at": "2026-10-23T14:01:49Z",
+        "pushed_at": "2026-12-17T07:46:16Z"
+      },
+      "filtered": false,
+      "total_score": 58.53,
+      "detail_scores": {
+        "popularity": 40.099999999999994,
+        "usability": 90.0,
+        "practicality": 80.0,
+        "freshness": 20
+      },
+      "selected_on": "2026-12-18",
+      "title_zh": "HALCON MCP：面向 AI Agent 的工业机器视觉全流程工具链",
+      "summary_zh": "提供 22 个 MCP 工具，覆盖 HALCON 算子文档离线检索、HDevelop 脚本编辑校验、HDevEngine 真实运行与可视化调试，含 OCR 与缺陷检测案例；需 Windows 与本地 HALCON 20.11+。"
+    },
+    {
+      "name": "phy17/RoboSky",
+      "type": "tool",
+      "platform": "GitHub",
+      "url": "https://github.com/phy17/RoboSky",
+      "summary": "实时 streaming 多模态 LLM harness for 机器人 over frozen VLAs, zero-failure support probes, and analytic contact primitives (inspired by Skydive & Opensky) (语言: Python) [标签: embodied-ai, failure-recovery, ...",
+      "collected_on": "2026-12-18",
+      "popularity": {
+        "views": 30,
+        "likes": 30,
+        "comments": 1
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "medium",
+        "docs_quality": "medium",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "VLA",
+          "机器人视觉",
+          "多模态大模型"
+        ],
+        "maturity": "experimental"
+      },
+      "freshness": {
+        "publish_date": "2026-12-15T11:25:11"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "metadata": {
+        "stars": 30,
+        "forks": 1,
+        "open_issues": 0,
+        "language": "Python",
+        "license": "other",
+        "topics": [
+          "embodied-ai",
+          "failure-recovery",
+          "llm-agent",
+          "opensky",
+          "qwen4",
+          "robotics",
+          "skydive",
+          "vla"
+        ],
+        "created_at": "2026-12-15T11:25:11Z",
+        "pushed_at": "2026-12-16T14:45:59Z"
+      },
+      "filtered": false,
+      "total_score": 52.84,
+      "detail_scores": {
+        "popularity": 35.3,
+        "usability": 60.0,
+        "practicality": 45.0,
+        "freshness": 80
+      },
+      "selected_on": "2026-12-18",
+      "title_zh": "RoboSky：面向冻结 VLA 的实时流式多模态机器人编排框架",
+      "summary_zh": "用流式多模态大模型驱动冻结的 VLA 策略，内置零失败数据支撑探针与解析接触原语，支持抓取失败后的重试、微调与回扫，配套 Isaac Lab 仿真与桥接协议文档。"
+    },
+    {
+      "name": "jaesc/falcocv",
+      "type": "tool",
+      "platform": "GitHub",
+      "url": "https://github.com/jaesc/falcocv",
+      "summary": "Open-source 工业 机器视觉: modular workflow editor (PyQt6), shape matching, metrology, depth/三维 and a web HMI. (语言: Python) [标签: 3d-vision, computer-vision, fastapi, gige-vision, image-processing]",
+      "collected_on": "2026-12-18",
+      "popularity": {
+        "views": 7,
+        "likes": 7,
+        "comments": 2
+      },
+      "usability": {
+        "difficulty": "easy",
+        "deployment": "simple",
+        "docs_quality": "excellent",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "wide",
+        "scenarios": [
+          "工业检测",
+          "机器视觉",
+          "三维视觉",
+          "缺陷检测"
+        ],
+        "maturity": "stable"
+      },
+      "freshness": {
+        "publish_date": "2026-10-28T07:12:29"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "metadata": {
+        "stars": 7,
+        "forks": 2,
+        "open_issues": 0,
+        "language": "Python",
+        "license": "gpl-3.0",
+        "topics": [
+          "3d-vision",
+          "computer-vision",
+          "fastapi",
+          "gige-vision",
+          "image-processing",
+          "industrial-automation",
+          "machine-vision",
+          "metrology",
+          "onnx",
+          "onnxruntime",
+          "opencv",
+          "pyqt6",
+          "python",
+          "quality-control",
+          "shape-matching",
+          "template-matching"
+        ],
+        "created_at": "2026-10-28T07:12:29Z",
+        "pushed_at": "2026-12-17T11:05:50Z"
+      },
+      "filtered": false,
+      "total_score": 51.62,
+      "detail_scores": {
+        "popularity": 17.07,
+        "usability": 90.0,
+        "practicality": 80.0,
+        "freshness": 20
+      },
+      "selected_on": "2026-12-18",
+      "title_zh": "FalcoCV：开源桌面工业机器视觉工作流平台",
+      "summary_zh": "拖拽式搭建检测流程，覆盖形状匹配、测量、读码 OCR、ONNX 异常检测与深度三维分析；提供 HMI 设计器、Web 看板及 PLC/Modbus/OPC UA 通信驱动，独立安装包免配 Python 环境。"
+    },
+    {
+      "name": "Cccw110/pcb-fabric-defect-detection",
+      "type": "tool",
+      "platform": "GitHub",
+      "url": "https://github.com/Cccw110/pcb-fabric-defect-detection",
+      "summary": "基于 YOLOv10 的 PCB/布匹表面缺陷检测与轻量化改进（Ghost 主干 + Slim-Neck + Wise-IoU，含 Gradio 检测系统与消融实验） (语言: Python)",
+      "collected_on": "2026-12-18",
+      "popularity": {
+        "views": 2,
+        "likes": 2,
+        "comments": 0
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "simple",
+        "docs_quality": "excellent",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "缺陷检测",
+          "工业检测",
+          "目标检测"
+        ],
+        "maturity": "stable"
+      },
+      "freshness": {
+        "publish_date": "2026-11-26T09:09:39"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "metadata": {
+        "stars": 2,
+        "forks": 0,
+        "open_issues": 0,
+        "language": "Python",
+        "license": "",
+        "topics": [],
+        "created_at": "2026-11-26T09:09:39Z",
+        "pushed_at": "2026-11-26T09:11:33Z"
+      },
+      "filtered": false,
+      "total_score": 47.86,
+      "detail_scores": {
+        "popularity": 2.02,
+        "usability": 78.0,
+        "practicality": 63.0,
+        "freshness": 60
+      },
+      "selected_on": "2026-12-18",
+      "title_zh": "YOLOv10 PCB/布匹表面缺陷检测轻量化改进",
+      "summary_zh": "以 YOLOv10n 为基线，用 Ghost 主干、Slim-Neck 与 Wise-IoU v3 做消融；最终模型参数量降 19.1%、CPU 延迟降 12.7%，mAP50 达 0.9091，并配套 Gradio 检测系统。"
     }
   ],
   "pending_items": [
@@ -2851,6 +2854,72 @@
         "popularity": 33.33,
         "usability": 69.0,
         "practicality": 52.0,
+        "freshness": 20
+      }
+    },
+    {
+      "name": "soaring-horizon/mvkit",
+      "type": "tool",
+      "platform": "GitHub",
+      "url": "https://github.com/soaring-horizon/mvkit",
+      "summary": "面向工业机器视觉的 C/C++ SDK 与 工作流GUI，支持图像处理、模板定位、相机标定、双目视觉和结构光三维重建。 (语言: C++) [标签: 3d-reconstruction, camera-calibration, computer-vision, halcon, image-processing]",
+      "collected_on": "2026-12-18",
+      "popularity": {
+        "views": 4,
+        "likes": 4,
+        "comments": 2
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "medium",
+        "docs_quality": "excellent",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "wide",
+        "scenarios": [
+          "工业检测",
+          "机器视觉",
+          "相机标定",
+          "三维重建"
+        ],
+        "maturity": "stable"
+      },
+      "freshness": {
+        "publish_date": "2026-11-15T12:07:58"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "metadata": {
+        "stars": 4,
+        "forks": 2,
+        "open_issues": 0,
+        "language": "C++",
+        "license": "apache-2.0",
+        "topics": [
+          "3d-reconstruction",
+          "camera-calibration",
+          "computer-vision",
+          "halcon",
+          "image-processing",
+          "machine-vision",
+          "stereo-vision",
+          "structured-light",
+          "template-matching"
+        ],
+        "created_at": "2026-11-15T12:07:58Z",
+        "pushed_at": "2026-11-29T14:42:56Z"
+      },
+      "filtered": false,
+      "total_score": 45.46,
+      "detail_scores": {
+        "popularity": 14.04,
+        "usability": 69.0,
+        "practicality": 80.0,
         "freshness": 20
       }
     }
