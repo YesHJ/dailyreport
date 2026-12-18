@@ -1,251 +1,6 @@
 {
   "selected_items": [
     {
-      "name": "GPT-6.2 Sol全球上线，ChatGPT聊天模式内部测试中看图从47.4%冲到71.7%",
-      "type": "产品动态",
-      "platform": "新智元",
-      "url": "https://www.aiera.com.cn/asi-item.html?id=43f33049",
-      "summary": "OpenAI 将 chat-tuned 版 GPT-6.2 Sol 推向 ChatGPT 聊天模式默认模型（Plus/Pro/Business/Enterprise 可用），内部测试中图像理解（看图）成绩从 47.4% 提升到 71.7%；困难指令答对率 78.1%（GPT-6 为 62.5%），四档推理强度的专家内部基准约 65%~71% 全面领先，BrowseComp 最多拉开约 10 个百分点，安全策略遵循率 91%~94%。Work 与 Codex 使用的模型未变。",
-      "popularity": {
-        "views": 2995,
-        "likes": 0,
-        "comments": 0
-      },
-      "usability": {
-        "difficulty": "easy",
-        "deployment": "simple",
-        "docs_quality": "medium"
-      },
-      "practicality": {
-        "scope": "wide",
-        "scenarios": [
-          "VLM 图像理解能力提升",
-          "多模态问答与检索",
-          "视觉能力商用 API 选型"
-        ],
-        "maturity": "stable"
-      },
-      "freshness": {
-        "publish_date": "2026-11-24 04:39:00"
-      },
-      "pricing": {
-        "has_paid_features": false,
-        "plan": "报道免费（所述产品需 ChatGPT 订阅，非本条资讯收费）"
-      },
-      "accessibility": {
-        "blocked_in_china": false,
-        "requires_login": false
-      },
-      "collected_on": "2026-11-24",
-      "filtered": false,
-      "total_score": 68.73,
-      "detail_scores": {
-        "popularity": 29.950000000000003,
-        "usability": 81.0,
-        "practicality": 78.0,
-        "freshness": 100
-      },
-      "title_zh": "GPT-6.2 Sol全球上线，ChatGPT聊天模式内部测试中看图从47.4%冲到71.7%",
-      "summary_zh": "OpenAI 将 chat-tuned 版 GPT-6.2 Sol 推向 ChatGPT 聊天模式默认模型（Plus/Pro/Business/Enterprise 可用），内部测试中图像理解（看图）成绩从 47.4% 提升到 71.7%；困难指令答对率 78.1%（GPT-6 为 62.5%），四档推理强度的专家内部基准约 65%~71% 全面领先，BrowseComp 最多拉开约 10 个百分点，安全策略遵循率 91%~94%。Work 与 Codex 使用的模型未变。",
-      "selected_on": "2026-11-24"
-    },
-    {
-      "name": "当大模型接上真实机器人：RoboChallenge Zero首期评测发布",
-      "type": "行业评测",
-      "platform": "量子位",
-      "url": "https://www.qbitai.com/2026/11/511978.html",
-      "summary": "RoboChallenge Zero 首期真机评测公布：11 个多模态模型、2 个机器人平台、6 项任务、共 330 次真机测试，整体任务成功率 44.85%，最高单项 70.00%（GPT-6.2 Astra）；最难任务“书写 Z0”仅 7.27%。评测同时给出成本口径——每取得一次成功约耗时 13-14 分钟、消耗约 48 万 Token，并已开放原生 VLA 模型提交，为视觉-动作模型的横向比较提供了可复用的真机评测流程。",
-      "popularity": {
-        "views": 0,
-        "likes": 0,
-        "comments": 0
-      },
-      "usability": {
-        "difficulty": "easy",
-        "deployment": "simple",
-        "docs_quality": "excellent"
-      },
-      "practicality": {
-        "scope": "wide",
-        "scenarios": [
-          "VLA/VLM 真机基准",
-          "模型选型与成本测算",
-          "评测数据提交复现"
-        ],
-        "maturity": "stable"
-      },
-      "freshness": {
-        "publish_date": "2026-11-23 11:13:06"
-      },
-      "pricing": {
-        "has_paid_features": false,
-        "plan": "评测结果与提交入口公开"
-      },
-      "accessibility": {
-        "blocked_in_china": false,
-        "requires_login": false
-      },
-      "collected_on": "2026-11-24",
-      "filtered": false,
-      "total_score": 62.0,
-      "detail_scores": {
-        "popularity": 0.0,
-        "usability": 90.0,
-        "practicality": 78.0,
-        "freshness": 100
-      },
-      "title_zh": "当大模型接上真实机器人：RoboChallenge Zero首期评测发布",
-      "summary_zh": "RoboChallenge Zero 首期真机评测公布：11 个多模态模型、2 个机器人平台、6 项任务、共 330 次真机测试，整体任务成功率 44.85%，最高单项 70.00%（GPT-6.2 Astra）；最难任务“书写 Z0”仅 7.27%。评测同时给出成本口径——每取得一次成功约耗时 13-14 分钟、消耗约 48 万 Token，并已开放原生 VLA 模型提交，为视觉-动作模型的横向比较提供了可复用的真机评测流程。",
-      "selected_on": "2026-11-24"
-    },
-    {
-      "name": "马斯克把GTA 6搬上特斯拉！FSD v15端到端实时生世界（Reality View）",
-      "type": "产品动态",
-      "platform": "新智元",
-      "url": "https://www.aiera.com.cn/asi-item.html?id=tg15b978",
-      "summary": "特斯拉推送 FSD v15，新增 Reality View：由同一个端到端驾驶模型派生的约 1B 参数轻量扩散模型，基于特斯拉通用视觉编码器（UVE）的特征流实时逐帧生成车外画面，36 帧/秒输出 8 张中控屏分辨率图像，仅占用 AI4 车载电脑半个 TRIP 加速器（约 20 TOPS，约相当于单张 H100 算力的 1%）。3B 驾驶主模型同样依赖 UVE 特征输出转向与制动；官方称 FSD、Robotaxi 与 Optimus 已共用同一套升级版 UVE，安全关键场景关键接管率提升 25 倍。",
-      "popularity": {
-        "views": 4018,
-        "likes": 0,
-        "comments": 0
-      },
-      "usability": {
-        "difficulty": "hard",
-        "deployment": "medium",
-        "docs_quality": "medium"
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "车端视觉特征复用（UVE）",
-          "低算力实时视觉生成",
-          "端侧模型轻量化部署"
-        ],
-        "maturity": "stable"
-      },
-      "freshness": {
-        "publish_date": "2026-11-23 12:35:00"
-      },
-      "pricing": {
-        "has_paid_features": false,
-        "plan": "报道免费"
-      },
-      "accessibility": {
-        "blocked_in_china": false,
-        "requires_login": false
-      },
-      "collected_on": "2026-11-24",
-      "filtered": false,
-      "total_score": 58.8,
-      "detail_scores": {
-        "popularity": 40.18,
-        "usability": 44.0,
-        "practicality": 63.0,
-        "freshness": 100
-      },
-      "title_zh": "马斯克把GTA 6搬上特斯拉！FSD v15端到端实时生世界（Reality View）",
-      "summary_zh": "特斯拉推送 FSD v15，新增 Reality View：由同一个端到端驾驶模型派生的约 1B 参数轻量扩散模型，基于特斯拉通用视觉编码器（UVE）的特征流实时逐帧生成车外画面，36 帧/秒输出 8 张中控屏分辨率图像，仅占用 AI4 车载电脑半个 TRIP 加速器（约 20 TOPS，约相当于单张 H100 算力的 1%）。3B 驾驶主模型同样依赖 UVE 特征输出转向与制动；官方称 FSD、Robotaxi 与 Optimus 已共用同一套升级版 UVE，安全关键场景关键接管率提升 25 倍。",
-      "selected_on": "2026-11-24"
-    },
-    {
-      "name": "不再盲采：SteerUMI让每一条数据都有效",
-      "type": "学术解读",
-      "platform": "新智元",
-      "url": "https://www.aiera.com.cn/asi-item.html?id=tg35ae09",
-      "summary": "启元研究院发布 SteerUMI，把手持相机采集（UMI）从预训练推向规模化后训练：云端对同一画面生成 10 组预测动作，扣除动作多模态分歧后计算“能量分数”判定 OOD；一旦越界即用 AR 把模型预测轨迹叠加到采集员视野引导修正。整套云边协同系统支持 50 余台终端并行，单轮端到端约 300ms（模型推理约 160ms）。叠衣服/毛巾/方块、清桌面、盖笔帽 5 个真实任务平均任务进度 90% 以上，同轮次比常规采集高 28.6%，与真机 HG-DAgger 差距由 18.5% 收窄到 3.0%。",
-      "popularity": {
-        "views": 3942,
-        "likes": 0,
-        "comments": 0
-      },
-      "usability": {
-        "difficulty": "hard",
-        "deployment": "medium",
-        "docs_quality": "medium"
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "视觉示教数据采集",
-          "在线 OOD 检测与补采",
-          "云边协同训练闭环"
-        ],
-        "maturity": "experimental"
-      },
-      "freshness": {
-        "publish_date": "2026-11-23 09:05:00"
-      },
-      "pricing": {
-        "has_paid_features": false,
-        "plan": "报道免费"
-      },
-      "accessibility": {
-        "blocked_in_china": false,
-        "requires_login": false
-      },
-      "collected_on": "2026-11-24",
-      "filtered": false,
-      "total_score": 54.08,
-      "detail_scores": {
-        "popularity": 39.42,
-        "usability": 44.0,
-        "practicality": 45.0,
-        "freshness": 100
-      },
-      "title_zh": "不再盲采：SteerUMI让每一条数据都有效",
-      "summary_zh": "启元研究院发布 SteerUMI，把手持相机采集（UMI）从预训练推向规模化后训练：云端对同一画面生成 10 组预测动作，扣除动作多模态分歧后计算“能量分数”判定 OOD；一旦越界即用 AR 把模型预测轨迹叠加到采集员视野引导修正。整套云边协同系统支持 50 余台终端并行，单轮端到端约 300ms（模型推理约 160ms）。叠衣服/毛巾/方块、清桌面、盖笔帽 5 个真实任务平均任务进度 90% 以上，同轮次比常规采集高 28.6%，与真机 HG-DAgger 差距由 18.5% 收窄到 3.0%。",
-      "selected_on": "2026-11-24"
-    },
-    {
-      "name": "具身智能指尖竞速：国产灵巧手视触觉多路线突围",
-      "type": "行业分析",
-      "platform": "电子发烧友",
-      "url": "https://www.elecfans.com/d/8960242.html",
-      "summary": "梳理国产灵巧手在具身智能场景的多条技术路线，重点分析“视触觉”融合：仅靠视觉难以接触瞬间判断物体位置、所需力矩与微小形变，需要视觉与触觉阵列协同感知滑移趋势与接触力，文章对比各家传感器方案与落地进展，对机器视觉在精细抓取与接触控制中的边界给出了产业侧视角。",
-      "popularity": {
-        "views": 0,
-        "likes": 0,
-        "comments": 0
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "medium",
-        "docs_quality": "medium"
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "灵巧手视触觉感知",
-          "精细抓取与接触控制",
-          "具身硬件选型"
-        ],
-        "maturity": "medium"
-      },
-      "freshness": {
-        "publish_date": "2026-11-23 09:18:20"
-      },
-      "pricing": {
-        "has_paid_features": false,
-        "plan": "报道免费"
-      },
-      "accessibility": {
-        "blocked_in_china": false,
-        "requires_login": false
-      },
-      "collected_on": "2026-11-24",
-      "filtered": false,
-      "total_score": 48.5,
-      "detail_scores": {
-        "popularity": 0.0,
-        "usability": 60.0,
-        "practicality": 54.0,
-        "freshness": 100
-      },
-      "title_zh": "具身智能指尖竞速：国产灵巧手视触觉多路线突围",
-      "summary_zh": "梳理国产灵巧手在具身智能场景的多条技术路线，重点分析“视触觉”融合：仅靠视觉难以接触瞬间判断物体位置、所需力矩与微小形变，需要视觉与触觉阵列协同感知滑移趋势与接触力，文章对比各家传感器方案与落地进展，对机器视觉在精细抓取与接触控制中的边界给出了产业侧视角。",
-      "selected_on": "2026-11-24"
-    },
-    {
       "name": "答对全靠背，Agent 只是假装搜索！仅 24% 准确率 | EMNLP'26 Oral（RDQA）",
       "type": "news",
       "platform": "新智元",
@@ -1805,6 +1560,250 @@
       "selected_on": "2026-12-11",
       "title_zh": "CMVU 视觉早报：大视野 4D 结构光相机与 100G 光纤采集卡发布",
       "summary_zh": "机器视觉产业联盟 12 月 11 日早报：广成创新推出 GCI X2000GT 大视野高精度 4D 结构光相机，视野 1398×2034mm、176 万像素、重复精度低于 0.1mm、30Hz 帧率，适配机器人引导与动态测量；埃科光电发布 Vulcan-CoF 高速采集卡，将 CoaXPress 协议完整迁移至光纤链路，软件生态平滑沿用。"
+    },
+    {
+      "name": "RK3576+YOLOv8-Seg目标分割可开发哪些应用场景，附自定义模型训练流程",
+      "type": "news",
+      "platform": "CSDN",
+      "url": "https://www.csdn.net/article/2026-12-17/172628642",
+      "summary": "结合RK3576开发板讲解YOLOv8-Seg实例分割：从X-AnyLabeling多边形标注、自定义训练到RKNN转换与6TOPS NPU板端部署，覆盖划痕等缺陷检测。",
+      "popularity": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0
+      },
+      "usability": {
+        "difficulty": "easy",
+        "deployment": "simple",
+        "docs_quality": "medium",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "wide",
+        "scenarios": [
+          "实例分割",
+          "缺陷检测",
+          "边缘部署",
+          "机器视觉"
+        ],
+        "maturity": "stable"
+      },
+      "freshness": {
+        "publish_date": "2026-12-17T17:16:12"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "collected_on": "2026-12-18",
+      "filtered": false,
+      "total_score": 60.25,
+      "detail_scores": {
+        "popularity": 0.0,
+        "usability": 81.0,
+        "practicality": 80.0,
+        "freshness": 100
+      },
+      "selected_on": "2026-12-18",
+      "title_zh": "RK3576+YOLOv8-Seg目标分割可开发哪些应用场景，附自定义模型训练流程",
+      "summary_zh": "结合RK3576开发板讲解YOLOv8-Seg实例分割：从X-AnyLabeling多边形标注、自定义训练到RKNN转换与6TOPS NPU板端部署，覆盖划痕等缺陷检测。"
+    },
+    {
+      "name": "YOLOv12 飞行区巡检实战（下）：土星云SE110S 三机型 22.2ms 实测——9 路/5 路/3 路的账、小平台批处理反慢 37% 与十二个坑",
+      "type": "news",
+      "platform": "CSDN",
+      "url": "https://blog.csdn.net/SaturnCloud/article/details/172620546",
+      "summary": "三款边缘机型实测YOLOv12巡检部署：ONNX导出与INT8混合精度编译踩坑；22.19ms单帧折算9路，7.2TOPS平台四批处理反慢37%。",
+      "popularity": {
+        "views": 355,
+        "likes": 0,
+        "comments": 0
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "medium",
+        "docs_quality": "excellent",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "wide",
+        "scenarios": [
+          "目标检测",
+          "边缘部署",
+          "工业巡检",
+          "机器视觉"
+        ],
+        "maturity": "stable"
+      },
+      "freshness": {
+        "publish_date": "2026-12-17T11:20:47"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "collected_on": "2026-12-18",
+      "filtered": false,
+      "total_score": 58.31,
+      "detail_scores": {
+        "popularity": 3.55,
+        "usability": 69.0,
+        "practicality": 80.0,
+        "freshness": 100
+      },
+      "selected_on": "2026-12-18",
+      "title_zh": "YOLOv12 飞行区巡检实战（下）：土星云SE110S 三机型 22.2ms 实测——9 路/5 路/3 路的账、小平台批处理反慢 37% 与十二个坑",
+      "summary_zh": "三款边缘机型实测YOLOv12巡检部署：ONNX导出与INT8混合精度编译踩坑；22.19ms单帧折算9路，7.2TOPS平台四批处理反慢37%。"
+    },
+    {
+      "name": "机器人模型一夜跨越！PI祭出π₁，以Qwen打底，大睡理论又赢了",
+      "type": "news",
+      "platform": "量子位",
+      "url": "https://www.qbitai.com/2026/12/517636.html",
+      "summary": "PI发布新一代VLA模型π₁，从Qwen3-8B纯语言模型出发自研视觉编码器，把动作纳入多模态预训练；物理任务跨度由39秒升至6分53秒。",
+      "popularity": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "medium",
+        "docs_quality": "medium",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "wide",
+        "scenarios": [
+          "VLA",
+          "机器人视觉",
+          "视觉模型训练",
+          "具身智能"
+        ],
+        "maturity": "stable"
+      },
+      "freshness": {
+        "publish_date": "2026-12-17T07:59:06"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "collected_on": "2026-12-18",
+      "filtered": false,
+      "total_score": 55.0,
+      "detail_scores": {
+        "popularity": 0.0,
+        "usability": 60.0,
+        "practicality": 80.0,
+        "freshness": 100
+      },
+      "selected_on": "2026-12-18",
+      "title_zh": "机器人模型一夜跨越！PI祭出π₁，以Qwen打底，大睡理论又赢了",
+      "summary_zh": "PI发布新一代VLA模型π₁，从Qwen3-8B纯语言模型出发自研视觉编码器，把动作纳入多模态预训练；物理任务跨度由39秒升至6分53秒。"
+    },
+    {
+      "name": "昇腾在千行万业 | 科亿智能打造多场景AI+视觉检测解决方案",
+      "type": "news",
+      "platform": "飞象网",
+      "url": "https://www.cctime.com/html/2026-12-17/1748609.htm",
+      "summary": "科亿智能基于昇腾打造云边端协同AI视觉检测：50张样本1小时内完成新缺陷模型标注训练上线，设备测量精度2微米，适配分选与多行业质检。",
+      "popularity": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "medium",
+        "docs_quality": "medium",
+        "requires_coding": false
+      },
+      "practicality": {
+        "scope": "wide",
+        "scenarios": [
+          "工业检测",
+          "缺陷检测",
+          "边缘部署",
+          "机器视觉"
+        ],
+        "maturity": "stable"
+      },
+      "freshness": {
+        "publish_date": "2026-12-17T16:51:00"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "collected_on": "2026-12-18",
+      "filtered": false,
+      "total_score": 55.0,
+      "detail_scores": {
+        "popularity": 0.0,
+        "usability": 60.0,
+        "practicality": 80.0,
+        "freshness": 100
+      },
+      "selected_on": "2026-12-18",
+      "title_zh": "昇腾在千行万业 | 科亿智能打造多场景AI+视觉检测解决方案",
+      "summary_zh": "科亿智能基于昇腾打造云边端协同AI视觉检测：50张样本1小时内完成新缺陷模型标注训练上线，设备测量精度2微米，适配分选与多行业质检。"
+    },
+    {
+      "name": "浙大博士的JEPA还没发，开源复现版本都有2个了",
+      "type": "news",
+      "platform": "量子位",
+      "url": "https://www.qbitai.com/2026/12/517659.html",
+      "summary": "两个开源JEPA复现亮相：open_solved_jepa对齐潜在空间的物理状态变化，Roll-JEPA用时间分解潜预测；后者在LIBERO 40任务成功率96.70%。",
+      "popularity": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "simple",
+        "docs_quality": "medium",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "wide",
+        "scenarios": [
+          "视觉表征",
+          "机器人操作",
+          "开源部署"
+        ],
+        "maturity": "experimental"
+      },
+      "freshness": {
+        "publish_date": "2026-12-17T09:59:08"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "collected_on": "2026-12-18",
+      "filtered": false,
+      "total_score": 52.25,
+      "detail_scores": {
+        "popularity": 0.0,
+        "usability": 69.0,
+        "practicality": 60.0,
+        "freshness": 100
+      },
+      "selected_on": "2026-12-18",
+      "title_zh": "浙大博士的JEPA还没发，开源复现版本都有2个了",
+      "summary_zh": "两个开源JEPA复现亮相：open_solved_jepa对齐潜在空间的物理状态变化，Roll-JEPA用时间分解潜预测；后者在LIBERO 40任务成功率96.70%。"
     }
   ],
   "pending_items": [
@@ -2439,6 +2438,276 @@
         "usability": 44.0,
         "practicality": 62.0,
         "freshness": 80
+      }
+    },
+    {
+      "name": "基于YOLOv8、v10、v11、v12与YOLO26深度学习的安全锥识别检测系统-网页端、小程序端与UI桌面端协同实现",
+      "type": "news",
+      "platform": "掘金",
+      "url": "https://juejin.cn/post/7719725334858399754",
+      "summary": "多版本YOLO安全锥检测系统：6471张图训练对比，FastAPI统一业务层，网页/小程序/PyQt桌面端共享接口，支持自动预标注与大模型场景研判。",
+      "popularity": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "medium",
+        "docs_quality": "medium",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "目标检测",
+          "视觉系统",
+          "多端部署"
+        ],
+        "maturity": "stable"
+      },
+      "freshness": {
+        "publish_date": "2026-12-16T10:00:00"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "collected_on": "2026-12-18",
+      "filtered": false,
+      "total_score": 50.75,
+      "detail_scores": {
+        "popularity": 0.0,
+        "usability": 60.0,
+        "practicality": 63.0,
+        "freshness": 100
+      }
+    },
+    {
+      "name": "36氪首发丨前智元早期团队获奇绩投资，推出全身 UMI 数采设备",
+      "type": "news",
+      "platform": "36氪",
+      "url": "https://36kr.com/p/4116188484077318",
+      "summary": "歌渡科技Whole Body UMI以双RGB与双鱼眼相机融合IMU实现毫米级VSLAM，微秒级硬同步六路数据，导出ROS Bag/LeRobot用于机器人视觉模型训练。",
+      "popularity": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "medium",
+        "docs_quality": "medium",
+        "requires_coding": false
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "视觉数据采集",
+          "VSLAM",
+          "具身训练"
+        ],
+        "maturity": "stable"
+      },
+      "freshness": {
+        "publish_date": "2026-12-17T18:43:00"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "collected_on": "2026-12-18",
+      "filtered": false,
+      "total_score": 50.75,
+      "detail_scores": {
+        "popularity": 0.0,
+        "usability": 60.0,
+        "practicality": 63.0,
+        "freshness": 100
+      }
+    },
+    {
+      "name": "营收冲10亿！上市公司「博众精工」孵化的机器人企业「灵猴机器人」完成股改",
+      "type": "news",
+      "platform": "维科网",
+      "url": "https://robot.ofweek.com/2026-12/ART-8321204-12003-30717185.html",
+      "summary": "OFweek报道灵猴机器人完成股改：机器视觉与直驱电机是其基本盘，正把工业视觉感知迁移到具身机器人，液态单目相机首发订单已破千台。",
+      "popularity": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "medium",
+        "docs_quality": "medium",
+        "requires_coding": false
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "机器视觉",
+          "视觉模组",
+          "具身智能"
+        ],
+        "maturity": "stable"
+      },
+      "freshness": {
+        "publish_date": "2026-12-17T14:48:00"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "collected_on": "2026-12-18",
+      "filtered": false,
+      "total_score": 50.75,
+      "detail_scores": {
+        "popularity": 0.0,
+        "usability": 60.0,
+        "practicality": 63.0,
+        "freshness": 100
+      }
+    },
+    {
+      "name": "正行创新开源Lento 1.0，真机端到端闭环决策比GPT-6 Astra快12.5倍",
+      "type": "news",
+      "platform": "量子位",
+      "url": "https://www.qbitai.com/2026/12/517336.html",
+      "summary": "正行创新联合清华等开源Lento 1.0与RUAInfer，以含视觉定位的5原语接口实现纯仿真训练，真机闭环决策0.89秒、跨三款机器人零样本迁移。",
+      "popularity": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "medium",
+        "docs_quality": "medium",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "wide",
+        "scenarios": [
+          "视觉定位",
+          "机器人视觉",
+          "端侧部署"
+        ],
+        "maturity": "stable"
+      },
+      "freshness": {
+        "publish_date": "2026-12-15T16:30:13"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "collected_on": "2026-12-18",
+      "filtered": false,
+      "total_score": 50.5,
+      "detail_scores": {
+        "popularity": 0.0,
+        "usability": 60.0,
+        "practicality": 78.0,
+        "freshness": 80
+      }
+    },
+    {
+      "name": "从冻结表征到端到端学习，清华叉院联合千寻智能、MIT等探索世界动作模型新范式",
+      "type": "news",
+      "platform": "机器之心",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-17-2",
+      "summary": "清华叉院、千寻智能与MIT等提出E2EWAM，在世界动作模型中端到端联合学习视觉潜表征，解决慢特征捷径问题，跨具身预训练与真机评测展现数据扩展规律。",
+      "popularity": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "medium",
+        "docs_quality": "medium",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "世界动作模型",
+          "视觉表征",
+          "机器人操作"
+        ],
+        "maturity": "experimental"
+      },
+      "freshness": {
+        "publish_date": "2026-12-17T10:00:00"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "collected_on": "2026-12-18",
+      "filtered": false,
+      "total_score": 46.25,
+      "detail_scores": {
+        "popularity": 0.0,
+        "usability": 60.0,
+        "practicality": 45.0,
+        "freshness": 100
+      }
+    },
+    {
+      "name": "Agentic Robot时代来了？二十余家机构联合提出OpenSauce，打造机器人技能版Hugging Face",
+      "type": "news",
+      "platform": "机器之心",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-16-5",
+      "summary": "二十余家机构联合发布OpenSauce，把机器人调试经验沉淀为可共享任务技能；实机展示抓放、相机图像转笔画绘制与七巧板拼图，验证技能跨本体迁移。",
+      "popularity": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "medium",
+        "docs_quality": "medium",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "机器人视觉",
+          "技能迁移",
+          "VLA"
+        ],
+        "maturity": "experimental"
+      },
+      "freshness": {
+        "publish_date": "2026-12-16T10:00:00"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "collected_on": "2026-12-18",
+      "filtered": false,
+      "total_score": 46.25,
+      "detail_scores": {
+        "popularity": 0.0,
+        "usability": 60.0,
+        "practicality": 45.0,
+        "freshness": 100
       }
     }
   ]
