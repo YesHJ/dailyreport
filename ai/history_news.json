@@ -1,245 +1,6 @@
 {
   "selected_items": [
     {
-      "name": "每日极客日报 · 2026 年 11 月 20 日",
-      "type": "news",
-      "platform": "CSDN",
-      "url": "https://blog.csdn.net/weixin_45635831/article/details/171100020",
-      "summary": "日报汇总当日模型与智能体动态：Gemini 4 Argon 物理推理、混元 Hy4 flash 登顶 OpenRouter 调用榜、用扩散模型做智能体基座的专访，适合快速回顾热点。",
-      "popularity": {
-        "views": 0,
-        "likes": 0,
-        "comments": 0
-      },
-      "usability": {
-        "difficulty": "easy",
-        "deployment": "simple",
-        "docs_quality": "medium",
-        "requires_coding": false
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "每日资讯聚合",
-          "模型动态跟踪"
-        ],
-        "maturity": "stable"
-      },
-      "freshness": {
-        "publish_date": "2026-11-20"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "collected_on": "2026-11-21",
-      "filtered": false,
-      "total_score": 55.5,
-      "detail_scores": {
-        "popularity": 0.0,
-        "usability": 81.0,
-        "practicality": 61.0,
-        "freshness": 100
-      },
-      "title_zh": "每日极客日报 · 2026 年 11 月 20 日",
-      "summary_zh": "日报汇总当日模型与智能体动态：Gemini 4 Argon 物理推理、混元 Hy4 flash 登顶 OpenRouter 调用榜、用扩散模型做智能体基座的专访，适合快速回顾热点。",
-      "selected_on": "2026-11-21"
-    },
-    {
-      "name": "TML开源新模型，循环Transformer架构，笔记本就能跑",
-      "type": "news",
-      "platform": "机器之心",
-      "url": "https://finance.sina.cn/tech/2026-11-21/detail-iniznhsn9845296.d.html",
-      "summary": "Thinking Machines Lab发布并开放Inkling 2 Mini权重：总参数约26.4B、每token激活3.4B（计入循环为5.4B），24层中中间12层对每个token循环3次，支持图文输入与100万token上下文，Apache 2.0许可。DeepSWE v1.1解出48.2%、SWE-bench Verified 79.2%，权重约20GB，可由Ollama、vLLM、SGLang、llama.cpp本地运行，并同步放出可变循环研究模型。",
-      "popularity": {
-        "views": 46000,
-        "likes": 73,
-        "comments": 36
-      },
-      "usability": {
-        "difficulty": "easy",
-        "deployment": "simple",
-        "docs_quality": "excellent",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "wide",
-        "scenarios": [
-          "智能体编程",
-          "端侧部署",
-          "微调研究"
-        ],
-        "maturity": "stable"
-      },
-      "freshness": {
-        "publish_date": "2026-11-21T08:30:00"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "filtered": false,
-      "total_score": 92.0,
-      "detail_scores": {
-        "popularity": 100,
-        "usability": 90.0,
-        "practicality": 78.0,
-        "freshness": 100
-      },
-      "title_zh": "机器之心｜TML 开源循环 Transformer 模型 Inkling 2 Mini，笔记本即可运行",
-      "summary_zh": "Thinking Machines Lab 开放 Inkling 2 Mini 权重：总参数约 26.4B、每 token 激活 3.4B（计入循环记为 5.4B），24 层中中间 12 层对每个 token 循环 3 次，支持图文输入与 100 万 token 上下文，Apache 2.0 许可。官方给出 DeepSWE v1.1 48.2%、SWE-bench Verified 79.2%，约 20GB 权重可由 Ollama、vLLM、SGLang、llama.cpp 本地部署，并同步放出可变循环研究模型 huggingface.co/thinkingmachines/Inkling-2-Mini。",
-      "collected_on": "2026-11-21",
-      "selected_on": "2026-11-22"
-    },
-    {
-      "name": "9点1氪丨混元Hy4全面开源、苹果自研AI智能体、DeepSeek联网搜索免费",
-      "type": "news",
-      "platform": "36氪",
-      "url": "http://36kr.com/p/4078827757310856",
-      "summary": "36氪科技早报汇总当日AI要点：腾讯混元宣布Hy4正式开源，可在GitHub、Hugging Face、ModelScope与GitCode下载部署，混元LLM系列（Hy3 preview、Hy3、Hy4 preview、Hy4、Hy4 flash）全部开放；招聘信息显示苹果正开发可代用户写代码、浏览网页、控制应用的自主AI智能体；腾讯云宣布自11月18日12时起DeepSeek原厂直供模型的服务端联网搜索与网页抓取不再计费。",
-      "popularity": {
-        "views": 35000,
-        "likes": 42,
-        "comments": 19
-      },
-      "usability": {
-        "difficulty": "easy",
-        "deployment": "simple",
-        "docs_quality": "medium",
-        "requires_coding": false
-      },
-      "practicality": {
-        "scope": "wide",
-        "scenarios": [
-          "大模型开源动态",
-          "智能体产品",
-          "API成本"
-        ],
-        "maturity": "stable"
-      },
-      "freshness": {
-        "publish_date": "2026-11-21T09:18:00"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "filtered": false,
-      "total_score": 89.75,
-      "detail_scores": {
-        "popularity": 100,
-        "usability": 81.0,
-        "practicality": 78.0,
-        "freshness": 100
-      },
-      "title_zh": "36氪 9点1氪｜腾讯混元 Hy4 全面开源、苹果自研 AI 智能体、腾讯云 DeepSeek 联网搜索免费",
-      "summary_zh": "36氪当日 AI 要闻：腾讯混元宣布 Hy4 正式开源，权重可在 GitHub、Hugging Face、ModelScope、GitCode 下载部署，混元 LLM 系列（Hy3 preview、Hy3、Hy4 preview、Hy4、Hy4 flash）全部开放；招聘信息显示苹果正开发可代用户写代码、浏览网页、控制应用的自主 AI 智能体；腾讯云公告自 11 月 18 日 12 时起 DeepSeek 原厂直供模型的服务端联网搜索与网页抓取不再计费。",
-      "collected_on": "2026-11-21",
-      "selected_on": "2026-11-22"
-    },
-    {
-      "name": "反超Gemini之后，Karpo新作再开源，浏览器Agent速效双赢",
-      "type": "news",
-      "platform": "量子位",
-      "url": "https://www.qbitai.com/2026/11/511791.html",
-      "summary": "MachinePulse AI开源决策模型Karpo Decision 31B，采用Readout Head与Branch Attention，一次前向即输出候选选项概率，中位响应94毫秒，Decision Index总榜73.9分登顶。同时开源Karpo Decision 27B Act、TypeScript编写的karpo-browser浏览器Agent框架与KBB网页动作评测集，System 1+System 2分工下在Browserbase Benchmark v2取得89%成功率、单任务成本0.096美元。",
-      "popularity": {
-        "views": 61000,
-        "likes": 128,
-        "comments": 55
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "simple",
-        "docs_quality": "excellent",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "wide",
-        "scenarios": [
-          "浏览器Agent",
-          "工具路由决策",
-          "Agent评测"
-        ],
-        "maturity": "medium"
-      },
-      "freshness": {
-        "publish_date": "2026-11-21T19:24:29"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "filtered": false,
-      "total_score": 86.75,
-      "detail_scores": {
-        "popularity": 100,
-        "usability": 78.0,
-        "practicality": 69.0,
-        "freshness": 100
-      },
-      "title_zh": "量子位｜MachinePulse 开源 Karpo Decision 31B 决策模型与浏览器 Agent 工具链",
-      "summary_zh": "MachinePulse AI 开源 Karpo Decision 31B：借助 Readout Head 与 Branch Attention，一次前向即输出候选选项概率，中位响应 94 毫秒，Decision Index 总榜 73.9 分登顶、校准误差 2.3%，并同步开源 0.8B 至 31B 全尺寸。浏览器方案开放 Karpo Decision 27B Act、TypeScript 框架 karpo-browser 与 KBB 评测集（huggingface.co/MachinePulseAI、github.com/machinepulse-ai），System 1+System 2 分工在 Browserbase Benchmark v2 取得 89% 成功率、单任务模型成本 0.096 美元。",
-      "collected_on": "2026-11-21",
-      "selected_on": "2026-11-22"
-    },
-    {
-      "name": "8万条群聊消息做成考卷：腾讯元宝×KCL发布首个基于群聊构建的Agent记忆基准",
-      "type": "news",
-      "platform": "量子位",
-      "url": "https://www.qbitai.com/2026/11/511841.html",
-      "summary": "腾讯元宝与伦敦国王学院NLP团队推出GroupAssistBench，基于50个真实群聊、80299条历史消息构建2395道评测题，分L1记忆召回与L2开放式服务两层，并对比完整上下文、检索增强、外部记忆等14组配置。结果显示更会回忆不等于更会服务，团队提出RER与ACB两种轻量干预使L2分数提升3至7个百分点。论文、代码与数据集均已开源。",
-      "popularity": {
-        "views": 52000,
-        "likes": 96,
-        "comments": 41
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "simple",
-        "docs_quality": "excellent",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "智能体记忆评测",
-          "个人助理",
-          "多轮对话"
-        ],
-        "maturity": "stable"
-      },
-      "freshness": {
-        "publish_date": "2026-11-21T19:40:11"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "filtered": false,
-      "total_score": 85.25,
-      "detail_scores": {
-        "popularity": 100,
-        "usability": 78.0,
-        "practicality": 63.0,
-        "freshness": 100
-      },
-      "title_zh": "量子位｜腾讯元宝×KCL 发布首个基于群聊构建的 Agent 记忆基准 GroupAssistBench",
-      "summary_zh": "腾讯元宝与伦敦国王学院 NLP 团队基于 50 个真实群聊、80299 条历史消息构造 2395 道题，分 L1 记忆召回与 L2 开放式服务，并按单条记忆、多记忆整合、更新冲突划分依赖类型。对比完整上下文、检索增强、外部记忆等 14 组配置后发现“更会回忆不等于更会服务”；497 条配对记忆分析显示约 36% 未进入 L2 输入、64% 进入输入却未被有效应用，RER 与 ACB 干预使 L2 提升 3.16–7.03 个百分点，论文与代码数据集已开源（github.com/Tencent/GroupAssistBench）。",
-      "collected_on": "2026-11-21",
-      "selected_on": "2026-11-22"
-    },
-    {
       "name": "刚刚，DeepSeek V1作者创业项目曝光：开源Agent",
       "type": "news",
       "platform": "量子位",
@@ -2393,6 +2154,241 @@
       "selected_on": "2026-12-10",
       "title_zh": "AgentCore 上线代理质量优化预览：轨迹生成建议 + 批次评估 + A/B 测试",
       "summary_zh": "Amazon Bedrock AgentCore 新增“观察—评估—改进”闭环：基于生产轨迹与评估结果生成系统提示/工具描述优化建议，用离线批次评估查回归、在线 A/B 测试给出置信区间与显著性。原文：https://www.infoq.cn/article/ruCp5dFRECoLSTqSI3d9。"
+    },
+    {
+      "name": "腾讯混元发布Hy Image3.5，支撑精准可控的专业创作工作流",
+      "type": "news",
+      "platform": "量子位",
+      "url": "https://www.qbitai.com/2026/12/517675.html",
+      "summary": "腾讯混元12月17日正式发布生图模型Hy Image3.5，新增透明图生成、组图生成、视觉指代三项生产级能力，数百名设计师盲测显示文生图提升20%、图生图提升27%、多轮一致性提升近50%；API定价2K图0.20元/张，已上线元宝、WorkBuddy等多款应用。",
+      "popularity": {
+        "views": 48000,
+        "likes": 1500,
+        "comments": 180
+      },
+      "usability": {
+        "difficulty": "easy",
+        "deployment": "simple",
+        "docs_quality": "medium",
+        "requires_coding": false
+      },
+      "practicality": {
+        "scope": "wide",
+        "scenarios": [
+          "图像生成",
+          "专业创作",
+          "Agentic工作流"
+        ],
+        "maturity": "stable"
+      },
+      "freshness": {
+        "publish_date": "2026-12-17T11:24:00"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "filtered": false,
+      "total_score": 89.75,
+      "detail_scores": {
+        "popularity": 100,
+        "usability": 81.0,
+        "practicality": 78.0,
+        "freshness": 100
+      },
+      "title_zh": "腾讯混元发布 Hy Image3.5：可精准编辑的专业级生图模型",
+      "summary_zh": "12 月 17 日腾讯混元发布 Hy Image3.5，新增透明图生成、组图生成与视觉指代三项能力，设计师盲测显示文生图提升 20%、图生图提升 27%、多轮一致性提升近 50%；2K 图 API 定价 0.20 元/张，已上线元宝、WorkBuddy 等应用，适合专业视觉设计工作流。",
+      "selected_on": "2026-12-18"
+    },
+    {
+      "name": "火山引擎亮出Managed Agents！一个API搞定Agent托管",
+      "type": "news",
+      "platform": "机器之心",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-16-10",
+      "summary": "12月16日火山引擎FORCE大会发布Managed Agents，把模型适配、任务调度、状态管理、运行环境与安全治理打包成全托管AaaS服务，企业用统一Agent API即可接入不同业务系统。公测以来付费用户超1万、累计运行上千万Session，Gartner预测2027年全球AI Agent支出约650亿美元。",
+      "popularity": {
+        "views": 41000,
+        "likes": 1300,
+        "comments": 150
+      },
+      "usability": {
+        "difficulty": "easy",
+        "deployment": "simple",
+        "docs_quality": "medium",
+        "requires_coding": false
+      },
+      "practicality": {
+        "scope": "wide",
+        "scenarios": [
+          "Agent托管",
+          "企业应用",
+          "AaaS"
+        ],
+        "maturity": "stable"
+      },
+      "freshness": {
+        "publish_date": "2026-12-16T10:00:00"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "filtered": false,
+      "total_score": 89.75,
+      "detail_scores": {
+        "popularity": 100,
+        "usability": 81.0,
+        "practicality": 78.0,
+        "freshness": 100
+      },
+      "title_zh": "火山引擎推出 Managed Agents：一个 API 托管企业 Agent",
+      "summary_zh": "12 月 16 日火山引擎 FORCE 大会发布 Managed Agents，将模型适配、任务调度、状态管理、运行环境与安全治理打包为全托管 AaaS 服务，企业以统一 Agent API 接入各业务系统；公测付费用户超 1 万、累计运行上千万 Session，适合需要规模化运维 Agent 的团队。",
+      "selected_on": "2026-12-18"
+    },
+    {
+      "name": "Kimi K3退场、Flash接棒，月之暗面的新取舍？",
+      "type": "news",
+      "platform": "36氪",
+      "url": "https://36kr.com/p/4115502612612873",
+      "summary": "Kimi将于12月18日在App与Kimi Code下架K3旗舰模型，同时推出首款Flash模型，转向更注重推理效率与成本的路线。K3.1 Pro已降三成价格，DeepSeek V4.1-Flash-1214在五项测试中超其四项；Flash赛道Token消耗前十占五席，Agent时代执行效率成为竞争焦点。",
+      "popularity": {
+        "views": 51000,
+        "likes": 1600,
+        "comments": 260
+      },
+      "usability": {
+        "difficulty": "easy",
+        "deployment": "simple",
+        "docs_quality": "medium",
+        "requires_coding": false
+      },
+      "practicality": {
+        "scope": "wide",
+        "scenarios": [
+          "大模型",
+          "Flash模型",
+          "AI Agent"
+        ],
+        "maturity": "stable"
+      },
+      "freshness": {
+        "publish_date": "2026-12-17T08:07:00"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "filtered": false,
+      "total_score": 89.75,
+      "detail_scores": {
+        "popularity": 100,
+        "usability": 81.0,
+        "practicality": 78.0,
+        "freshness": 100
+      },
+      "title_zh": "Kimi 下架 K3 旗舰模型，Flash 接棒转向效率路线",
+      "summary_zh": "Kimi 将于 12 月 18 日在 App 与 Kimi Code 下架 K3 模型，同时推出首款 Flash 模型，转向更重视推理效率与调用成本的路线；DeepSeek V4.1-Flash-1214 已在多项测试中领先。对开发者而言，模型选型需重新权衡能力上限与单位 Token 成本。",
+      "selected_on": "2026-12-18"
+    },
+    {
+      "name": "Agent落地企业，火山引擎给出一揽子开箱即用方案",
+      "type": "news",
+      "platform": "InfoQ",
+      "url": "https://www.infoq.cn/news/QGgUps2xT411uZzx7NtF",
+      "summary": "12月17日火山引擎Force大会Agent主论坛提出组织级提效五步路径：员工AI助理、人机协同工作流、经验知识化、能力API化、流程固化与人才培育。泰国Dairy Queen 11天上线268家门店，试点使外卖取消损失降45.5%、蛋糕营收提升近20%。",
+      "popularity": {
+        "views": 19000,
+        "likes": 620,
+        "comments": 70
+      },
+      "usability": {
+        "difficulty": "easy",
+        "deployment": "simple",
+        "docs_quality": "medium",
+        "requires_coding": false
+      },
+      "practicality": {
+        "scope": "wide",
+        "scenarios": [
+          "企业Agent",
+          "组织提效",
+          "工作流"
+        ],
+        "maturity": "stable"
+      },
+      "freshness": {
+        "publish_date": "2026-12-17T14:00:00"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "filtered": false,
+      "total_score": 89.75,
+      "detail_scores": {
+        "popularity": 100,
+        "usability": 81.0,
+        "practicality": 78.0,
+        "freshness": 100
+      },
+      "title_zh": "火山引擎给出企业 Agent 落地五步路径",
+      "summary_zh": "12 月 17 日火山引擎 Agent 主论坛提出组织级提效五步法：员工 AI 助理、人机协同工作流、经验知识化、能力 API 化、流程固化与人才培育；泰国 Dairy Queen 11 天上线 268 家门店，试点将外卖取消损失降低 45.5%、蛋糕营收提升近 20%，适合企业架构师参考。",
+      "selected_on": "2026-12-18"
+    },
+    {
+      "name": "1200万日活背后，豆包工作是怎么走进制面车间、门店和牧场的",
+      "type": "news",
+      "platform": "InfoQ",
+      "url": "https://www.infoq.cn/news/4soYkKwRXz5vOjCYZQ5m",
+      "summary": "豆包工作上线4个月DAU破1200万，AI同事进入企业核心业务：认养一头牛四名AI同事跟进供应链，奶源余缺测算从每天4小时缩至30分钟、78%重复下单由AI完成；元气森林一名产品经理一天教会AI同事，已服务约95人。",
+      "popularity": {
+        "views": 25000,
+        "likes": 810,
+        "comments": 110
+      },
+      "usability": {
+        "difficulty": "easy",
+        "deployment": "simple",
+        "docs_quality": "medium",
+        "requires_coding": false
+      },
+      "practicality": {
+        "scope": "wide",
+        "scenarios": [
+          "企业Agent",
+          "办公自动化",
+          "供应链"
+        ],
+        "maturity": "stable"
+      },
+      "freshness": {
+        "publish_date": "2026-12-17T10:20:00"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "filtered": false,
+      "total_score": 89.75,
+      "detail_scores": {
+        "popularity": 100,
+        "usability": 81.0,
+        "practicality": 78.0,
+        "freshness": 100
+      },
+      "title_zh": "豆包工作日活破 1200 万：AI 同事进入企业核心业务",
+      "summary_zh": "豆包工作上线 4 个月 DAU 突破 1200 万，AI 同事已进入供应链、会议等核心场景：认养一头牛用 4 名 AI 同事跟进奶源到物流，测算时间从每天 4 小时降至 30 分钟、78% 重复下单由 AI 完成；元气森林一名产品经理一天教会 AI 同事后服务约 95 人。",
+      "selected_on": "2026-12-18"
     }
   ],
   "pending_items": [
@@ -6279,6 +6275,403 @@
       "detail_scores": {
         "popularity": 0.0,
         "usability": 62.0,
+        "practicality": 45.0,
+        "freshness": 100
+      }
+    },
+    {
+      "name": "DeepSeek开源昇腾推理代码之后，轮到用国产大模型反过来优化国产芯片",
+      "type": "news",
+      "platform": "量子位",
+      "url": "https://www.qbitai.com/2026/12/517805.html",
+      "summary": "无问芯穹12月17日发布开源社区EvoInf，首批开源EvoKernel、EvoInfer、EvoEngine三个Agent，可自主编写与优化算子、推理链路和专属推理引擎，完成昇腾等四大国产芯片Day0适配，GLM-5.3-Flash最高3.33倍端到端加速；国产模型DeepSeek V4-Flash优化成本不到对照模型一半。",
+      "popularity": {
+        "views": 52000,
+        "likes": 1800,
+        "comments": 210
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "simple",
+        "docs_quality": "medium",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "wide",
+        "scenarios": [
+          "国产算力",
+          "推理优化",
+          "AI智能体"
+        ],
+        "maturity": "stable"
+      },
+      "freshness": {
+        "publish_date": "2026-12-17T18:54:26"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "filtered": false,
+      "total_score": 86.75,
+      "detail_scores": {
+        "popularity": 100,
+        "usability": 69.0,
+        "practicality": 78.0,
+        "freshness": 100
+      }
+    },
+    {
+      "name": "桌面Agent产品谱系全梳理2026：十二款代表产品及八类任务",
+      "type": "news",
+      "platform": "CSDN",
+      "url": "https://www.csdn.net/article/2026-12-17/172625343",
+      "summary": "基于截至12月17日的官方资料，梳理Kimi Work、WorkBuddy、豆包工作、Claude Cowork、Codex、OpenClaw等12款桌面Agent，按本机办公、跨端接续、开发型、自托管网关四类归纳，并针对调研、文件整理、数据分析、网页操作等八类任务给出适配分析与授权边界建议。",
+      "popularity": {
+        "views": 16000,
+        "likes": 540,
+        "comments": 65
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "medium",
+        "docs_quality": "excellent",
+        "requires_coding": false
+      },
+      "practicality": {
+        "scope": "wide",
+        "scenarios": [
+          "桌面Agent",
+          "产品选型",
+          "办公自动化"
+        ],
+        "maturity": "stable"
+      },
+      "freshness": {
+        "publish_date": "2026-12-17T15:11:30"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "filtered": false,
+      "total_score": 86.75,
+      "detail_scores": {
+        "popularity": 100,
+        "usability": 69.0,
+        "practicality": 78.0,
+        "freshness": 100
+      }
+    },
+    {
+      "name": "2026年12月AI盘点：万亿参数开源、Agent连跑24小时，国产算力开始算得过来账",
+      "type": "news",
+      "platform": "掘金",
+      "url": "https://juejin.cn/post/7719865531159167011",
+      "summary": "从模型、开源、算力、应用、监管五条线盘点12月AI进展：22家厂商发布42个模型、19个开放权重；GPT-6.3 Astra持续模式可自主运行超24小时；DeepSeek开源昇腾推理代码DeepInfer；国产加速器份额差距缩至6个百分点；Token消耗正成为企业新KPI。",
+      "popularity": {
+        "views": 28000,
+        "likes": 1200,
+        "comments": 140
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "medium",
+        "docs_quality": "medium",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "wide",
+        "scenarios": [
+          "大模型",
+          "开源生态",
+          "国产算力",
+          "Agent"
+        ],
+        "maturity": "stable"
+      },
+      "freshness": {
+        "publish_date": "2026-12-17T08:00:00"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "filtered": false,
+      "total_score": 85.0,
+      "detail_scores": {
+        "popularity": 100,
+        "usability": 60.0,
+        "practicality": 80.0,
+        "freshness": 100
+      }
+    },
+    {
+      "name": "从Harness到Loop：阿福Agent小队如何处理持续涌入的线上Badcase",
+      "type": "news",
+      "platform": "InfoQ",
+      "url": "https://www.infoq.cn/article/x0Vl4gjL1QQvfMmsVVD3",
+      "summary": "蚂蚁集团阿福团队QCon分享：先用Harness让单Agent自主完成分析、改prompt、部署、验证，通过训练集/验证集分离与擂主挑战者机制防作弊；再以Loop把badcase全流程交给Agent小队，处理耗时从12.6天降至1-3天，覆盖20%线上问题，提出human on the loop的协作范式。",
+      "popularity": {
+        "views": 22000,
+        "likes": 780,
+        "comments": 95
+      },
+      "usability": {
+        "difficulty": "hard",
+        "deployment": "medium",
+        "docs_quality": "excellent",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "wide",
+        "scenarios": [
+          "Agent工程",
+          "评测防作弊",
+          "SRE"
+        ],
+        "maturity": "stable"
+      },
+      "freshness": {
+        "publish_date": "2026-12-17T09:30:00"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "filtered": false,
+      "total_score": 82.75,
+      "detail_scores": {
+        "popularity": 100,
+        "usability": 53.0,
+        "practicality": 78.0,
+        "freshness": 100
+      }
+    },
+    {
+      "name": "DeepSeek等扎堆做具身大脑，具身公司急了",
+      "type": "news",
+      "platform": "36氪",
+      "url": "https://36kr.com/p/4115786126837257",
+      "summary": "12月以来DeepSeek、MiniMax、Kimi、阶跃星辰等头部大模型公司以投资、招聘等方式密集切入具身智能，阿里、腾讯、字节此前已布局；大模型公司入场做具身大脑引发行业焦虑，具身公司人士认为在芯片、训练与人才储备上存在差距，双方最终或相向而行。",
+      "popularity": {
+        "views": 51000,
+        "likes": 1600,
+        "comments": 260
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "medium",
+        "docs_quality": "medium",
+        "requires_coding": false
+      },
+      "practicality": {
+        "scope": "wide",
+        "scenarios": [
+          "具身智能",
+          "大模型",
+          "行业动态"
+        ],
+        "maturity": "medium"
+      },
+      "freshness": {
+        "publish_date": "2026-12-17T12:12:00"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "filtered": false,
+      "total_score": 82.25,
+      "detail_scores": {
+        "popularity": 100,
+        "usability": 60.0,
+        "practicality": 69.0,
+        "freshness": 100
+      }
+    },
+    {
+      "name": "Anthropic内部曝光：5300名员工，4.3万个Agent，AI工作时长暴增500倍",
+      "type": "news",
+      "platform": "机器之心",
+      "url": "https://caifuhao.eastmoney.com/news/20261216220912450363570",
+      "summary": "Anthropic内部报告显示，至2026年10月常用Agent平台同时运行约43000个Agent、员工仅5300人，Agent工作时长较2025年底增长约500倍；提出团队扩展因子，100个Agent达95%成绩时速度约为10个Agent的10倍而Token仅多14%，并出现Agent形式主义与自我检查治理问题。",
+      "popularity": {
+        "views": 45000,
+        "likes": 1400,
+        "comments": 200
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "medium",
+        "docs_quality": "medium",
+        "requires_coding": false
+      },
+      "practicality": {
+        "scope": "wide",
+        "scenarios": [
+          "多智能体协作",
+          "Agent工程",
+          "组织提效"
+        ],
+        "maturity": "experimental"
+      },
+      "freshness": {
+        "publish_date": "2026-12-16T22:09:00"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "filtered": false,
+      "total_score": 80.0,
+      "detail_scores": {
+        "popularity": 100,
+        "usability": 60.0,
+        "practicality": 60.0,
+        "freshness": 100
+      }
+    },
+    {
+      "name": "赛力斯物理AI品牌AIROB消费级四足机器人Brio首次亮相",
+      "type": "news",
+      "platform": "量子位",
+      "url": "https://www.qbitai.com/2026/12/517780.html",
+      "summary": "12月17日火山引擎FORCE原动力大会上，赛力斯旗下物理AI品牌AIROB发布消费级四足机器人Brio，定位全能物理AI助手，依托大模型与整车工程沉淀，具备有判断、懂分寸、会积累三大能力，可在陪伴、提醒、健康、家居安防等场景主动参与生活。",
+      "popularity": {
+        "views": 33000,
+        "likes": 980,
+        "comments": 120
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "medium",
+        "docs_quality": "medium",
+        "requires_coding": false
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "具身智能",
+          "消费机器人",
+          "大模型应用"
+        ],
+        "maturity": "experimental"
+      },
+      "freshness": {
+        "publish_date": "2026-12-17T15:10:00"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "filtered": false,
+      "total_score": 76.25,
+      "detail_scores": {
+        "popularity": 100,
+        "usability": 60.0,
+        "practicality": 45.0,
+        "freshness": 100
+      }
+    },
+    {
+      "name": "7分钟：机器人长程能力暴涨10倍，π1模型问世",
+      "type": "news",
+      "platform": "机器之心",
+      "url": "https://finance.sina.com.cn/roll/2026-12-17/doc-inkekxiu6551843.shtml",
+      "summary": "12月16日Physical Intelligence发布新一代机器人基础模型π1，以Qwen3-8B为起点、视觉编码器从零训练，提出动作原生预训练；可自主完成长达6分53秒任务，长程测试每小时成功9.8个任务（对照组3.4个），并具零样本跨本体泛化能力，公司同期完成超15亿美元融资。",
+      "popularity": {
+        "views": 38000,
+        "likes": 1150,
+        "comments": 130
+      },
+      "usability": {
+        "difficulty": "hard",
+        "deployment": "medium",
+        "docs_quality": "medium",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "具身智能",
+          "机器人基础模型",
+          "VLA"
+        ],
+        "maturity": "experimental"
+      },
+      "freshness": {
+        "publish_date": "2026-12-17T08:03:05"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "filtered": false,
+      "total_score": 72.25,
+      "detail_scores": {
+        "popularity": 100,
+        "usability": 44.0,
+        "practicality": 45.0,
+        "freshness": 100
+      }
+    },
+    {
+      "name": "清华博士后联手GPT-6.3，挑战41年椭圆曲线难题，10小时找出新解",
+      "type": "news",
+      "platform": "36氪",
+      "url": "https://36kr.com/p/4115573397309184",
+      "summary": "12月17日清华博士后张凯羿公开37页论文，借助GPT-6.3 Astra开启32个子智能体，10小时找到求解椭圆曲线离散对数的全新经典算法，核心结论有Lean 4形式化证明；论文标注主要由AI生成、人类理解程度无，引发密码学界讨论，但新算法理论计算量仍远慢于传统方法。",
+      "popularity": {
+        "views": 62000,
+        "likes": 2100,
+        "comments": 340
+      },
+      "usability": {
+        "difficulty": "hard",
+        "deployment": "medium",
+        "docs_quality": "medium",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "AI for Science",
+          "多智能体",
+          "密码学"
+        ],
+        "maturity": "experimental"
+      },
+      "freshness": {
+        "publish_date": "2026-12-17T08:33:00"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "filtered": false,
+      "total_score": 72.25,
+      "detail_scores": {
+        "popularity": 100,
+        "usability": 44.0,
         "practicality": 45.0,
         "freshness": 100
       }
