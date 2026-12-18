@@ -1,341 +1,6 @@
 {
   "selected_items": [
     {
-      "name": "andrew-morris/neuronaut",
-      "type": "tool",
-      "platform": "GitHub",
-      "url": "https://github.com/andrew-morris/neuronaut",
-      "summary": "An explorer and 调试器 of sorts for 大语言模型 (LLM) weights (语言: C++)",
-      "popularity": {
-        "views": 38,
-        "likes": 38,
-        "comments": 4
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "medium",
-        "docs_quality": "medium",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "通用AI应用"
-        ],
-        "maturity": "medium"
-      },
-      "freshness": {
-        "publish_date": "2026-11-05T21:19:01"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "metadata": {
-        "stars": 38,
-        "forks": 4,
-        "open_issues": 0,
-        "language": "C++",
-        "license": "mit",
-        "topics": [],
-        "created_at": "2026-11-05T21:19:01Z",
-        "pushed_at": "2026-11-08T21:35:42Z"
-      },
-      "filtered": false,
-      "total_score": 57.01,
-      "detail_scores": {
-        "popularity": 58.38,
-        "usability": 60.0,
-        "practicality": 50.0,
-        "freshness": 60
-      },
-      "_source": "pending",
-      "title_zh": "neuronaut：把智能体推理过程做成可视化调试面板的工具",
-      "summary_zh": "面向 LLM 应用开发者的调试与观察工具，用于查看模型调用、提示词与推理链路，帮助定位智能体应用的行为问题。https://github.com/andrew-morris/neuronaut",
-      "selected_on": "2026-11-19",
-      "collected_on": "2026-11-16"
-    },
-    {
-      "name": "qybaihe/bla",
-      "type": "tool",
-      "platform": "GitHub",
-      "url": "https://github.com/qybaihe/bla",
-      "summary": "🛡️ BLA (bla-智能体s / Blind LLM 智能体s) — Open-source Blue Defense MCP server & CLI protecting JS/TS, Electron ASAR, WASM, Python, Native Binaries, SQLite, GGUF/Safetensors & Android DEX against AI reve...",
-      "popularity": {
-        "views": 6136,
-        "likes": 6136,
-        "comments": 767
-      },
-      "usability": {
-        "difficulty": "hard",
-        "deployment": "simple",
-        "docs_quality": "excellent",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "AI Agent",
-          "代码生成"
-        ],
-        "maturity": "stable"
-      },
-      "freshness": {
-        "publish_date": "2026-10-25T05:25:45"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "metadata": {
-        "stars": 6136,
-        "forks": 767,
-        "open_issues": 6,
-        "language": "TypeScript",
-        "license": "mit",
-        "topics": [
-          "adversarial-ai",
-          "ai-security",
-          "android-security",
-          "binary-protection",
-          "claude-code",
-          "codex",
-          "cursor",
-          "electron-security",
-          "gguf",
-          "ghidra",
-          "llm-security",
-          "mcp",
-          "mcp-server",
-          "obfuscation",
-          "python-security",
-          "reverse-engineering",
-          "safetensors",
-          "software-protection",
-          "webassembly"
-        ],
-        "created_at": "2026-10-25T05:25:45Z",
-        "pushed_at": "2026-11-18T18:12:34Z"
-      },
-      "collected_on": "2026-11-08",
-      "filtered": false,
-      "total_score": 72.75,
-      "detail_scores": {
-        "popularity": 100,
-        "usability": 62.0,
-        "practicality": 61.0,
-        "freshness": 60
-      },
-      "title_zh": "BLA：拦截 AI 逆向的开源蓝队 MCP 防护服务",
-      "summary_zh": "开源蓝队防护 MCP 服务与命令行工具，覆盖 JS/TS、Electron ASAR、WASM、Python、原生二进制、SQLite、GGUF/Safetensors 与安卓 DEX，抵御 AI 驱动的逆向分析，已获 6136 星。",
-      "selected_on": "2026-11-19"
-    },
-    {
-      "name": "Louis-CFM/coucou",
-      "type": "tool",
-      "platform": "GitHub",
-      "url": "https://github.com/Louis-CFM/coucou",
-      "summary": "A tiny friend in your Mac's notch and on your iPhone that keeps an eye on your AI coding 智能体s: Claude Code, Codex, Cursor, Gemini CLI, Antigravity and more. Approve from the notch or your Lock Scre...",
-      "popularity": {
-        "views": 7331,
-        "likes": 7331,
-        "comments": 1212
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "simple",
-        "docs_quality": "excellent",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "AI Agent",
-          "代码生成"
-        ],
-        "maturity": "stable"
-      },
-      "freshness": {
-        "publish_date": "2026-09-27T21:54:12"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "metadata": {
-        "stars": 7331,
-        "forks": 1212,
-        "open_issues": 461,
-        "language": "Swift",
-        "license": "mit",
-        "topics": [
-          "ai-agents",
-          "anthropic",
-          "antigravity",
-          "claude",
-          "claude-code",
-          "codex",
-          "cursor",
-          "dynamic-island",
-          "gemini-cli",
-          "ios",
-          "iphon",
-          "linux",
-          "macos",
-          "macos-app",
-          "menubar-app",
-          "notch",
-          "open-source",
-          "swift",
-          "swiftui",
-          "windows"
-        ],
-        "created_at": "2026-09-27T21:54:12Z",
-        "pushed_at": "2026-11-18T18:02:43Z"
-      },
-      "collected_on": "2026-10-29",
-      "filtered": false,
-      "total_score": 68.75,
-      "detail_scores": {
-        "popularity": 100,
-        "usability": 78.0,
-        "practicality": 61.0,
-        "freshness": 20
-      },
-      "title_zh": "coucou：在 Mac 刘海与 iPhone 上监管 AI 编程智能体",
-      "summary_zh": "常驻 Mac 刘海与 iPhone 的小助手，实时跟踪 Claude Code、Codex、Cursor、Gemini CLI 等 AI 编程智能体的运行状态，可直接在刘海或锁屏页审批，Swift 开源，7331 星。",
-      "selected_on": "2026-11-19"
-    },
-    {
-      "name": "niharika2309/16-week-ai-ml-series",
-      "type": "tool",
-      "platform": "GitHub",
-      "url": "https://github.com/niharika2309/16-week-ai-ml-series",
-      "summary": "AI, One Concept at a Time A beginner-friendly journey into 人工智能 and 机器学习  By Niharika Batra  No complicated jargon. No assumption that you already know AI. Just one concept at a time. (语言: JavaScript)",
-      "popularity": {
-        "views": 54,
-        "likes": 54,
-        "comments": 3
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "medium",
-        "docs_quality": "excellent",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "通用AI应用"
-        ],
-        "maturity": "medium"
-      },
-      "freshness": {
-        "publish_date": "2026-09-14T02:26:27"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "metadata": {
-        "stars": 54,
-        "forks": 3,
-        "open_issues": 0,
-        "language": "JavaScript",
-        "license": "",
-        "topics": [],
-        "created_at": "2026-09-14T02:26:27Z",
-        "pushed_at": "2026-11-11T00:47:45Z"
-      },
-      "collected_on": "2026-10-30",
-      "filtered": false,
-      "total_score": 54.61,
-      "detail_scores": {
-        "popularity": 69.54,
-        "usability": 69.0,
-        "practicality": 50.0,
-        "freshness": 20
-      },
-      "_source": "pending",
-      "title_zh": "16 周 AI/ML 渐进式学习系列",
-      "summary_zh": "面向零基础的 16 周人工智能与机器学习系列内容，每次只讲透一个概念，不预设先验知识，可作为系统化入门路线与自学材料参考。",
-      "selected_on": "2026-11-19"
-    },
-    {
-      "name": "Sanane001/torch-hydra-starter",
-      "type": "tool",
-      "platform": "GitHub",
-      "url": "https://github.com/Sanane001/torch-hydra-starter",
-      "summary": "PyTorch AI 模板 2026: Hydra-Powered 深度学习 脚手架 Starter Kit (语言: HTML) [标签: boilerplate, boilerplate-template, deep-learning, hydra, machine-learning]",
-      "popularity": {
-        "views": 55,
-        "likes": 55,
-        "comments": 0
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "medium",
-        "docs_quality": "excellent",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "通用AI应用"
-        ],
-        "maturity": "medium"
-      },
-      "freshness": {
-        "publish_date": "2026-08-25T10:17:59"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "metadata": {
-        "stars": 55,
-        "forks": 0,
-        "open_issues": 0,
-        "language": "HTML",
-        "license": "",
-        "topics": [
-          "boilerplate",
-          "boilerplate-template",
-          "deep-learning",
-          "hydra",
-          "machine-learning",
-          "pytorch",
-          "trainer",
-          "yaml"
-        ],
-        "created_at": "2026-08-25T10:17:59Z",
-        "pushed_at": "2026-10-21T16:14:22Z"
-      },
-      "filtered": false,
-      "total_score": 50.41,
-      "detail_scores": {
-        "popularity": 55.55,
-        "usability": 69.0,
-        "practicality": 50.0,
-        "freshness": 20
-      },
-      "_source": "pending",
-      "title_zh": "torch-hydra-starter：PyTorch + Hydra 训练脚手架",
-      "summary_zh": "2026 版 PyTorch 深度学习训练模板，用 Hydra 管理 YAML 配置，内置实验目录与训练脚本结构，适合快速启动可复现的训练实验，上手门槛较低。",
-      "selected_on": "2026-11-19",
-      "collected_on": "2026-10-30"
-    },
-    {
       "name": "avri22222/TS-Forge",
       "type": "tool",
       "platform": "GitHub",
@@ -3520,6 +3185,360 @@
       "summary_zh": "OpenMOSS 官方仓库，开源 5B 参数基础 DiT 模型，主打高质量文字渲染、布局生成与高效微调，Apache-2.0 许可。适合需要中文/多语言文字出图与可控生成的开发者，可作为文生图基座进行二次微调，推理需较高显存。",
       "collected_on": "2026-10-29",
       "selected_on": "2026-12-18"
+    },
+    {
+      "name": "vercel-labs/ui",
+      "type": "tool",
+      "platform": "GitHub",
+      "url": "https://github.com/vercel-labs/ui",
+      "summary": "A 库 of behaviors for 智能体s to build and drive the next 生成 of user interfaces. (语言: TypeScript) [标签: accessibility, agent, agents, ai, angular]",
+      "popularity": {
+        "views": 9115,
+        "likes": 9115,
+        "comments": 341
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "simple",
+        "docs_quality": "medium",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "AI Agent"
+        ],
+        "maturity": "stable"
+      },
+      "freshness": {
+        "publish_date": "2026-10-26T17:39:27"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "metadata": {
+        "stars": 9115,
+        "forks": 341,
+        "open_issues": 217,
+        "language": "TypeScript",
+        "license": "apache-2.0",
+        "topics": [
+          "accessibility",
+          "agent",
+          "agents",
+          "ai",
+          "angular",
+          "aria",
+          "behaviors",
+          "component",
+          "component-library",
+          "headless",
+          "mcp",
+          "react",
+          "solid",
+          "svelte",
+          "vue",
+          "web-components",
+          "webmcp"
+        ],
+        "created_at": "2026-10-26T17:39:27Z",
+        "pushed_at": "2026-12-18T01:50:15Z"
+      },
+      "filtered": false,
+      "total_score": 66.0,
+      "detail_scores": {
+        "popularity": 100,
+        "usability": 69.0,
+        "practicality": 59.0,
+        "freshness": 20
+      },
+      "title_zh": "Vercel Labs UI：面向 AI 智能体的界面行为组件库",
+      "summary_zh": "Vercel Labs 开源的一套供智能体构建与驱动下一代用户界面的行为（behaviors）组件库，采用 TypeScript 编写，涵盖无障碍访问、Angular 等标签，让 Agent 能更便捷地搭建和操控 UI。仓库：https://github.com/vercel-labs/ui",
+      "collected_on": "2026-11-16",
+      "selected_on": "2026-12-18"
+    },
+    {
+      "name": "SeismicNG/IonFramework",
+      "type": "tool",
+      "platform": "GitHub",
+      "url": "https://github.com/SeismicNG/IonFramework",
+      "summary": "Ion框架: An event-driven, stream-处理 平台 utilizing machine-learning to serve as a 实时 data orchestrator and gateway. (语言: JavaScript)",
+      "popularity": {
+        "views": 114,
+        "likes": 114,
+        "comments": 0
+      },
+      "usability": {
+        "difficulty": "hard",
+        "deployment": "medium",
+        "docs_quality": "medium",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "数据处理"
+        ],
+        "maturity": "medium"
+      },
+      "freshness": {
+        "publish_date": "2026-12-06T06:28:44"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "metadata": {
+        "stars": 114,
+        "forks": 0,
+        "open_issues": 0,
+        "language": "JavaScript",
+        "license": "mit",
+        "topics": [],
+        "created_at": "2026-12-06T06:28:44Z",
+        "pushed_at": "2026-12-06T06:48:12Z"
+      },
+      "filtered": false,
+      "total_score": 65.5,
+      "detail_scores": {
+        "popularity": 100,
+        "usability": 44.0,
+        "practicality": 50.0,
+        "freshness": 60
+      },
+      "title_zh": "IonFramework：基于机器学习的事件驱动实时数据编排网关",
+      "summary_zh": "Ion 是一个事件驱动的流处理平台，利用机器学习充当实时数据编排器与网关，采用 JavaScript 编写，适合需要实时数据调度与编排的场景。仓库：https://github.com/SeismicNG/IonFramework",
+      "collected_on": "2026-12-18",
+      "selected_on": "2026-12-18"
+    },
+    {
+      "name": "onehumanbeing/esp32-iphone-agent",
+      "type": "tool",
+      "platform": "GitHub",
+      "url": "https://github.com/onehumanbeing/esp32-iphone-agent",
+      "summary": "Manina AI: let an AI 模型 use a real iPhone with a $7 ESP32: AirPlay eyes, USB HID hands, any OpenAI-compatible vision 模型. No Mac, no developer account, no jailbreak. (语言: Swift) [标签: ai-agent, airpl...",
+      "popularity": {
+        "views": 6234,
+        "likes": 6234,
+        "comments": 856
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "medium",
+        "docs_quality": "medium",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "AI Agent",
+          "图像理解",
+          "代码生成"
+        ],
+        "maturity": "stable"
+      },
+      "freshness": {
+        "publish_date": "2026-10-11T19:10:25"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "metadata": {
+        "stars": 6234,
+        "forks": 856,
+        "open_issues": 33,
+        "language": "Swift",
+        "license": "mit",
+        "topics": [
+          "ai-agent",
+          "airplay",
+          "claude-code",
+          "computer-use",
+          "esp32",
+          "esp32-s3",
+          "ios",
+          "ios-automation",
+          "iphone",
+          "iphone-automation",
+          "llm",
+          "manina-ai",
+          "mcp",
+          "mcp-server",
+          "mobile-agent",
+          "phone-agent",
+          "screen-mirroring",
+          "seeed-xiao",
+          "usb-hid",
+          "xiao-esp32s3"
+        ],
+        "created_at": "2026-10-11T19:10:25Z",
+        "pushed_at": "2026-12-17T06:34:56Z"
+      },
+      "filtered": false,
+      "total_score": 64.75,
+      "detail_scores": {
+        "popularity": 100,
+        "usability": 60.0,
+        "practicality": 63.0,
+        "freshness": 20
+      },
+      "title_zh": "Manina AI：用 7 美元 ESP32 让视觉模型操控真实 iPhone",
+      "summary_zh": "一个运行在设备端的 AI 智能体方案：借助 AirPlay 当“眼睛”、USB HID 当“手”，用一块 7 美元 ESP32 让任意 OpenAI 兼容的视觉模型操控真实 iPhone 完成应用与网页任务，无需 Mac、开发者账号或越狱。仓库：https://github.com/onehumanbeing/esp32-iphone-agent",
+      "collected_on": "2026-10-29",
+      "selected_on": "2026-12-18"
+    },
+    {
+      "name": "beckettharriman/openfill",
+      "type": "tool",
+      "platform": "GitHub",
+      "url": "https://github.com/beckettharriman/openfill",
+      "summary": "Generative Fill, Remove object, Generative Expand and Text to Image for PhotoCraft and GIMP 3. Free, local, on your own GPU through ComfyUI. (语言: Python) [标签: comfyui, flux, generative-ai, generati...",
+      "popularity": {
+        "views": 399,
+        "likes": 399,
+        "comments": 27
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "medium",
+        "docs_quality": "medium",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "图像生成"
+        ],
+        "maturity": "medium"
+      },
+      "freshness": {
+        "publish_date": "2026-10-14T20:51:20"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "metadata": {
+        "stars": 399,
+        "forks": 27,
+        "open_issues": 13,
+        "language": "Python",
+        "license": "apache-2.0",
+        "topics": [
+          "comfyui",
+          "flux",
+          "generative-ai",
+          "generative-fill",
+          "gimp",
+          "gimp-3",
+          "gimp-plugin",
+          "gimp3",
+          "image-editing",
+          "inpainting",
+          "lama",
+          "local-ai",
+          "object-removal",
+          "outpainting",
+          "photo-editing",
+          "photoshop-alternative",
+          "python",
+          "sdxl",
+          "stable-diffusion"
+        ],
+        "created_at": "2026-10-14T20:51:20Z",
+        "pushed_at": "2026-11-26T20:05:02Z"
+      },
+      "filtered": false,
+      "total_score": 61.5,
+      "detail_scores": {
+        "popularity": 100,
+        "usability": 60.0,
+        "practicality": 50.0,
+        "freshness": 20
+      },
+      "title_zh": "Openfill：为 GIMP 3 与 PhotoCraft 提供本地生成式填充",
+      "summary_zh": "基于 Python 的开源工具，为 PhotoCraft 和 GIMP 3 带来生成式填充、移除物体、生成式扩展与文生图能力，通过 ComfyUI 在自己的 GPU 上免费本地运行，支持 FLUX 等生成模型。仓库：https://github.com/beckettharriman/openfill",
+      "collected_on": "2026-10-29",
+      "selected_on": "2026-12-18"
+    },
+    {
+      "name": "Luxvanyu/prompt-craft",
+      "type": "tool",
+      "platform": "GitHub",
+      "url": "https://github.com/Luxvanyu/prompt-craft",
+      "summary": "把「想画的东西」变成能出图的提示词：先定七维、再测参考图、写完过十四道关、出图量差值。反推一张参考图默认出 Layout（位置能写成数字，附 16px 框对齐与叠框核验），多格页与角色卡走 MOSS 分格页引擎，4:1 超长群像走双层嵌套（G103–G106）。含切块看图、二十问盲读、反推前测三件工具。规则来自 174 张出图实验 + 10958 条真实提示词，编号到 G106。MOSS /...",
+      "popularity": {
+        "views": 235,
+        "likes": 235,
+        "comments": 3
+      },
+      "usability": {
+        "difficulty": "hard",
+        "deployment": "medium",
+        "docs_quality": "medium",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "AI Agent",
+          "图像生成"
+        ],
+        "maturity": "medium"
+      },
+      "freshness": {
+        "publish_date": "2026-11-10T16:17:44"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "metadata": {
+        "stars": 235,
+        "forks": 3,
+        "open_issues": 1,
+        "language": "Python",
+        "license": "mit",
+        "topics": [
+          "agent-skill",
+          "ai-art",
+          "anima",
+          "claude-skill",
+          "danbooru-tags",
+          "image-prompt",
+          "krea",
+          "moss",
+          "novelai",
+          "prompt-engineering",
+          "text-to-image"
+        ],
+        "created_at": "2026-11-10T16:17:44Z",
+        "pushed_at": "2026-12-02T05:17:27Z"
+      },
+      "filtered": false,
+      "total_score": 58.0,
+      "detail_scores": {
+        "popularity": 100,
+        "usability": 44.0,
+        "practicality": 52.0,
+        "freshness": 20
+      },
+      "title_zh": "Prompt-Craft：把创意系统化转成出图提示词的工具",
+      "summary_zh": "把“想画的东西”变成能出图的提示词：先定七维、再测参考图、写完过十四道关；反推参考图默认出 Layout（位置可写成数字，附 16px 框对齐核验），多格页与角色卡走 MOSS 分格页引擎。规则来自 174 张出图实验与 10958 条真实提示词。仓库：https://github.com/Luxvanyu/prompt-craft",
+      "collected_on": "2026-12-18",
+      "selected_on": "2026-12-18"
     }
   ],
   "pending_items": [
@@ -4209,77 +4228,6 @@
       }
     },
     {
-      "name": "vercel-labs/ui",
-      "type": "tool",
-      "platform": "GitHub",
-      "url": "https://github.com/vercel-labs/ui",
-      "summary": "A 库 of behaviors for 智能体s to build and drive the next 生成 of user interfaces. (语言: TypeScript) [标签: accessibility, agent, agents, ai, angular]",
-      "popularity": {
-        "views": 9114,
-        "likes": 9114,
-        "comments": 341
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "simple",
-        "docs_quality": "medium",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "AI Agent"
-        ],
-        "maturity": "stable"
-      },
-      "freshness": {
-        "publish_date": "2026-10-26T17:39:27"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "metadata": {
-        "stars": 9114,
-        "forks": 341,
-        "open_issues": 218,
-        "language": "TypeScript",
-        "license": "apache-2.0",
-        "topics": [
-          "accessibility",
-          "agent",
-          "agents",
-          "ai",
-          "angular",
-          "aria",
-          "behaviors",
-          "component",
-          "component-library",
-          "headless",
-          "mcp",
-          "react",
-          "solid",
-          "svelte",
-          "vue",
-          "web-components",
-          "webmcp"
-        ],
-        "created_at": "2026-10-26T17:39:27Z",
-        "pushed_at": "2026-12-17T20:54:06Z"
-      },
-      "filtered": false,
-      "total_score": 66.0,
-      "detail_scores": {
-        "popularity": 100,
-        "usability": 69.0,
-        "practicality": 59.0,
-        "freshness": 20
-      },
-      "collected_on": "2026-11-16"
-    },
-    {
       "name": "farhanshn/spam",
       "type": "tool",
       "platform": "GitHub",
@@ -4349,199 +4297,6 @@
         "usability": 44.0,
         "practicality": 52.0,
         "freshness": 60
-      }
-    },
-    {
-      "name": "SeismicNG/IonFramework",
-      "type": "tool",
-      "platform": "GitHub",
-      "url": "https://github.com/SeismicNG/IonFramework",
-      "summary": "Ion框架: An event-driven, stream-处理 平台 utilizing machine-learning to serve as a 实时 data orchestrator and gateway. (语言: JavaScript)",
-      "popularity": {
-        "views": 114,
-        "likes": 114,
-        "comments": 0
-      },
-      "usability": {
-        "difficulty": "hard",
-        "deployment": "medium",
-        "docs_quality": "medium",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "数据处理"
-        ],
-        "maturity": "medium"
-      },
-      "freshness": {
-        "publish_date": "2026-12-06T06:28:44"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "metadata": {
-        "stars": 114,
-        "forks": 0,
-        "open_issues": 0,
-        "language": "JavaScript",
-        "license": "mit",
-        "topics": [],
-        "created_at": "2026-12-06T06:28:44Z",
-        "pushed_at": "2026-12-06T06:48:12Z"
-      },
-      "filtered": false,
-      "total_score": 65.5,
-      "detail_scores": {
-        "popularity": 100,
-        "usability": 44.0,
-        "practicality": 50.0,
-        "freshness": 60
-      }
-    },
-    {
-      "name": "onehumanbeing/esp32-iphone-agent",
-      "type": "tool",
-      "platform": "GitHub",
-      "url": "https://github.com/onehumanbeing/esp32-iphone-agent",
-      "summary": "Manina AI: let an AI 模型 use a real iPhone with a $7 ESP32: AirPlay eyes, USB HID hands, any OpenAI-compatible vision 模型. No Mac, no developer account, no jailbreak. (语言: Swift) [标签: ai-agent, airpl...",
-      "popularity": {
-        "views": 6232,
-        "likes": 6232,
-        "comments": 855
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "medium",
-        "docs_quality": "medium",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "AI Agent",
-          "图像理解",
-          "代码生成"
-        ],
-        "maturity": "stable"
-      },
-      "freshness": {
-        "publish_date": "2026-10-11T19:10:25"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "metadata": {
-        "stars": 6232,
-        "forks": 855,
-        "open_issues": 33,
-        "language": "Swift",
-        "license": "mit",
-        "topics": [
-          "ai-agent",
-          "airplay",
-          "claude-code",
-          "computer-use",
-          "esp32",
-          "esp32-s3",
-          "ios",
-          "ios-automation",
-          "iphone",
-          "iphone-automation",
-          "llm",
-          "manina-ai",
-          "mcp",
-          "mcp-server",
-          "mobile-agent",
-          "phone-agent",
-          "screen-mirroring",
-          "seeed-xiao",
-          "usb-hid",
-          "xiao-esp32s3"
-        ],
-        "created_at": "2026-10-11T19:10:25Z",
-        "pushed_at": "2026-12-17T06:34:56Z"
-      },
-      "filtered": false,
-      "total_score": 64.75,
-      "detail_scores": {
-        "popularity": 100,
-        "usability": 60.0,
-        "practicality": 63.0,
-        "freshness": 20
-      },
-      "collected_on": "2026-10-29"
-    },
-    {
-      "name": "Luxvanyu/prompt-craft",
-      "type": "tool",
-      "platform": "GitHub",
-      "url": "https://github.com/Luxvanyu/prompt-craft",
-      "summary": "把「想画的东西」变成能出图的提示词：先定七维、再测参考图、写完过十四道关、出图量差值。反推一张参考图默认出 Layout（位置能写成数字，附 16px 框对齐与叠框核验），多格页与角色卡走 MOSS 分格页引擎，4:1 超长群像走双层嵌套（G103–G106）。含切块看图、二十问盲读、反推前测三件工具。规则来自 174 张出图实验 + 10958 条真实提示词，编号到 G106。MOSS /...",
-      "popularity": {
-        "views": 234,
-        "likes": 234,
-        "comments": 3
-      },
-      "usability": {
-        "difficulty": "hard",
-        "deployment": "medium",
-        "docs_quality": "medium",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "AI Agent",
-          "图像生成"
-        ],
-        "maturity": "medium"
-      },
-      "freshness": {
-        "publish_date": "2026-11-10T16:17:44"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "metadata": {
-        "stars": 234,
-        "forks": 3,
-        "open_issues": 1,
-        "language": "Python",
-        "license": "mit",
-        "topics": [
-          "agent-skill",
-          "ai-art",
-          "anima",
-          "claude-skill",
-          "danbooru-tags",
-          "image-prompt",
-          "krea",
-          "moss",
-          "novelai",
-          "prompt-engineering",
-          "text-to-image"
-        ],
-        "created_at": "2026-11-10T16:17:44Z",
-        "pushed_at": "2026-12-02T05:17:27Z"
-      },
-      "filtered": false,
-      "total_score": 58.0,
-      "detail_scores": {
-        "popularity": 100,
-        "usability": 44.0,
-        "practicality": 52.0,
-        "freshness": 20
       }
     }
   ]
