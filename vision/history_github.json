@@ -1,331 +1,6 @@
 {
   "selected_items": [
     {
-      "name": "patrasc237/EEG-DL",
-      "type": "tool",
-      "platform": "GitHub",
-      "url": "https://github.com/patrasc237/EEG-DL",
-      "summary": "A 深度学习 库 for EEG signal 分类, with 26 network architectures. (语言: Python) [标签: classification, deep-learning, eeg, neuroscience, python]",
-      "popularity": {
-        "views": 49,
-        "likes": 49,
-        "comments": 0
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "simple",
-        "docs_quality": "medium",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "图像分类",
-          "深度学习"
-        ],
-        "maturity": "medium"
-      },
-      "freshness": {
-        "publish_date": "2026-11-05T14:19:24"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "metadata": {
-        "stars": 49,
-        "forks": 0,
-        "open_issues": 0,
-        "language": "Python",
-        "license": "mit",
-        "topics": [
-          "classification",
-          "deep-learning",
-          "eeg",
-          "neuroscience",
-          "python",
-          "tensorflow"
-        ],
-        "created_at": "2026-11-05T14:19:24Z",
-        "pushed_at": "2026-11-05T14:19:48Z"
-      },
-      "collected_on": "2026-11-05",
-      "filtered": false,
-      "total_score": 57.1,
-      "detail_scores": {
-        "popularity": 49.49000000000001,
-        "usability": 69.0,
-        "practicality": 52.0,
-        "freshness": 60
-      },
-      "title_zh": "EEG-DL：集成 26 种深度网络的脑电信号分类库",
-      "summary_zh": "面向 EEG 脑电信号分类的深度学习工具箱，内置 26 种网络架构并提供统一的训练与评测流程，可用于跨架构复现与基线对比（Python / TensorFlow，MIT 协议）。需要注意它属于时序生理信号建模，与机器视觉、工业检测主线关系较弱，只做 CV 项目的团队可直接跳过；文档给出结构列表与使用示例，但要接自己的数据仍需改写预处理与标签映射。",
-      "selected_on": "2026-11-19"
-    },
-    {
-      "name": "zfkarl/MedJev",
-      "type": "tool",
-      "platform": "GitHub",
-      "url": "https://github.com/zfkarl/MedJev",
-      "summary": "MedJev: A System One Vision-Language Decision 模型 for Fast and Effective Medical Image Understanding (语言: Python)",
-      "popularity": {
-        "views": 27,
-        "likes": 27,
-        "comments": 0
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "medium",
-        "docs_quality": "medium",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "视觉语言模型",
-          "医学影像"
-        ],
-        "maturity": "medium"
-      },
-      "freshness": {
-        "publish_date": "2026-11-14T08:47:11"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "metadata": {
-        "stars": 27,
-        "forks": 0,
-        "open_issues": 0,
-        "language": "Python",
-        "license": "mit",
-        "topics": [],
-        "created_at": "2026-11-14T08:47:11Z",
-        "pushed_at": "2026-11-14T21:49:27Z"
-      },
-      "collected_on": "2026-11-18",
-      "filtered": false,
-      "total_score": 52.18,
-      "detail_scores": {
-        "popularity": 27.270000000000003,
-        "usability": 60.0,
-        "practicality": 52.0,
-        "freshness": 80
-      },
-      "title_zh": "MedJev：走“系统一”路线的视觉-语言医学影像决策模型",
-      "summary_zh": "论文 MedJev 的开源实现，用视觉-语言模型做快速医学影像理解与决策，强调即时判断（System One）而非长链推理，以换取更低的阅片延迟。适合医疗影像 + VLM 方向做算法验证与延迟优化参考；项目较新、Stars 少，代码仍在早期阶段，二次开发前建议先确认评测脚本、数据格式与权重可得性。",
-      "selected_on": "2026-11-19"
-    },
-    {
-      "name": "Bejochan/pokemon-card-value-analytic-tool",
-      "type": "tool",
-      "platform": "GitHub",
-      "url": "https://github.com/Bejochan/pokemon-card-value-analytic-tool",
-      "summary": "实时 计算机视觉 & fair value analytic suite for Pokémon TCG. Features sub-millisecond card identification (OpenAI CLIP + FAISS), automated 缺陷 grading (YOLOv8), daily market price 跟踪 (Supabase), and dynami...",
-      "popularity": {
-        "views": 28,
-        "likes": 28,
-        "comments": 2
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "simple",
-        "docs_quality": "excellent",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "缺陷检测",
-          "目标跟踪"
-        ],
-        "maturity": "medium"
-      },
-      "freshness": {
-        "publish_date": "2026-09-01T03:52:46"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "metadata": {
-        "stars": 28,
-        "forks": 2,
-        "open_issues": 1,
-        "language": "Jupyter Notebook",
-        "license": "",
-        "topics": [
-          "analytics",
-          "computer-vision",
-          "data-science",
-          "pokemon-tcg"
-        ],
-        "created_at": "2026-09-01T03:52:46Z",
-        "pushed_at": "2026-11-18T03:01:18Z"
-      },
-      "collected_on": "2026-11-18",
-      "filtered": false,
-      "total_score": 47.98,
-      "detail_scores": {
-        "popularity": 38.28,
-        "usability": 78.0,
-        "practicality": 52.0,
-        "freshness": 20
-      },
-      "title_zh": "宝可梦卡牌工具链：CLIP 检索识别 + YOLOv8 缺陷分级 + 行情跟踪",
-      "summary_zh": "一套实时计算机视觉与公允估值分析套件：用 OpenAI CLIP + FAISS 做亚毫秒级卡牌识别检索，用 YOLOv8 自动完成品相/缺陷分级，再通过 Supabase 每日跟踪行情并动态估值。对“检索式识别 + 检测分级 + 业务数据回写”这条视觉工程化链路有直接参考价值；以 Jupyter Notebook 组织，场景垂直于 TCG 卡牌，迁移到工业质检需替换检测模型、标注体系与阈值策略。",
-      "selected_on": "2026-11-19"
-    },
-    {
-      "name": "General-Sequences/sequence-ai",
-      "type": "tool",
-      "platform": "GitHub",
-      "url": "https://github.com/General-Sequences/sequence-ai",
-      "summary": "SequenceLink: 开源 serving for robot policies on remote GPUs, verified with openpi, LeRobot, GR00T and Octo. An 推理 layer (CUDA graphs with the same outputs, replicas) and a network layer (a robot's c...",
-      "popularity": {
-        "views": 30,
-        "likes": 30,
-        "comments": 0
-      },
-      "usability": {
-        "difficulty": "hard",
-        "deployment": "simple",
-        "docs_quality": "medium",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "视觉-语言-动作",
-          "视觉语言模型",
-          "机器人视觉"
-        ],
-        "maturity": "medium"
-      },
-      "freshness": {
-        "publish_date": "2026-11-17T00:14:54"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "metadata": {
-        "stars": 30,
-        "forks": 0,
-        "open_issues": 0,
-        "language": "Python",
-        "license": "apache-2.0",
-        "topics": [
-          "action-chunking",
-          "batching",
-          "cuda-graphs",
-          "gr00t",
-          "inference",
-          "latency",
-          "lerobot",
-          "openpi",
-          "policy-serving",
-          "python",
-          "pytorch",
-          "remote-inference",
-          "robot-learning",
-          "robotics",
-          "scheduling",
-          "sdk",
-          "sequencelink",
-          "vision-language-action",
-          "vla",
-          "websocket"
-        ],
-        "created_at": "2026-11-17T00:14:54Z",
-        "pushed_at": "2026-11-20T04:50:25Z"
-      },
-      "filtered": false,
-      "total_score": 51.84,
-      "detail_scores": {
-        "popularity": 30.299999999999997,
-        "usability": 53.0,
-        "practicality": 54.0,
-        "freshness": 80
-      },
-      "collected_on": "2026-11-20",
-      "selected_on": "2026-11-21",
-      "title_zh": "SequenceLink：机器人策略的远程 GPU 推理服务层",
-      "summary_zh": "开源 SequenceLink，为跑在远程 GPU 上的机器人策略提供低延迟 serving，已在 openpi、LeRobot、GR00T、Octo 上验证：推理层用 CUDA Graph 复用同批输出与副本，网络层压缩机器人与 GPU 之间的往返开销，适合把 VLA/视觉策略部署到真实本体。"
-    },
-    {
-      "name": "Alibaba-VELLDEPTH/DreamRealm",
-      "type": "tool",
-      "platform": "GitHub",
-      "url": "https://github.com/Alibaba-VELLDEPTH/DreamRealm",
-      "summary": "DreamRealm: Exploring and Materializing Hallucination Worlds for Trustworthy 视觉语言模型s. RealmMatch 训练 code and Qwen3.5-9B 模型 release. (语言: Python) [标签: multimodal-learning, pytorch, qwen, vision-lang...",
-      "popularity": {
-        "views": 28,
-        "likes": 28,
-        "comments": 0
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "medium",
-        "docs_quality": "medium",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "视觉语言模型",
-          "多模态"
-        ],
-        "maturity": "medium"
-      },
-      "freshness": {
-        "publish_date": "2026-09-14T11:22:08"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "metadata": {
-        "stars": 28,
-        "forks": 0,
-        "open_issues": 0,
-        "language": "Python",
-        "license": "apache-2.0",
-        "topics": [
-          "multimodal-learning",
-          "pytorch",
-          "qwen",
-          "vision-language-models",
-          "visual-hallucination"
-        ],
-        "created_at": "2026-09-14T11:22:08Z",
-        "pushed_at": "2026-11-05T08:19:48Z"
-      },
-      "collected_on": "2026-11-22",
-      "filtered": false,
-      "total_score": 40.48,
-      "detail_scores": {
-        "popularity": 28.28,
-        "usability": 60.0,
-        "practicality": 52.0,
-        "freshness": 20
-      },
-      "title_zh": "DreamRealm：把视觉语言模型的幻觉“具象成世界”再逐项验证（附 RealmMatch 训练代码与 Qwen3.5-9B 模型）",
-      "summary_zh": "阿里巴巴 VELLDEPTH 团队开源 DreamRealm，围绕“可信视觉语言模型”提出先探索并具象化模型的幻觉世界、再据此检验与纠正的思路，随仓库释出 RealmMatch 训练代码与 Qwen3.5-9B 模型权重；Python + PyTorch 实现，主题标签为 multimodal-learning、pytorch、qwen、vision-language-models、visual-hallucination。仓库：https://github.com/Alibaba-VELLDEPTH/DreamRealm",
-      "selected_on": "2026-11-23"
-    },
-    {
       "name": "Tencent/WePocketModel",
       "type": "tool",
       "platform": "GitHub",
@@ -2781,6 +2456,347 @@
       "selected_on": "2026-12-11",
       "title_zh": "KHKT27：在 ESP32-S3 上纯本地运行的 INT8 YOLOv8n 视觉分拣系统",
       "summary_zh": "面向农产品成熟度与病害分拣的边缘视觉项目，将 15 类 YOLOv8n 量化为 3.20MiB INT8 模型直接跑在 ESP32-S3 微控制器上，无需云、PC 或树莓派。OV2640 采集图像，TFLite Micro 推理，舵机按未熟/成熟/病害三档分拣；INT8 单帧 2.73ms。"
+    },
+    {
+      "name": "inspatio/InSpatio-R2S2R",
+      "type": "tool",
+      "platform": "GitHub",
+      "url": "https://github.com/inspatio/InSpatio-R2S2R",
+      "summary": "An open-source Real-to-Sim-to-Real system for robot manipulation, from workcell reconstruction and simulated demonstrations to real-robot 部署. (语言: Python) [标签: imitation-learning, isaac-sim, lerobo...",
+      "collected_on": "2026-12-18",
+      "popularity": {
+        "views": 235,
+        "likes": 235,
+        "comments": 3
+      },
+      "usability": {
+        "difficulty": "easy",
+        "deployment": "medium",
+        "docs_quality": "medium",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "视觉语言模型",
+          "机器人视觉"
+        ],
+        "maturity": "medium"
+      },
+      "freshness": {
+        "publish_date": "2026-12-14T09:17:38"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "metadata": {
+        "stars": 235,
+        "forks": 3,
+        "open_issues": 0,
+        "language": "Python",
+        "license": "apache-2.0",
+        "topics": [
+          "imitation-learning",
+          "isaac-sim",
+          "lerobot",
+          "mujoco",
+          "real2sim",
+          "real2sim2real",
+          "robot-learning",
+          "robot-manipulation",
+          "robotics",
+          "sim2real",
+          "vision-language-action"
+        ],
+        "created_at": "2026-12-14T09:17:38Z",
+        "pushed_at": "2026-12-15T07:19:26Z"
+      },
+      "filtered": false,
+      "total_score": 77.0,
+      "detail_scores": {
+        "popularity": 100,
+        "usability": 72.0,
+        "practicality": 52.0,
+        "freshness": 80
+      },
+      "selected_on": "2026-12-18",
+      "title_zh": "InSpatio-R2S2R：开源 Real-to-Sim-to-Real 机器人操作框架",
+      "summary_zh": "开源真机—仿真—真机闭环系统，重建真实工作单元并生成仿真示范，在双臂 PiPER 上验证三种抓放策略，无需目标任务真机示范即可部署。"
+    },
+    {
+      "name": "Intellindust-AI-Lab/H2-DETR",
+      "type": "tool",
+      "platform": "GitHub",
+      "url": "https://github.com/Intellindust-AI-Lab/H2-DETR",
+      "summary": "H2-DETR: Hierarchical Hybrid 视觉 Transformer for 实时 目标检测 (语言: Python) [标签: detr, instance-segmentation, object-detection, real-time]",
+      "collected_on": "2026-12-18",
+      "popularity": {
+        "views": 74,
+        "likes": 74,
+        "comments": 9
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "medium",
+        "docs_quality": "medium",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "目标检测",
+          "图像分割"
+        ],
+        "maturity": "medium"
+      },
+      "freshness": {
+        "publish_date": "2026-12-09T12:30:25"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "metadata": {
+        "stars": 74,
+        "forks": 9,
+        "open_issues": 5,
+        "language": "Python",
+        "license": "other",
+        "topics": [
+          "detr",
+          "instance-segmentation",
+          "object-detection",
+          "real-time"
+        ],
+        "created_at": "2026-12-09T12:30:25Z",
+        "pushed_at": "2026-12-11T01:22:32Z"
+      },
+      "filtered": false,
+      "total_score": 70.0,
+      "detail_scores": {
+        "popularity": 100,
+        "usability": 60.0,
+        "practicality": 52.0,
+        "freshness": 60
+      },
+      "selected_on": "2026-12-18",
+      "title_zh": "H2-DETR：面向实时目标检测的层级混合视觉 Transformer",
+      "summary_zh": "层级混合视觉 Transformer 检测模型，在 COCO val2017 与 VisDrone2019 上对标主流实时检测器，论文与代码已开源。"
+    },
+    {
+      "name": "NVlabs/alpamayo2-edge",
+      "type": "tool",
+      "platform": "GitHub",
+      "url": "https://github.com/NVlabs/alpamayo2-edge",
+      "summary": "NVIDIA Alpamayo 2 Edge is a 2B-parameter in-vehicle reasoning 视觉-语言-动作 模型 using adaptive reasoning to generate trajectories and causal explanations for 微调 and efficient 部署. (语言: Python) [标签: adapti...",
+      "collected_on": "2026-12-18",
+      "popularity": {
+        "views": 143,
+        "likes": 143,
+        "comments": 22
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "medium",
+        "docs_quality": "excellent",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "视觉-语言-动作",
+          "视觉语言模型",
+          "机器人视觉"
+        ],
+        "maturity": "medium"
+      },
+      "freshness": {
+        "publish_date": "2026-10-06T22:58:22"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "metadata": {
+        "stars": 143,
+        "forks": 22,
+        "open_issues": 9,
+        "language": "Python",
+        "license": "apache-2.0",
+        "topics": [
+          "adaptive-reasoning",
+          "alpamayo",
+          "alpamayo-2-edge",
+          "autonomous-driving",
+          "autonomous-mobile-robots",
+          "cosmos",
+          "drive-agx-thor",
+          "edge-ai",
+          "embodied-ai",
+          "embodied-navigation",
+          "fine-tuning",
+          "humanoid-robots",
+          "nvidia",
+          "off-road-autonomy",
+          "physical-ai",
+          "quadruped-robots",
+          "robot-navigation",
+          "robotics",
+          "vision-language-action",
+          "vla"
+        ],
+        "created_at": "2026-10-06T22:58:22Z",
+        "pushed_at": "2026-12-16T10:07:24Z"
+      },
+      "filtered": false,
+      "total_score": 64.75,
+      "detail_scores": {
+        "popularity": 100,
+        "usability": 69.0,
+        "practicality": 54.0,
+        "freshness": 20
+      },
+      "selected_on": "2026-12-18",
+      "title_zh": "Alpamayo 2 Edge：英伟达 2B 参数车载视觉-语言-动作模型",
+      "summary_zh": "基于 Cosmos 3 Edge 骨干的 2B 参数 VLA 模型，输入六路摄像头、自车历史与导航指令，输出驾驶推理与未来 64 个轨迹点，支持微调和车端部署。"
+    },
+    {
+      "name": "kathyliu579/CollaSpace",
+      "type": "tool",
+      "platform": "GitHub",
+      "url": "https://github.com/kathyliu579/CollaSpace",
+      "summary": "CollaSpace: Consistency-Aware Space Collaboration for Contrastive Semi-Supervised Medical 图像分割 (语言: Python)",
+      "collected_on": "2026-12-18",
+      "popularity": {
+        "views": 48,
+        "likes": 48,
+        "comments": 2
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "medium",
+        "docs_quality": "medium",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "图像分割",
+          "医学影像"
+        ],
+        "maturity": "medium"
+      },
+      "freshness": {
+        "publish_date": "2026-12-12T09:44:32"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "metadata": {
+        "stars": 48,
+        "forks": 2,
+        "open_issues": 0,
+        "language": "Python",
+        "license": "",
+        "topics": [],
+        "created_at": "2026-12-12T09:44:32Z",
+        "pushed_at": "2026-12-16T09:12:25Z"
+      },
+      "filtered": false,
+      "total_score": 61.54,
+      "detail_scores": {
+        "popularity": 58.480000000000004,
+        "usability": 60.0,
+        "practicality": 52.0,
+        "freshness": 80
+      },
+      "selected_on": "2026-12-18",
+      "title_zh": "CollaSpace：一致性感知的半监督医学图像分割方法",
+      "summary_zh": "AAAI 2027 录用工作，用跨空间一致性计数筛选伪标签并自适应精修，提升少标注条件下医学图像分割质量，已公开代码。"
+    },
+    {
+      "name": "EschatiaLabs/Deixis",
+      "type": "tool",
+      "platform": "GitHub",
+      "url": "https://github.com/EschatiaLabs/Deixis",
+      "summary": "Deixis: small multilingual 视觉语言模型s that point, box, drag and refuse on screens. Code, generators and the DeixisBench scorer. (语言: Python) [标签: accessibility, benchmark, computer-use, gguf, gui-agent]",
+      "collected_on": "2026-12-18",
+      "popularity": {
+        "views": 37,
+        "likes": 37,
+        "comments": 4
+      },
+      "usability": {
+        "difficulty": "easy",
+        "deployment": "medium",
+        "docs_quality": "medium",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "视觉语言模型"
+        ],
+        "maturity": "medium"
+      },
+      "freshness": {
+        "publish_date": "2026-12-07T18:10:22"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "metadata": {
+        "stars": 37,
+        "forks": 4,
+        "open_issues": 4,
+        "language": "Python",
+        "license": "apache-2.0",
+        "topics": [
+          "accessibility",
+          "benchmark",
+          "computer-use",
+          "gguf",
+          "gui-agent",
+          "gui-grounding",
+          "huggingface",
+          "llama-cpp",
+          "multilingual",
+          "on-device",
+          "screen-grounding",
+          "small-language-model",
+          "ui-grounding",
+          "vision-language-model",
+          "vlm",
+          "web-agent",
+          "webgpu"
+        ],
+        "created_at": "2026-12-07T18:10:22Z",
+        "pushed_at": "2026-12-16T11:23:59Z"
+      },
+      "filtered": false,
+      "total_score": 59.71,
+      "detail_scores": {
+        "popularity": 57.370000000000005,
+        "usability": 72.0,
+        "practicality": 50.0,
+        "freshness": 60
+      },
+      "selected_on": "2026-12-18",
+      "title_zh": "Deixis：可指向、框选与拖拽的小型多语言视觉语言模型",
+      "summary_zh": "面向屏幕操作的小尺寸多语言 VLM，支持指向、框选、拖拽与拒绝操作，配套开放权重、数据生成代码和 DeixisBench 评测工具。"
     }
   ],
   "pending_items": [
