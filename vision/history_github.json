@@ -1,329 +1,6 @@
 {
   "selected_items": [
     {
-      "name": "francisco-cst-oliveira/citrus-inspection-vision",
-      "type": "tool",
-      "platform": "GitHub",
-      "url": "https://github.com/francisco-cst-oliveira/citrus-inspection-vision",
-      "summary": "计算机视觉 运行时 for citrus 表面检测: 检测, 跟踪, multi-view scoring and operational analytics. (语言: Python) [标签: ai-engineering, anomaly-detection, computer-vision, data-engineering, industrial-analytics]",
-      "popularity": {
-        "views": 17,
-        "likes": 17,
-        "comments": 4
-      },
-      "usability": {
-        "difficulty": "hard",
-        "deployment": "medium",
-        "docs_quality": "medium",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "工业检测",
-          "工业视觉",
-          "目标检测"
-        ],
-        "maturity": "medium"
-      },
-      "freshness": {
-        "publish_date": "2026-11-13T05:14:35"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "metadata": {
-        "stars": 17,
-        "forks": 4,
-        "open_issues": 0,
-        "language": "Python",
-        "license": "",
-        "topics": [
-          "ai-engineering",
-          "anomaly-detection",
-          "computer-vision",
-          "data-engineering",
-          "industrial-analytics",
-          "multi-object-tracking",
-          "opencv",
-          "python",
-          "pytorch"
-        ],
-        "created_at": "2026-11-13T05:14:35Z",
-        "pushed_at": "2026-11-13T12:53:01Z"
-      },
-      "collected_on": "2026-11-25",
-      "filtered": false,
-      "total_score": 47.65,
-      "detail_scores": {
-        "popularity": 37.17,
-        "usability": 44.0,
-        "practicality": 54.0,
-        "freshness": 60
-      },
-      "title_zh": "柑橘外观检测视觉运行时：检测-跟踪-多视角打分-产线看板的完整推理流水线",
-      "summary_zh": "面向传送带水果外观检测的公开推理与分析流水线：视频实例分割检测 → 两阶段多目标跟踪 → 逐水果裁剪 → 以 TorchScript 集成的私有异常模型给出每个样本的分数与异常图 → 多视角聚合 → 逐件判定 + 实时运营看板。运行时把采集、检测、跟踪、打分与可视化解耦，跨帧聚合结论以压低反光、遮挡、离焦造成的误报；内存中的历史记录有上限但累计统计持续保留，退出时必定释放采集设备；本地视频按文件自身 FPS 播放，相机故障或模型输出不符契约都会带明确信息终止。作者给出的离线验证结果为准确率 97.4%、召回 100%、AUROC 0.992，并注明属于受控 benchmark、不能替代产线验证。数据集、权重、训练与标定代码未纳入公开版本，需 Python 3.10+。",
-      "selected_on": "2026-11-25"
-    },
-    {
-      "name": "villekuosmanen/vla-vlm-benchmarks",
-      "type": "tool",
-      "platform": "GitHub",
-      "url": "https://github.com/villekuosmanen/vla-vlm-benchmarks",
-      "summary": "Do VLAs keep the vision-language skills of the VLM they were built from? Eight VLAs vs their original VLMs on eight 基准测试s. (语言: Python)",
-      "popularity": {
-        "views": 15,
-        "likes": 15,
-        "comments": 0
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "medium",
-        "docs_quality": "medium",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "视觉语言模型",
-          "视觉-语言-动作"
-        ],
-        "maturity": "medium"
-      },
-      "freshness": {
-        "publish_date": "2026-11-15T22:40:17"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "metadata": {
-        "stars": 15,
-        "forks": 0,
-        "open_issues": 0,
-        "language": "Python",
-        "license": "mit",
-        "topics": [],
-        "created_at": "2026-11-15T22:40:17Z",
-        "pushed_at": "2026-11-15T23:50:49Z"
-      },
-      "collected_on": "2026-11-25",
-      "filtered": false,
-      "total_score": 44.55,
-      "detail_scores": {
-        "popularity": 15.149999999999999,
-        "usability": 60.0,
-        "practicality": 52.0,
-        "freshness": 60
-      },
-      "title_zh": "评测工作：VLA 还留着原来 VLM 的视觉语言能力吗？8 个 VLA 对照原骨干跑 8 项基准",
-      "summary_zh": "MIT 协议的评测研究。做法是把预训练 VLA 的骨干张量拷贝回它所源自的原 VLM 架构（剔除动作专家、flow head 与动作 token 相关行），再用原 VLM 自己的 processor 与 prompt 在 8 个视觉-语言和纯文本基准上打分，让同族的基线与 VLA 看到完全相同的像素与问题文本，不是机器人成功率评测。结论是 8 个 VLA 里 6 个平均掉 11 分以上，只有 π0.5 与 MolmoAct2 守住了原 VLM 水平。拷贝必须完整：语言、视觉、projector 或 embedding 缺失、或同时匹配到两个专家时，脚本直接停下来打印缺失键名，绝不输出「一半 VLA 权重一半基线权重」的分数。全部预测与分基准成绩存在 results/（chart.png、summary.json）。需要 CUDA 版 torch 与包含 PaliGemma、Qwen2.5-VL、Qwen3-VL、Qwen3.5 的 transformers，装上 flash-linear-attention 可显著加速线性注意力层。",
-      "selected_on": "2026-11-25"
-    },
-    {
-      "name": "first-line-to-first-paper：860页开源教材+182个Colab笔记本",
-      "type": "tool",
-      "platform": "GitHub",
-      "url": "https://github.com/sharukh01621/first-line-to-first-paper",
-      "summary": "From First Line to First Paper: 860-page open textbook + 182 Google Colab notebooks mastering Python, Biostatistics, ML, and PyTorch 深度学习. (语言: Jupyter Notebook) [标签: biostatistics, data-science, d...",
-      "popularity": {
-        "views": 34,
-        "likes": 34,
-        "comments": 11
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "medium",
-        "docs_quality": "excellent",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "深度学习"
-        ],
-        "maturity": "medium"
-      },
-      "freshness": {
-        "publish_date": "2026-11-21T17:27:37"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "metadata": {
-        "stars": 34,
-        "forks": 11,
-        "open_issues": 0,
-        "language": "Jupyter Notebook",
-        "license": "other",
-        "topics": [
-          "biostatistics",
-          "data-science",
-          "deep-learning",
-          "google-colab",
-          "machine-learning",
-          "open-textbook",
-          "python",
-          "pytorch"
-        ],
-        "created_at": "2026-11-21T17:27:37Z",
-        "pushed_at": "2026-11-24T20:34:44Z"
-      },
-      "collected_on": "2026-11-25",
-      "filtered": false,
-      "total_score": 72.55,
-      "detail_scores": {
-        "popularity": 89.34,
-        "usability": 69.0,
-        "practicality": 50.0,
-        "freshness": 80
-      },
-      "title_zh": "first-line-to-first-paper：860页开源教材+182个Colab笔记本",
-      "summary_zh": "面向Python、生物统计与PyTorch深度学习的860页开源教材，配182个可直接运行的Google Colab笔记本，覆盖从写第一行代码到完成论文的完整路径，适合补齐深度学习基础。",
-      "name_original": "sharukh01621/first-line-to-first-paper",
-      "selected_on": "2026-11-26"
-    },
-    {
-      "name": "PyRUA-Lean：机器人智能体用Python代码行动，成功率更高、Token少65%",
-      "type": "tool",
-      "platform": "GitHub",
-      "url": "https://github.com/DAGroup-PKU/PyRUA-Lean",
-      "summary": "Fewer Tokens, Better Action: GPT-6 Astra Robot Agents with 14% Higher Success but 65% Fewer Tokens (语言: Python) [标签: computer-use-agent, gpt-6-astra, post-training, recursive-self-improvement, robo...",
-      "popularity": {
-        "views": 286,
-        "likes": 286,
-        "comments": 12
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "medium",
-        "docs_quality": "excellent",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "视觉-语言-动作",
-          "视觉语言模型",
-          "机器人视觉"
-        ],
-        "maturity": "medium"
-      },
-      "freshness": {
-        "publish_date": "2026-09-25T08:04:11"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "metadata": {
-        "stars": 286,
-        "forks": 12,
-        "open_issues": 2,
-        "language": "Python",
-        "license": "apache-2.0",
-        "topics": [
-          "computer-use-agent",
-          "gpt-6-astra",
-          "post-training",
-          "recursive-self-improvement",
-          "robocoliseum",
-          "robodojo",
-          "robot-use-agent",
-          "robotics",
-          "rsi",
-          "self-evolving",
-          "self-evolving-agent",
-          "token-efficiency",
-          "vision-language-action",
-          "vision-language-model",
-          "vla"
-        ],
-        "created_at": "2026-09-25T08:04:11Z",
-        "pushed_at": "2026-11-25T12:16:07Z"
-      },
-      "collected_on": "2026-10-29",
-      "filtered": false,
-      "total_score": 64.75,
-      "detail_scores": {
-        "popularity": 100,
-        "usability": 69.0,
-        "practicality": 54.0,
-        "freshness": 20
-      },
-      "title_zh": "PyRUA-Lean：机器人智能体用Python代码行动，成功率更高、Token少65%",
-      "summary_zh": "北大DAGroup提出的机器人智能体框架，把运动/抓取/感知与VLA策略编成可自检重试的Python单元，成功率63.1%→71.7%、输入Token省65%，登顶RoboDojo与RoboColiseum榜单，并开源4B Coder模型。",
-      "name_original": "DAGroup-PKU/PyRUA-Lean",
-      "selected_on": "2026-11-26"
-    },
-    {
-      "name": "DeepEP-Ascend：昇腾NPU上的高性能MoE专家并行通信库",
-      "type": "tool",
-      "platform": "GitHub",
-      "url": "https://github.com/deepseek-ai/DeepEP-Ascend",
-      "summary": "A high-performance communication 库 for 机器学习 训练 and 推理 on Huawei Ascend NPUs. (语言: C++)",
-      "popularity": {
-        "views": 302,
-        "likes": 302,
-        "comments": 73
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "simple",
-        "docs_quality": "medium",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "机器视觉应用"
-        ],
-        "maturity": "medium"
-      },
-      "freshness": {
-        "publish_date": "2026-09-30T00:44:59"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "metadata": {
-        "stars": 302,
-        "forks": 73,
-        "open_issues": 26,
-        "language": "C++",
-        "license": "",
-        "topics": [],
-        "created_at": "2026-09-30T00:44:59Z",
-        "pushed_at": "2026-11-03T01:45:19Z"
-      },
-      "collected_on": "2026-10-29",
-      "filtered": false,
-      "total_score": 63.75,
-      "detail_scores": {
-        "popularity": 100,
-        "usability": 69.0,
-        "practicality": 50.0,
-        "freshness": 20
-      },
-      "title_zh": "DeepEP-Ascend：昇腾NPU上的高性能MoE专家并行通信库",
-      "summary_zh": "DeepSeek面向华为昇腾NPU开源的训练与推理通信库，提供MoE dispatch/combine的EP all-to-all、FP8分发与Bucket集合通信，Ascend 950DT上EP8分发带宽约375GB/s，buffer API与NVIDIA版DeepEP对齐。",
-      "name_original": "deepseek-ai/DeepEP-Ascend",
-      "selected_on": "2026-11-26"
-    },
-    {
       "name": "HuRo：把人类第一视角视频机器人化，用于可扩展VLA预训练（CoRL 2026）",
       "type": "tool",
       "platform": "GitHub",
@@ -2800,6 +2477,375 @@
       "selected_on": "2026-12-18",
       "title_zh": "YOLOv10 PCB/布匹表面缺陷检测轻量化改进",
       "summary_zh": "以 YOLOv10n 为基线，用 Ghost 主干、Slim-Neck 与 Wise-IoU v3 做消融；最终模型参数量降 19.1%、CPU 延迟降 12.7%，mAP50 达 0.9091，并配套 Gradio 检测系统。"
+    },
+    {
+      "name": "viniciusscience/fishid-studio",
+      "type": "tool",
+      "platform": "GitHub",
+      "url": "https://github.com/viniciusscience/fishid-studio",
+      "summary": "[ARCHIVED] Open-source 计算机视觉 & 深度学习 平台 for Marine Fish Identification, Fisheries Electronic 监控 (EM), 视频 跟踪 (ByteTrack + SAM 2) & Biometry | Visão Computacional e Monitoramento Pesqueiro (语言: Python...",
+      "collected_on": "2026-12-19",
+      "popularity": {
+        "views": 41,
+        "likes": 41,
+        "comments": 24
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "medium",
+        "docs_quality": "medium",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "图像分类",
+          "视频跟踪",
+          "渔业监测"
+        ],
+        "maturity": "experimental"
+      },
+      "freshness": {
+        "publish_date": "2026-11-22T19:41:30"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "metadata": {
+        "stars": 41,
+        "forks": 24,
+        "open_issues": 0,
+        "language": "Python",
+        "license": "mit",
+        "topics": [
+          "bytetrack",
+          "computer-vision",
+          "conservation-tech",
+          "convnext",
+          "deep-learning",
+          "electronic-monitoring",
+          "explainable-ai",
+          "fastapi",
+          "fish-identification",
+          "fisheries",
+          "grad-cam",
+          "image-segmentation",
+          "machine-learning",
+          "marine-biology",
+          "object-tracking",
+          "open-science",
+          "python",
+          "sam2",
+          "sdg14",
+          "streamlit"
+        ],
+        "created_at": "2026-11-22T19:41:30Z",
+        "pushed_at": "2026-12-03T15:24:20Z"
+      },
+      "filtered": false,
+      "total_score": 68.25,
+      "detail_scores": {
+        "popularity": 100,
+        "usability": 60.0,
+        "practicality": 45.0,
+        "freshness": 60
+      },
+      "selected_on": "2026-12-19",
+      "title_zh": "FishID Studio：开源海洋鱼类识别与渔业视频监控平台",
+      "summary_zh": "开源计算机视觉与深度学习平台，面向海洋鱼类 Identification，集成渔业电子监控（EM）、ByteTrack + SAM 2 视频跟踪与体长测量；仓库已归档，代码与文档保留可供查阅和分叉。"
+    },
+    {
+      "name": "General-Sequences/sequence-ai",
+      "type": "tool",
+      "platform": "GitHub",
+      "url": "https://github.com/General-Sequences/sequence-ai",
+      "summary": "SequenceLink serves robot policies from GPUs anywhere: the policy runs on a GPU, and the robot connects to it over the internet. Works with openpi, LeRobot, GR00T and Octo, and with any policy writ...",
+      "collected_on": "2026-12-19",
+      "popularity": {
+        "views": 249,
+        "likes": 249,
+        "comments": 1
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "medium",
+        "docs_quality": "excellent",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "机器人视觉",
+          "VLA 部署",
+          "策略服务"
+        ],
+        "maturity": "medium"
+      },
+      "freshness": {
+        "publish_date": "2026-11-17T00:14:54"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "metadata": {
+        "stars": 249,
+        "forks": 1,
+        "open_issues": 0,
+        "language": "Python",
+        "license": "apache-2.0",
+        "topics": [
+          "action-chunking",
+          "batching",
+          "cuda-graphs",
+          "gr00t",
+          "inference",
+          "latency",
+          "lerobot",
+          "openpi",
+          "policy-serving",
+          "python",
+          "pytorch",
+          "remote-inference",
+          "robot-learning",
+          "robotics",
+          "scheduling",
+          "sdk",
+          "sequencelink",
+          "vision-language-action",
+          "vla",
+          "websocket"
+        ],
+        "created_at": "2026-11-17T00:14:54Z",
+        "pushed_at": "2026-12-19T03:24:46Z"
+      },
+      "filtered": false,
+      "total_score": 64.75,
+      "detail_scores": {
+        "popularity": 100,
+        "usability": 69.0,
+        "practicality": 54.0,
+        "freshness": 20
+      },
+      "selected_on": "2026-12-19",
+      "title_zh": "SequenceLink：把机器人策略放到任意 GPU 上远程服务",
+      "summary_zh": "开源机器人策略服务框架，策略运行在 GPU 上、机器人通过互联网连接调用，兼容 openpi、LeRobot、GR00T、Octo 等主流 VLA 策略，便于跨设备规模化部署。"
+    },
+    {
+      "name": "Tencent/WePocketModel",
+      "type": "tool",
+      "platform": "GitHub",
+      "url": "https://github.com/Tencent/WePocketModel",
+      "summary": "A compact, unified 多模态 模型 family with a single shared vision–language backbone, built for on-device and in-app intelligence. (语言: Python) [标签: embedding, generation, jev, multimodal, unified-model]",
+      "collected_on": "2026-12-19",
+      "popularity": {
+        "views": 1312,
+        "likes": 1312,
+        "comments": 28
+      },
+      "usability": {
+        "difficulty": "hard",
+        "deployment": "medium",
+        "docs_quality": "excellent",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "wide",
+        "scenarios": [
+          "视觉语言模型",
+          "多模态融合",
+          "端侧推理"
+        ],
+        "maturity": "experimental"
+      },
+      "freshness": {
+        "publish_date": "2026-11-16T11:50:51"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "metadata": {
+        "stars": 1312,
+        "forks": 28,
+        "open_issues": 2,
+        "language": "Python",
+        "license": "other",
+        "topics": [
+          "embedding",
+          "generation",
+          "jev",
+          "multimodal",
+          "unified-model",
+          "vision-language-model"
+        ],
+        "created_at": "2026-11-16T11:50:51Z",
+        "pushed_at": "2026-12-18T06:26:23Z"
+      },
+      "filtered": false,
+      "total_score": 62.25,
+      "detail_scores": {
+        "popularity": 100,
+        "usability": 53.0,
+        "practicality": 60.0,
+        "freshness": 20
+      },
+      "selected_on": "2026-12-19",
+      "title_zh": "腾讯 WePocketModel：端侧统一多模态小模型家族",
+      "summary_zh": "腾讯开源紧凑型统一多模态模型家族，用单一共享视觉—语言骨干支撑嵌入与生成等任务，面向设备端和应用内智能，标签涵盖多模态与统一模型。"
+    },
+    {
+      "name": "Nitidio/nitid",
+      "type": "tool",
+      "platform": "GitHub",
+      "url": "https://github.com/Nitidio/nitid",
+      "summary": "Nitid 目标检测 that's actually 开源. One 库. DETR made simple. (语言: Python) [标签: computer-vision, detr, edge-ai, instance-segmentation, object-detection]",
+      "collected_on": "2026-12-19",
+      "popularity": {
+        "views": 28,
+        "likes": 28,
+        "comments": 1
+      },
+      "usability": {
+        "difficulty": "easy",
+        "deployment": "simple",
+        "docs_quality": "excellent",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "wide",
+        "scenarios": [
+          "目标检测",
+          "边缘部署",
+          "工业检测"
+        ],
+        "maturity": "stable"
+      },
+      "freshness": {
+        "publish_date": "2026-11-06T15:55:23"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "metadata": {
+        "stars": 28,
+        "forks": 1,
+        "open_issues": 7,
+        "language": "Python",
+        "license": "apache-2.0",
+        "topics": [
+          "computer-vision",
+          "detr",
+          "edge-ai",
+          "instance-segmentation",
+          "object-detection",
+          "openvino",
+          "pytorch",
+          "semantic-segmentation"
+        ],
+        "created_at": "2026-11-06T15:55:23Z",
+        "pushed_at": "2026-12-17T18:00:54Z"
+      },
+      "filtered": false,
+      "total_score": 55.98,
+      "detail_scores": {
+        "popularity": 33.28,
+        "usability": 90.0,
+        "practicality": 78.0,
+        "freshness": 20
+      },
+      "selected_on": "2026-12-19",
+      "title_zh": "nitid：真正开源、面向边缘的 DETR 目标检测库",
+      "summary_zh": "以 Apache 2.0 开源的目标检测库，把 DETR 做简单，提供训练、验证、导出与推理全流程，预训练权重可商用且无需开放自有代码，主打边缘相机侧部署。"
+    },
+    {
+      "name": "RajChaudhary01/EASI",
+      "type": "tool",
+      "platform": "GitHub",
+      "url": "https://github.com/RajChaudhary01/EASI",
+      "summary": "GPU-native sliced 推理 for small 目标检测 in 1080p, 4K and 8K images. A SAHI alternative in pure PyTorch. (语言: Python) [标签: aerial-imagery, cctv-detection, computer-vision, cuda, drone]",
+      "collected_on": "2026-12-19",
+      "popularity": {
+        "views": 8,
+        "likes": 8,
+        "comments": 1
+      },
+      "usability": {
+        "difficulty": "easy",
+        "deployment": "simple",
+        "docs_quality": "excellent",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "wide",
+        "scenarios": [
+          "目标检测",
+          "高分辨率图像",
+          "推理加速"
+        ],
+        "maturity": "medium"
+      },
+      "freshness": {
+        "publish_date": "2026-11-25T12:22:15"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "metadata": {
+        "stars": 8,
+        "forks": 1,
+        "open_issues": 0,
+        "language": "Python",
+        "license": "apache-2.0",
+        "topics": [
+          "aerial-imagery",
+          "cctv-detection",
+          "computer-vision",
+          "cuda",
+          "drone",
+          "easi-cv",
+          "gpu",
+          "object-detection",
+          "pytorch",
+          "rt-detr",
+          "sahi",
+          "satellite-imagery",
+          "sliced-inference",
+          "small-object-detection",
+          "tiled-inference",
+          "ultralytics",
+          "visdrone",
+          "yolo",
+          "yolov11",
+          "yolov8"
+        ],
+        "created_at": "2026-11-25T12:22:15Z",
+        "pushed_at": "2026-12-08T10:33:49Z"
+      },
+      "filtered": false,
+      "total_score": 55.67,
+      "detail_scores": {
+        "popularity": 13.08,
+        "usability": 90.0,
+        "practicality": 69.0,
+        "freshness": 60
+      },
+      "selected_on": "2026-12-19",
+      "title_zh": "EASI：纯 PyTorch 的 GPU 原生切片推理，高分辨率小目标检测提速",
+      "summary_zh": "边缘感知切片推理库，用纯 PyTorch 在 1080p/4K/8K 图像上做小目标检测，是 SAHI 的替代方案，官方称 4K 下可达 43 FPS、较 SAHI 快至 5 倍。"
     }
   ],
   "pending_items": [
@@ -2920,6 +2966,433 @@
         "popularity": 14.04,
         "usability": 69.0,
         "practicality": 80.0,
+        "freshness": 20
+      }
+    },
+    {
+      "name": "Gubao-tian/machine-vision-lens-selector",
+      "type": "tool",
+      "platform": "GitHub",
+      "url": "https://github.com/Gubao-tian/machine-vision-lens-selector",
+      "summary": "工业机器视觉相机/镜头/光源一体化选型工具：输入视野与精度，自动推导相机规格、匹配镜头、推荐光源（纯静态单文件，零依赖） (语言: HTML) [标签: camera-calibration, engineering-tools, industrial-automation, machine-vision, optics]",
+      "collected_on": "2026-12-19",
+      "popularity": {
+        "views": 6,
+        "likes": 6,
+        "comments": 0
+      },
+      "usability": {
+        "difficulty": "easy",
+        "deployment": "simple",
+        "docs_quality": "medium",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "wide",
+        "scenarios": [
+          "机器视觉",
+          "工业检测",
+          "相机标定"
+        ],
+        "maturity": "stable"
+      },
+      "freshness": {
+        "publish_date": "2026-10-21T08:12:30"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "metadata": {
+        "stars": 6,
+        "forks": 0,
+        "open_issues": 0,
+        "language": "HTML",
+        "license": "",
+        "topics": [
+          "camera-calibration",
+          "engineering-tools",
+          "industrial-automation",
+          "machine-vision",
+          "optics",
+          "vanilla-javascript"
+        ],
+        "created_at": "2026-10-21T08:12:30Z",
+        "pushed_at": "2026-11-26T02:01:16Z"
+      },
+      "filtered": false,
+      "total_score": 45.57,
+      "detail_scores": {
+        "popularity": 6.0600000000000005,
+        "usability": 81.0,
+        "practicality": 78.0,
+        "freshness": 20
+      }
+    },
+    {
+      "name": "logandax/CoalSeg3D",
+      "type": "tool",
+      "platform": "GitHub",
+      "url": "https://github.com/logandax/CoalSeg3D",
+      "summary": "Progressive cross-dimensional transfer learning with structural supervision for 三维 fracture 分割 in coal X-ray CT images, including pretrained weights, 训练 流水线s, 推理 and 评估 tools. (语言: Python) [标签: 3d-...",
+      "collected_on": "2026-12-19",
+      "popularity": {
+        "views": 22,
+        "likes": 22,
+        "comments": 0
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "medium",
+        "docs_quality": "medium",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "narrow",
+        "scenarios": [
+          "三维分割",
+          "工业检测",
+          "CT 影像"
+        ],
+        "maturity": "experimental"
+      },
+      "freshness": {
+        "publish_date": "2026-12-13T16:45:57"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "metadata": {
+        "stars": 22,
+        "forks": 0,
+        "open_issues": 0,
+        "language": "Python",
+        "license": "mit",
+        "topics": [
+          "3d-segmentation",
+          "coal",
+          "computed-tomography",
+          "deep-learning",
+          "digital-rock-physics",
+          "fracture-segmentation",
+          "image-segmentation",
+          "monai",
+          "pytorch",
+          "rock-mechanics",
+          "rock-physics",
+          "transfer-learning"
+        ],
+        "created_at": "2026-12-13T16:45:57Z",
+        "pushed_at": "2026-12-13T17:17:12Z"
+      },
+      "filtered": false,
+      "total_score": 45.17,
+      "detail_scores": {
+        "popularity": 22.22,
+        "usability": 60.0,
+        "practicality": 30.0,
+        "freshness": 80
+      }
+    },
+    {
+      "name": "sannianx/GT-DQNet",
+      "type": "tool",
+      "platform": "GitHub",
+      "url": "https://github.com/sannianx/GT-DQNet",
+      "summary": "Official PyTorch implementation of GT-DQNet: Ground-Truth-Guided Dynamic Query Learning with Dual-Branch Encoder Feature Fusion for Few-Shot Medical 图像分割 (Applied Intelligence). (语言: Python)",
+      "collected_on": "2026-12-19",
+      "popularity": {
+        "views": 34,
+        "likes": 34,
+        "comments": 0
+      },
+      "usability": {
+        "difficulty": "hard",
+        "deployment": "medium",
+        "docs_quality": "excellent",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "narrow",
+        "scenarios": [
+          "医学影像",
+          "图像分割",
+          "小样本学习"
+        ],
+        "maturity": "experimental"
+      },
+      "freshness": {
+        "publish_date": "2026-12-06T17:06:40"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "metadata": {
+        "stars": 34,
+        "forks": 0,
+        "open_issues": 0,
+        "language": "Python",
+        "license": "mit",
+        "topics": [],
+        "created_at": "2026-12-06T17:06:40Z",
+        "pushed_at": "2026-12-14T07:21:02Z"
+      },
+      "filtered": false,
+      "total_score": 43.05,
+      "detail_scores": {
+        "popularity": 34.34,
+        "usability": 53.0,
+        "practicality": 30.0,
+        "freshness": 60
+      }
+    },
+    {
+      "name": "hao035414-cmyk/ivi-detect",
+      "type": "tool",
+      "platform": "GitHub",
+      "url": "https://github.com/hao035414-cmyk/ivi-detect",
+      "summary": "工业表面缺陷智能检测平台 | 工业 Surface 缺陷检测 平台 | 双频通道 + 代价最优判定 (语言: Python)",
+      "collected_on": "2026-12-19",
+      "popularity": {
+        "views": 5,
+        "likes": 5,
+        "comments": 0
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "medium",
+        "docs_quality": "medium",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "缺陷检测",
+          "工业检测",
+          "表面检测"
+        ],
+        "maturity": "medium"
+      },
+      "freshness": {
+        "publish_date": "2026-11-23T01:39:37"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "metadata": {
+        "stars": 5,
+        "forks": 0,
+        "open_issues": 0,
+        "language": "Python",
+        "license": "mit",
+        "topics": [],
+        "created_at": "2026-11-23T01:39:37Z",
+        "pushed_at": "2026-11-25T02:56:28Z"
+      },
+      "filtered": false,
+      "total_score": 42.02,
+      "detail_scores": {
+        "popularity": 5.05,
+        "usability": 60.0,
+        "practicality": 54.0,
+        "freshness": 60
+      }
+    },
+    {
+      "name": "Weizhoucheng/Perfect-Vision",
+      "type": "tool",
+      "platform": "GitHub",
+      "url": "https://github.com/Weizhoucheng/Perfect-Vision",
+      "summary": "基于海康机器人 VisionMaster 4.3 SDK 二次开发的工业视觉检测上位机 Perfect Vision（C# / .NET 框架 4.7.2 / WinForms） (语言: C#) [标签: csharp, dotnet-framework, hikrobot, industrial-automation, industrial-vision]",
+      "collected_on": "2026-12-19",
+      "popularity": {
+        "views": 2,
+        "likes": 2,
+        "comments": 0
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "medium",
+        "docs_quality": "medium",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "机器视觉",
+          "工业检测",
+          "VisionMaster"
+        ],
+        "maturity": "stable"
+      },
+      "freshness": {
+        "publish_date": "2026-11-10T09:10:28"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "metadata": {
+        "stars": 2,
+        "forks": 0,
+        "open_issues": 0,
+        "language": "C#",
+        "license": "",
+        "topics": [
+          "csharp",
+          "dotnet-framework",
+          "hikrobot",
+          "industrial-automation",
+          "industrial-vision",
+          "machine-vision",
+          "modbus-tcp",
+          "visionmaster",
+          "winforms"
+        ],
+        "created_at": "2026-11-10T09:10:28Z",
+        "pushed_at": "2026-11-23T01:43:42Z"
+      },
+      "filtered": false,
+      "total_score": 35.36,
+      "detail_scores": {
+        "popularity": 2.02,
+        "usability": 60.0,
+        "practicality": 63.0,
+        "freshness": 20
+      }
+    },
+    {
+      "name": "OpenImagingLab/SpikeDet_AAAI27",
+      "type": "tool",
+      "platform": "GitHub",
+      "url": "https://github.com/OpenImagingLab/SpikeDet_AAAI27",
+      "summary": "Official implementation of \"Unleashing SNNs for 目标检测 with Time-Modulated Neuron and Dual-Stream Spiking Attention\" (SpikeDet, AAAI 2027). (语言: Python)",
+      "collected_on": "2026-12-19",
+      "popularity": {
+        "views": 13,
+        "likes": 13,
+        "comments": 0
+      },
+      "usability": {
+        "difficulty": "hard",
+        "deployment": "medium",
+        "docs_quality": "medium",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "narrow",
+        "scenarios": [
+          "目标检测",
+          "脉冲神经网络",
+          "低功耗视觉"
+        ],
+        "maturity": "experimental"
+      },
+      "freshness": {
+        "publish_date": "2026-12-05T13:11:33"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "metadata": {
+        "stars": 13,
+        "forks": 0,
+        "open_issues": 0,
+        "language": "Python",
+        "license": "agpl-3.0",
+        "topics": [],
+        "created_at": "2026-12-05T13:11:33Z",
+        "pushed_at": "2026-12-10T03:39:36Z"
+      },
+      "filtered": false,
+      "total_score": 34.44,
+      "detail_scores": {
+        "popularity": 13.129999999999999,
+        "usability": 44.0,
+        "practicality": 30.0,
+        "freshness": 60
+      }
+    },
+    {
+      "name": "ranajahanzaib/industrial-visual-defect-detection",
+      "type": "tool",
+      "platform": "GitHub",
+      "url": "https://github.com/ranajahanzaib/industrial-visual-defect-detection",
+      "summary": "Unsupervised visual 缺陷检测 and 检测 workbench for 工业 QA/QC. (语言: Python) [标签: anomaly-detection, computer-vision, defect-detection, fastapi, feature-distillation]",
+      "collected_on": "2026-12-19",
+      "popularity": {
+        "views": 4,
+        "likes": 4,
+        "comments": 0
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "medium",
+        "docs_quality": "medium",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "缺陷检测",
+          "异常检测",
+          "工业检测"
+        ],
+        "maturity": "medium"
+      },
+      "freshness": {
+        "publish_date": "2026-11-10T08:35:27"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "metadata": {
+        "stars": 4,
+        "forks": 0,
+        "open_issues": 4,
+        "language": "Python",
+        "license": "mit",
+        "topics": [
+          "anomaly-detection",
+          "computer-vision",
+          "defect-detection",
+          "fastapi",
+          "feature-distillation",
+          "industrial-inspection",
+          "machine-learning",
+          "pytorch",
+          "surface-inspection",
+          "visa-dataset",
+          "visual-quality-control"
+        ],
+        "created_at": "2026-11-10T08:35:27Z",
+        "pushed_at": "2026-12-15T22:06:51Z"
+      },
+      "filtered": false,
+      "total_score": 33.71,
+      "detail_scores": {
+        "popularity": 4.04,
+        "usability": 60.0,
+        "practicality": 54.0,
         "freshness": 20
       }
     }
