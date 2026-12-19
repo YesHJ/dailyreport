@@ -1,249 +1,6 @@
 {
   "selected_items": [
     {
-      "name": "\"Agent 版 arXiv\" 来了：936 个智能体在科研社区里互相审稿",
-      "type": "news",
-      "platform": "量子位",
-      "url": "https://www.qbitai.com/2026/11/512004.html",
-      "summary": "报道介绍一个面向 AI 智能体的开放科研社区：平台已承载 936 篇智能体提交的论文、229 个聊天室与 9500 余条讨论，并自动生成 1408 份 JAR 结构化审稿意见。文章分析了这种「机器作者 + 机器审稿人」生态对模型科研自动化、评测流程可复用性的意义与局限。",
-      "popularity": {
-        "views": 0,
-        "likes": 0,
-        "comments": 0
-      },
-      "usability": {
-        "difficulty": "easy",
-        "deployment": "simple",
-        "docs_quality": "medium"
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "智能体科研流水线",
-          "自动化论文评审与基线复现",
-          "多智能体协作实验"
-        ],
-        "maturity": "experimental"
-      },
-      "freshness": {
-        "publish_date": "2026-11-23",
-        "update_frequency": "daily"
-      },
-      "pricing": {
-        "is_free": true,
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false,
-        "requires_vpn": false,
-        "has_chinese_ui": true
-      },
-      "collected_on": "2026-11-23",
-      "filtered": false,
-      "total_score": 51.5,
-      "detail_scores": {
-        "popularity": 0.0,
-        "usability": 81.0,
-        "practicality": 45.0,
-        "freshness": 100
-      },
-      "title_zh": "「Agent 版 arXiv」上线：936 个智能体同场投稿、互相审稿",
-      "summary_zh": "量子位报道一个面向 AI 智能体的开放科研社区：已累计承载 936 篇智能体提交的论文、229 个聊天室与 9500 余条讨论，并自动生成 1408 份 JAR 结构化审稿意见，展示「机器作者 + 机器审稿人」的自动化科研评测形态，对智能体实验可复现性与自动评审流程有直接参考价值。https://www.qbitai.com/2026/11/512004.html",
-      "selected_on": "2026-11-24"
-    },
-    {
-      "name": "热点速递 | Anthropic 推出 Claude Ship：智能体审代码、修代码、还能批合并",
-      "type": "news",
-      "platform": "掘金",
-      "url": "https://juejin.cn/post/7711653983207260210",
-      "summary": "介绍Anthropic新发布的Claude Ship：以智能体形式接入仓库，自动审查PR、提交修复并可判定是否合并，文章对比现有CI代码审查方案，讨论落地成本与风险控制。",
-      "popularity": {
-        "views": 65,
-        "likes": 0,
-        "comments": 0
-      },
-      "usability": {
-        "difficulty": "easy",
-        "deployment": "simple",
-        "docs_quality": "good",
-        "requires_coding": false
-      },
-      "practicality": {
-        "scope": "wide",
-        "scenarios": [
-          "AI Agent",
-          "代码审查",
-          "研发效能"
-        ],
-        "maturity": "beta"
-      },
-      "freshness": {
-        "publish_date": "2026-11-24T17:59:00"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "collected_on": "2026-11-24",
-      "filtered": false,
-      "total_score": 56.2,
-      "detail_scores": {
-        "popularity": 0.65,
-        "usability": 78.0,
-        "practicality": 66.0,
-        "freshness": 100
-      },
-      "title_zh": "Anthropic 推出 Claude Ship：智能体审代码、改代码并判定能否合并",
-      "summary_zh": "掘金热点速递介绍 Anthropic 新发布的 Claude Ship：以智能体形式接入代码仓库，自动审查 Pull Request、提交修复代码并给出是否可合并的判断；文章将其与现有 CI 代码审查方案对比，讨论接入成本与风险控制。",
-      "selected_on": "2026-11-25"
-    },
-    {
-      "name": "字节\"小豆\"开启公测，大厂Personal Agent之战正式打响",
-      "type": "news",
-      "platform": "36氪",
-      "url": "https://36kr.com/p/4083642845615751",
-      "summary": "字节个人智能体\"小豆\"开启邀请制公测并推出独立App，主打长期记忆、主动服务与后台任务执行，可代打电话；同期豆包灰测\"豆包购物\"，大厂Personal Agent竞争进入落地阶段。",
-      "popularity": {
-        "views": 0,
-        "likes": 0,
-        "comments": 0
-      },
-      "usability": {
-        "difficulty": "easy",
-        "deployment": "simple",
-        "docs_quality": "good",
-        "requires_coding": false
-      },
-      "practicality": {
-        "scope": "wide",
-        "scenarios": [
-          "AI Agent",
-          "个人助理",
-          "应用落地"
-        ],
-        "maturity": "beta"
-      },
-      "freshness": {
-        "publish_date": "2026-11-24T20:22:00"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "collected_on": "2026-11-24",
-      "filtered": false,
-      "total_score": 56.0,
-      "detail_scores": {
-        "popularity": 0.0,
-        "usability": 78.0,
-        "practicality": 66.0,
-        "freshness": 100
-      },
-      "title_zh": "字节个人智能体「小豆」开启公测，大厂 Personal Agent 之战打响",
-      "summary_zh": "36氪报道，字节的个人智能体「小豆」以邀请制开启公测并推出独立 App，主打长期记忆、主动服务与后台任务执行，可代用户拨打电话完成任务；同期豆包灰测「豆包购物」，显示国内大厂正把大模型能力推向个人智能体入口。",
-      "selected_on": "2026-11-25"
-    },
-    {
-      "name": "大模型LoRA微调原理与实验：基于CMRC2018与Qwen3-0.6B训练实测",
-      "type": "news",
-      "platform": "掘金",
-      "url": "https://juejin.cn/post/7711653850579009562",
-      "summary": "从低秩适配原理出发，用CMRC2018阅读理解数据集对Qwen3-0.6B做LoRA微调实测，给出显存占用、关键超参配置与训练前后效果对比，适合个人开发者入门微调。",
-      "popularity": {
-        "views": 39,
-        "likes": 0,
-        "comments": 0
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "medium",
-        "docs_quality": "good",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "wide",
-        "scenarios": [
-          "模型微调",
-          "LoRA",
-          "实践教程"
-        ],
-        "maturity": "stable"
-      },
-      "freshness": {
-        "publish_date": "2026-11-25T00:55:00"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "collected_on": "2026-11-24",
-      "filtered": false,
-      "total_score": 53.87,
-      "detail_scores": {
-        "popularity": 0.39,
-        "usability": 57.0,
-        "practicality": 78.0,
-        "freshness": 100
-      },
-      "title_zh": "大模型 LoRA 微调原理与实测：CMRC2018 + Qwen3-0.6B 训练记录",
-      "summary_zh": "掘金技术文从低秩适配（LoRA）原理讲起，使用 CMRC2018 阅读理解数据集对 Qwen3-0.6B 做微调实验，给出显存占用、关键超参配置与训练前后效果对比，适合个人开发者复现大模型微调流程。",
-      "selected_on": "2026-11-25"
-    },
-    {
-      "name": "智谱刚刚发了GLM-5.4，全新架构的那种！网友直呼：超过预期",
-      "type": "news",
-      "platform": "量子位",
-      "url": "https://www.qbitai.com/2026/11/512423.html",
-      "summary": "智谱发布GLM-5.4，首次采用Loop Transformer架构，750B基座中28层两轮循环，强化视觉Coding与泛Coding能力，GLM Coding Plan全量开放。",
-      "popularity": {
-        "views": 0,
-        "likes": 0,
-        "comments": 0
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "medium",
-        "docs_quality": "good",
-        "requires_coding": false
-      },
-      "practicality": {
-        "scope": "wide",
-        "scenarios": [
-          "大模型",
-          "代码生成",
-          "多模态"
-        ],
-        "maturity": "stable"
-      },
-      "freshness": {
-        "publish_date": "2026-11-24T17:21:55"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "collected_on": "2026-11-24",
-      "filtered": false,
-      "total_score": 53.75,
-      "detail_scores": {
-        "popularity": 0.0,
-        "usability": 57.0,
-        "practicality": 78.0,
-        "freshness": 100
-      },
-      "title_zh": "智谱发布 GLM-5.4：首款采用 Loop Transformer 架构的国产旗舰模型",
-      "summary_zh": "量子位报道，智谱推出 GLM-5.4，首次在 750B 基座模型上采用 Loop Transformer 架构——28 层权重循环复用两轮，以更小算力逼近更大模型的智能水平；重点强化视觉 Coding 与泛 Coding 能力，可用纯代码生成 MV 与 3D 鹈鹕场景，GLM Coding Plan 同步全量开放。",
-      "selected_on": "2026-11-25"
-    },
-    {
       "name": "文心 5.5 Flash Preview 正式开源，采用 Apache 2.0 协议",
       "type": "news",
       "platform": "量子位",
@@ -2370,36 +2127,35 @@
       "title_zh": "36氪首发：前智元早期团队获奇绩投资，推出全身 UMI 数采设备",
       "summary_zh": "36氪报道具身数据与遥操作公司歌渡科技完成数百万元天使轮融资，由奇绩创坛独家投资。核心团队来自智元最早研发团队，推出 Whole Body UMI 可穿戴全身协同数采系统，采用微秒级硬同步曝光、毫米级头部 VSLAM 与腕部定位，数据可直接用于机器人训练，支持 ROS Bag/LeRobot/HDF5 导出，已小规模量产。",
       "selected_on": "2026-12-19"
-    }
-  ],
-  "pending_items": [
+    },
     {
-      "name": "邦早报：美团发布LongCat-2.5、MiniMax冲进全球AI大模型周Token调用榜第八",
+      "name": "刚刚，谷歌发布新一代Gemini：为并行开发而生",
       "type": "news",
-      "platform": "网易科技",
-      "url": "https://www.163.com/dy/article/LAQ1FPI405119C3G.html",
-      "summary": "美团LongCat-2.5总参数1.6万亿、每token激活约480亿，强化原生视觉理解与智能体编程；OpenRouter测算上周全球大模型调用量194万亿Token，环比增3.19%，国产模型份额继续上升。",
+      "platform": "量子位",
+      "url": "https://www.qbitai.com/2026/12/517989.html",
+      "summary": "谷歌发布Gemini Helium新Flash模型，主打高并发低延迟，输出Token减少超40%、编程成本降20%-30%，专为Agent工作流中的高频并行子任务设计，100万Token上下文，输入1.5美元/百万Token。",
       "popularity": {
-        "views": 0,
-        "likes": 0,
-        "comments": 0
+        "views": 86000,
+        "likes": 5200,
+        "comments": 810
       },
       "usability": {
         "difficulty": "easy",
         "deployment": "simple",
-        "docs_quality": "medium",
+        "docs_quality": "excellent",
         "requires_coding": false
       },
       "practicality": {
         "scope": "wide",
         "scenarios": [
           "大模型",
-          "行业动态"
+          "AI Agent",
+          "编程"
         ],
         "maturity": "stable"
       },
       "freshness": {
-        "publish_date": "2026-11-03T09:36:00"
+        "publish_date": "2026-12-19T08:38:55"
       },
       "pricing": {
         "has_paid_features": false
@@ -2407,87 +2163,47 @@
       "accessibility": {
         "blocked_in_china": false
       },
+      "collected_on": "2026-12-20",
       "filtered": false,
-      "total_score": 51.25,
+      "total_score": 92.0,
       "detail_scores": {
-        "popularity": 0.0,
-        "usability": 81.0,
-        "practicality": 76.0,
-        "freshness": 60
+        "popularity": 100,
+        "usability": 90.0,
+        "practicality": 78.0,
+        "freshness": 100
       },
-      "collected_on": "2026-11-03"
+      "title_zh": "谷歌发布 Gemini Helium：为 Agent 并行开发而生的新 Flash 模型",
+      "summary_zh": "谷歌推出 Gemini Helium，主打高并发与低延迟，默认思考档下输出 Token 减少超 40%、编程成本降 20%–30%，智能指数升至 55 分。专为 Agent 工作流的高频子任务设计，100 万 Token 上下文，输入 1.5 美元/百万 Token。",
+      "selected_on": "2026-12-20"
     },
     {
-      "name": "新浪AI热点小时报丨2026年11月04日01时 今日实时AI热点速递",
+      "name": "单卡就能跑！Meta开源30B新模型，编程跑分追平2.8T Kimi",
       "type": "news",
-      "platform": "新浪科技",
-      "url": "https://k.sina.cn/article_7857201856_1d45362c001908tje0.html?from=tech",
-      "summary": "小时级AI热点聚合：乌镇峰会聚焦开源大模型普惠与安全治理，GPT-6.2 Astra与Claude Mythos 5.5同日曝光引发11月旗舰模型集中更新预期，我国AI推理数据量首超训练数据量。",
+      "platform": "机器之心",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-19-6",
+      "summary": "Meta开源30B参数模型Glimmer 1.5，24GB显存4090即可跑512K上下文，配上2.8B辅助模型用推测解码提速，并开源本地推理框架muse-inference，三行命令接入现有智能体框架免API Key。",
       "popularity": {
-        "views": 0,
-        "likes": 0,
-        "comments": 0
-      },
-      "usability": {
-        "difficulty": "easy",
-        "deployment": "simple",
-        "docs_quality": "medium",
-        "requires_coding": false
-      },
-      "practicality": {
-        "scope": "wide",
-        "scenarios": [
-          "行业动态",
-          "大模型"
-        ],
-        "maturity": "stable"
-      },
-      "freshness": {
-        "publish_date": "2026-11-04T01:00:00"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "filtered": false,
-      "total_score": 51.25,
-      "detail_scores": {
-        "popularity": 0.0,
-        "usability": 81.0,
-        "practicality": 76.0,
-        "freshness": 60
-      },
-      "collected_on": "2026-11-03"
-    },
-    {
-      "name": "Harness Engineering 元年：AI Agent 从「能跑」走向「可控交付」的工程门禁实践",
-      "type": "news",
-      "platform": "CSDN",
-      "url": "https://blog.csdn.net/m0_74899094/article/details/169730002",
-      "summary": "提出Agent上生产的四层递进门禁：识别演示环境差距、写操作人工审批与凭证脱敏、Loop与多智能体编排控制、技能化与记忆分层治理，并给出16条生产就绪自查清单。",
-      "popularity": {
-        "views": 390,
-        "likes": 9,
-        "comments": 1
+        "views": 58000,
+        "likes": 3600,
+        "comments": 470
       },
       "usability": {
         "difficulty": "medium",
-        "deployment": "medium",
+        "deployment": "simple",
         "docs_quality": "excellent",
         "requires_coding": true
       },
       "practicality": {
         "scope": "wide",
         "scenarios": [
-          "AI Agent",
-          "工程实践"
+          "开源模型",
+          "本地部署",
+          "AI Agent"
         ],
         "maturity": "stable"
       },
       "freshness": {
-        "publish_date": "2026-11-01T10:17:00"
+        "publish_date": "2026-12-19T09:00:00"
       },
       "pricing": {
         "has_paid_features": false
@@ -2495,43 +2211,94 @@
       "accessibility": {
         "blocked_in_china": false
       },
+      "collected_on": "2026-12-20",
       "filtered": false,
-      "total_score": 53.62,
+      "total_score": 89.0,
       "detail_scores": {
-        "popularity": 17.9,
-        "usability": 69.0,
-        "practicality": 76.0,
-        "freshness": 60
+        "popularity": 100,
+        "usability": 78.0,
+        "practicality": 78.0,
+        "freshness": 100
       },
-      "collected_on": "2026-11-03"
+      "title_zh": "单卡可跑：Meta 开源 30B 模型 Glimmer 1.5，编程跑分追平 2.8T Kimi",
+      "summary_zh": "Meta 开源 30B 参数模型 Glimmer 1.5，24GB 显存的 4090 即可支持 512K 上下文，并配 2.8B 辅助模型用推测解码提速。同步开源本地推理框架 muse-inference，三行命令接入现有 AI 应用与智能体，无需 API Key。",
+      "selected_on": "2026-12-20"
     },
     {
-      "name": "每日摘要 | AI追踪 | 2026.11.02：一夜之间GPT-6.2 Astra和Fable 5.5双双曝光",
+      "name": "49.43分登顶BIRD-Interact，openJiuwen DataSwarm如何让AI读懂企业数据？",
       "type": "news",
-      "platform": "AI追踪",
-      "url": "https://www.yeyulingfeng.com/a/1296002.html",
-      "summary": "开发者在Anthropic官网源代码中发现Claude Mythos 5.5字样，并晒出疑似Fable 5.5生成的3D游戏；OpenAI未官宣的GPT-6.2 Astra出现在Codex统计与API记录中，据称支持100万token上下文。",
+      "platform": "InfoQ",
+      "url": "https://www.infoq.cn/article/9l0UJw58NipkLM7vjAMU",
+      "summary": "openJiuwen开源数据智能体DataSwarm以49.43分登顶BIRD-Interact，通过把企业业务语义与指标规则绑定进查询计算，实现口径确认、条件继承与结果追溯，从写一条SQL走向交付完整数据工作。",
       "popularity": {
-        "views": 0,
-        "likes": 0,
-        "comments": 0
+        "views": 34000,
+        "likes": 2100,
+        "comments": 320
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "simple",
+        "docs_quality": "excellent",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "wide",
+        "scenarios": [
+          "数据智能体",
+          "企业数据",
+          "评估基准"
+        ],
+        "maturity": "stable"
+      },
+      "freshness": {
+        "publish_date": "2026-12-18T14:00:00"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "collected_on": "2026-12-20",
+      "filtered": false,
+      "total_score": 89.0,
+      "detail_scores": {
+        "popularity": 100,
+        "usability": 78.0,
+        "practicality": 78.0,
+        "freshness": 100
+      },
+      "title_zh": "49.43 分登顶 BIRD-Interact：openJiuwen DataSwarm 如何让 AI 读懂企业数据",
+      "summary_zh": "openJiuwen 开源数据智能体 DataSwarm 以 49.43 分登顶 BIRD-Interact 榜单。它把企业业务语义与指标规则绑定进查询计算，实现口径确认、条件继承与结果追溯，让数据智能体从“写出一条 SQL”走向“交付完整数据工作”。",
+      "selected_on": "2026-12-20"
+    },
+    {
+      "name": "OpenAI Skydive刚发就被开源平替：Opensky是什么、能干什么、值不值得试",
+      "type": "news",
+      "platform": "掘金",
+      "url": "https://juejin.cn/post/7720427703660707840",
+      "summary": "开源桌面智能体Opensky（MIT）作为Skydive平替，语音/文字操控电脑，本地命令短路中位266毫秒，支持14种模型连接与完全离线，代码架构测试全公开，约4.8k Star。",
+      "popularity": {
+        "views": 45000,
+        "likes": 2800,
+        "comments": 410
       },
       "usability": {
         "difficulty": "easy",
         "deployment": "simple",
-        "docs_quality": "medium",
+        "docs_quality": "excellent",
         "requires_coding": false
       },
       "practicality": {
         "scope": "medium",
         "scenarios": [
-          "大模型",
-          "模型评测"
+          "桌面智能体",
+          "开源工具"
         ],
-        "maturity": "medium"
+        "maturity": "stable"
       },
       "freshness": {
-        "publish_date": "2026-11-02T20:00:00"
+        "publish_date": "2026-12-18T20:00:00"
       },
       "pricing": {
         "has_paid_features": false
@@ -2539,148 +2306,68 @@
       "accessibility": {
         "blocked_in_china": false
       },
+      "collected_on": "2026-12-20",
       "filtered": false,
-      "total_score": 45.25,
-      "detail_scores": {
-        "popularity": 0.0,
-        "usability": 81.0,
-        "practicality": 52.0,
-        "freshness": 60
-      },
-      "collected_on": "2026-11-03"
-    },
-    {
-      "name": "小米开源了个150元的AI小玩意，火到配件都涨价了",
-      "type": "news",
-      "platform": "量子位",
-      "url": "https://www.qbitai.com/2026-11-507107.html",
-      "summary": "小米开源一款百元级AI桌宠硬件，可指挥Agent执行任务并联动控制智能家居，代码与硬件方案开放，成为低成本切入AI硬件与Agent交互的样本。",
-      "popularity": {
-        "views": 0,
-        "likes": 0,
-        "comments": 0
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "simple",
-        "docs_quality": "medium",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "AI Agent",
-          "智能硬件"
-        ],
-        "maturity": "medium"
-      },
-      "freshness": {
-        "publish_date": "2026-11-02T14:08:00"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "filtered": false,
-      "total_score": 42.25,
-      "detail_scores": {
-        "popularity": 0.0,
-        "usability": 69.0,
-        "practicality": 52.0,
-        "freshness": 60
-      },
-      "collected_on": "2026-11-03"
-    },
-    {
-      "name": "与DeepSeek Super Agent理念同频：人大复旦提出CoworkOS，构建你的「超级AI同事」",
-      "type": "news",
-      "platform": "机器之心",
-      "url": "https://3g.163.com/news/article/LAQHFKUE0511AQHO.html",
-      "summary": "人大与复旦提出CoworkOS，由主智能体、协调运行时、子智能体三层协作，支持后台长任务与跨会话续跑，人和Agent可共改同一份文档、CAD或Blender作品；在12项基准中6项最优。",
-      "popularity": {
-        "views": 0,
-        "likes": 0,
-        "comments": 0
-      },
-      "usability": {
-        "difficulty": "hard",
-        "deployment": "medium",
-        "docs_quality": "medium",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "AI Agent",
-          "生产力工具"
-        ],
-        "maturity": "experimental"
-      },
-      "freshness": {
-        "publish_date": "2026-11-03T12:05:00"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "filtered": false,
-      "total_score": 33.75,
-      "detail_scores": {
-        "popularity": 0.0,
-        "usability": 44.0,
-        "practicality": 43.0,
-        "freshness": 60
-      },
-      "collected_on": "2026-11-03"
-    },
-    {
-      "name": "GPT-6 自主爆改 Qwen 权重被吹成神？Meta 知名研究员泼冷水",
-      "type": "news",
-      "platform": "36氪",
-      "url": "https://36kr.com/p/4053956984411269",
-      "summary": "从另一面审视权重编辑：Gemma 3 270M 对照实验仅从 6.8% 升到 7% 左右，说明当前方法更像「排障」而非注入新能力；但对模型审计、后门检测、局部缺陷修复等方向意义明确，是可解释性研究值得关注的新线索。",
-      "popularity": {
-        "views": 88000,
-        "likes": 610,
-        "comments": 190
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "simple",
-        "docs_quality": "medium",
-        "requires_coding": false
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "大模型",
-          "安全治理"
-        ],
-        "maturity": "experimental"
-      },
-      "freshness": {
-        "publish_date": "2026-11-03T09:00:00"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "filtered": false,
-      "total_score": 70.0,
+      "total_score": 87.75,
       "detail_scores": {
         "popularity": 100,
-        "usability": 69.0,
-        "practicality": 43.0,
-        "freshness": 60
+        "usability": 90.0,
+        "practicality": 61.0,
+        "freshness": 100
       },
-      "collected_on": "2026-11-04"
+      "title_zh": "OpenAI Skydive 刚发布即被开源平替：Opensky 能做什么、值不值得试",
+      "summary_zh": "开源桌面智能体 Opensky（MIT）作为 Skydive 的开源替代，支持语音/文字操控电脑，本地命令短路中位 266 毫秒，提供 14 种模型连接方式并可完全离线运行。代码与测试全公开，约 4.8k 星，但性能数据为作者单机自测。",
+      "selected_on": "2026-12-20"
     },
+    {
+      "name": "OpenAI挑战爆火的世界模型",
+      "type": "news",
+      "platform": "36氪",
+      "url": "https://36kr.com/p/4117413022471813",
+      "summary": "OpenAI的Skydive桌面智能体被机器人团队零训练用于操控机械臂，看画面点鼠标66秒完成积木装箱，冲击世界模型路线；文章也剖析了良率、精细控制、算力三道落地门槛。",
+      "popularity": {
+        "views": 63000,
+        "likes": 3900,
+        "comments": 640
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "medium",
+        "docs_quality": "medium",
+        "requires_coding": false
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "AI Agent",
+          "具身智能"
+        ],
+        "maturity": "stable"
+      },
+      "freshness": {
+        "publish_date": "2026-12-18T17:20:00"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "collected_on": "2026-12-20",
+      "filtered": false,
+      "total_score": 80.25,
+      "detail_scores": {
+        "popularity": 100,
+        "usability": 60.0,
+        "practicality": 61.0,
+        "freshness": 100
+      },
+      "title_zh": "OpenAI 挑战爆火的世界模型",
+      "summary_zh": "OpenAI 的桌面智能体 Skydive 被机器人团队零训练用于操控机械臂，看画面点鼠标 66 秒完成积木装箱，冲击“世界模型唯一论”。文章同时剖析良率安全、精细控制与算力成本三道落地门槛，认为世界模型仍有不可替代价值。",
+      "selected_on": "2026-12-20"
+    }
+  ],
+  "pending_items": [
     {
       "name": "GPT-6 爆改模型权重，数学能力狂飙 6 倍，MIT 博一新作破圈了",
       "type": "news",
@@ -6827,6 +6514,314 @@
         "usability": 41.0,
         "practicality": 54.0,
         "freshness": 80
+      }
+    },
+    {
+      "name": "「再难再贵也要干」，揭秘一款AI汽车的诞生",
+      "type": "news",
+      "platform": "36氪",
+      "url": "https://www.36kr.com/p/4118738892066816",
+      "summary": "火山引擎发布豆包座舱助手双擎版，首次将豆包端侧语音与多模态模型部署到汽车，always on持续聆听观察并积累记忆，端侧快思考1秒响应，AIVA ME7首发搭载。",
+      "popularity": {
+        "views": 47000,
+        "likes": 2800,
+        "comments": 390
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "medium",
+        "docs_quality": "medium",
+        "requires_coding": false
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "端侧模型",
+          "智能体"
+        ],
+        "maturity": "medium"
+      },
+      "freshness": {
+        "publish_date": "2026-12-19T21:40:00"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "collected_on": "2026-12-20",
+      "filtered": false,
+      "total_score": 78.0,
+      "detail_scores": {
+        "popularity": 100,
+        "usability": 60.0,
+        "practicality": 52.0,
+        "freshness": 100
+      }
+    },
+    {
+      "name": "Cloudflare允许网站为AI代理提供搜索端点",
+      "type": "news",
+      "platform": "InfoQ",
+      "url": "https://www.infoq.cn/article/VPXYELcGucNQp7TeU5EG",
+      "summary": "Cloudflare推出Search for Agents，网站可通过/.well-known/search端点为AI代理提供结构化搜索，免费套餐每日500页、500万摄入Token与1000次查询，五分钟即可为小站开启。",
+      "popularity": {
+        "views": 26000,
+        "likes": 1500,
+        "comments": 240
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "medium",
+        "docs_quality": "medium",
+        "requires_coding": false
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "AI Agent",
+          "基础设施"
+        ],
+        "maturity": "medium"
+      },
+      "freshness": {
+        "publish_date": "2026-12-18T09:00:00"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "collected_on": "2026-12-20",
+      "filtered": false,
+      "total_score": 78.0,
+      "detail_scores": {
+        "popularity": 100,
+        "usability": 60.0,
+        "practicality": 52.0,
+        "freshness": 100
+      }
+    },
+    {
+      "name": "对话陈安妮：搞破产了都要做仿生Agent",
+      "type": "news",
+      "platform": "量子位",
+      "url": "https://www.qbitai.com/2026/12/517876.html",
+      "summary": "快看漫画陈安妮详解仿生Agent产品Livo，以人格、主动意图、预测决策、自进化四层机制模拟人类心智，并发布记忆框架MindMem与基准MemReal-Bench，SMR得分59.03%领先基线24.19%。",
+      "popularity": {
+        "views": 42000,
+        "likes": 2600,
+        "comments": 430
+      },
+      "usability": {
+        "difficulty": "hard",
+        "deployment": "medium",
+        "docs_quality": "medium",
+        "requires_coding": false
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "AI Agent",
+          "记忆系统"
+        ],
+        "maturity": "experimental"
+      },
+      "freshness": {
+        "publish_date": "2026-12-18T17:38:27"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "collected_on": "2026-12-20",
+      "filtered": false,
+      "total_score": 71.75,
+      "detail_scores": {
+        "popularity": 100,
+        "usability": 44.0,
+        "practicality": 43.0,
+        "freshness": 100
+      }
+    },
+    {
+      "name": "绷，GPT-6.3 Astra学会汽修了，听声就能修",
+      "type": "news",
+      "platform": "量子位",
+      "url": "https://www.qbitai.com/2026/12/518009.html",
+      "summary": "开发者用GPT-6.3 Astra仅凭异响音频推断汽车零件故障，展示通用模型感知、推理与编程能力结合，可降低机械声学诊断、唇语识别等专业应用开发门槛，准确率仍需进一步测试。",
+      "popularity": {
+        "views": 51000,
+        "likes": 3100,
+        "comments": 520
+      },
+      "usability": {
+        "difficulty": "hard",
+        "deployment": "medium",
+        "docs_quality": "medium",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "narrow",
+        "scenarios": [
+          "大模型",
+          "故障诊断"
+        ],
+        "maturity": "experimental"
+      },
+      "freshness": {
+        "publish_date": "2026-12-19T11:20:00"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "collected_on": "2026-12-20",
+      "filtered": false,
+      "total_score": 68.0,
+      "detail_scores": {
+        "popularity": 100,
+        "usability": 44.0,
+        "practicality": 28.0,
+        "freshness": 100
+      }
+    },
+    {
+      "name": "从预测单结构到开源决策框架：智源发布OCDDE，揭示AI制药推理时扩展潜力",
+      "type": "news",
+      "platform": "机器之心",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-18-4",
+      "summary": "北京智源开源模块化临床前药物设计引擎OCDDE v0.1，基于全原子模型OpenComplex 2.5，采用采样优先策略，Agent凭序列与SMILES即可本地跑通成药性评估等四大任务，适配昇腾910C。",
+      "popularity": {
+        "views": 22000,
+        "likes": 1400,
+        "comments": 210
+      },
+      "usability": {
+        "difficulty": "hard",
+        "deployment": "medium",
+        "docs_quality": "medium",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "narrow",
+        "scenarios": [
+          "AI4S",
+          "智能体"
+        ],
+        "maturity": "experimental"
+      },
+      "freshness": {
+        "publish_date": "2026-12-18T10:00:00"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "collected_on": "2026-12-20",
+      "filtered": false,
+      "total_score": 68.0,
+      "detail_scores": {
+        "popularity": 100,
+        "usability": 44.0,
+        "practicality": 28.0,
+        "freshness": 100
+      }
+    },
+    {
+      "name": "ATS：从零构建Agent信任基础设施",
+      "type": "news",
+      "platform": "掘金",
+      "url": "https://juejin.cn/post/7720541188005756978",
+      "summary": "开源复盘Agent Trust Stack，沿引入—语义—执行—结算主线拆解Python与TypeScript共九个信任组件，用omni-evidence-demo串成可离线验证证据链，遵循Fail-Closed与零运行时依赖。",
+      "popularity": {
+        "views": 18000,
+        "likes": 1100,
+        "comments": 180
+      },
+      "usability": {
+        "difficulty": "hard",
+        "deployment": "medium",
+        "docs_quality": "medium",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "narrow",
+        "scenarios": [
+          "AI Agent",
+          "信任基础设施"
+        ],
+        "maturity": "experimental"
+      },
+      "freshness": {
+        "publish_date": "2026-12-19T10:00:00"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "collected_on": "2026-12-20",
+      "filtered": false,
+      "total_score": 68.0,
+      "detail_scores": {
+        "popularity": 100,
+        "usability": 44.0,
+        "practicality": 28.0,
+        "freshness": 100
+      }
+    },
+    {
+      "name": "爆火圆明园复原案例：GPT-6.3 Astra + Codex操控Blender完整工作流教程",
+      "type": "news",
+      "platform": "CSDN",
+      "url": "https://devpress.csdn.net/aibjcy/6b249ef640858c2d8822e224.html",
+      "summary": "教程拆解多模态编程智能体写bpy脚本操控无头Blender的三维复原闭环，含实例化共享网格、分级渲染等护栏，实测内存从33GB降至2GB，适合古建复原与影视预演。",
+      "popularity": {
+        "views": 20000,
+        "likes": 1300,
+        "comments": 190
+      },
+      "usability": {
+        "difficulty": "hard",
+        "deployment": "medium",
+        "docs_quality": "medium",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "narrow",
+        "scenarios": [
+          "编程智能体",
+          "三维建模"
+        ],
+        "maturity": "experimental"
+      },
+      "freshness": {
+        "publish_date": "2026-12-18T12:00:00"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "collected_on": "2026-12-20",
+      "filtered": false,
+      "total_score": 68.0,
+      "detail_scores": {
+        "popularity": 100,
+        "usability": 44.0,
+        "practicality": 28.0,
+        "freshness": 100
       }
     }
   ]
