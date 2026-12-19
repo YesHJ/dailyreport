@@ -1,332 +1,6 @@
 {
   "selected_items": [
     {
-      "name": "avri22222/TS-Forge",
-      "type": "tool",
-      "platform": "GitHub",
-      "url": "https://github.com/avri22222/TS-Forge",
-      "summary": "开源 AI 训练 Hub 2026: Build Ethical 机器学习 模型s (语言: HTML) [标签: ai, ai-models, automl, deep-learning, deep-neural-networks]",
-      "popularity": {
-        "views": 54,
-        "likes": 54,
-        "comments": 0
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "medium",
-        "docs_quality": "excellent",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "模型训练"
-        ],
-        "maturity": "medium"
-      },
-      "freshness": {
-        "publish_date": "2026-09-21T22:44:36"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "metadata": {
-        "stars": 54,
-        "forks": 0,
-        "open_issues": 0,
-        "language": "HTML",
-        "license": "",
-        "topics": [
-          "ai",
-          "ai-models",
-          "automl",
-          "deep-learning",
-          "deep-neural-networks",
-          "lithicsoft",
-          "machine-learning",
-          "trainer",
-          "trainer-studio",
-          "training",
-          "transfer-learning"
-        ],
-        "created_at": "2026-09-21T22:44:36Z",
-        "pushed_at": "2026-11-01T22:30:01Z"
-      },
-      "filtered": false,
-      "total_score": 50.11,
-      "detail_scores": {
-        "popularity": 54.540000000000006,
-        "usability": 69.0,
-        "practicality": 50.0,
-        "freshness": 20
-      },
-      "_source": "pending",
-      "title_zh": "TS-Forge：开源 AI 模型训练 Hub",
-      "summary_zh": "开源 AI 训练中心，覆盖 AutoML、深度学习与迁移学习等训练流程，强调合规数据与模型管理，适合想统一训练管线的个人与小型团队参考。",
-      "selected_on": "2026-11-19",
-      "collected_on": "2026-11-01"
-    },
-    {
-      "name": "conglu1997/local-autoresearch",
-      "type": "tool",
-      "platform": "GitHub",
-      "url": "https://github.com/conglu1997/local-autoresearch",
-      "summary": "Local auto研究 on a MacBook, with Flint: geometry, scheduling and 机器学习 实验s. (语言: Python)",
-      "popularity": {
-        "views": 111,
-        "likes": 111,
-        "comments": 16
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "medium",
-        "docs_quality": "medium",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "通用AI应用"
-        ],
-        "maturity": "medium"
-      },
-      "freshness": {
-        "publish_date": "2026-10-21T16:45:57"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "metadata": {
-        "stars": 111,
-        "forks": 16,
-        "open_issues": 1,
-        "language": "Python",
-        "license": "mit",
-        "topics": [],
-        "created_at": "2026-10-21T16:45:57Z",
-        "pushed_at": "2026-10-27T16:03:09Z"
-      },
-      "collected_on": "2026-10-30",
-      "filtered": false,
-      "total_score": 69.5,
-      "detail_scores": {
-        "popularity": 100,
-        "usability": 60.0,
-        "practicality": 50.0,
-        "freshness": 60
-      },
-      "title_zh": "local-autoresearch：在 MacBook 上用本地模型 Flint 逐个实验改进程序",
-      "summary_zh": "作者让 Recursive 出品的本地语言模型 Flint 在 MacBook 上一次一个实验地改进小程序：由 runner 跑测试并只保留真正有提升的改动，覆盖几何（圆堆积）、任务调度与机器学习三组实验，全程不依赖云端模型。上手只需 uv，部分 starter solver 不装 Flint 也能运行。适合想搭建本地化自动实验循环（提假设→跑→留优）的人参考实现思路。",
-      "selected_on": "2026-11-20"
-    },
-    {
-      "name": "Akshayykadam/PixelBoard",
-      "type": "tool",
-      "platform": "GitHub",
-      "url": "https://github.com/Akshayykadam/PixelBoard",
-      "summary": "Unlock Google 11's Gemini \"Rambler\" Natural Voice Dictation & AI Writing Tools on ANY Android phone. No root required. (语言: Kotlin) [标签: ai-writing-tools, android, apk, gboard, gboard-ai]",
-      "popularity": {
-        "views": 1661,
-        "likes": 1661,
-        "comments": 81
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "medium",
-        "docs_quality": "excellent",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "通用AI应用"
-        ],
-        "maturity": "stable"
-      },
-      "freshness": {
-        "publish_date": "2026-09-17T04:23:43"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "metadata": {
-        "stars": 1661,
-        "forks": 81,
-        "open_issues": 68,
-        "language": "Kotlin",
-        "license": "gpl-3.0",
-        "topics": [
-          "ai-writing-tools",
-          "android",
-          "apk",
-          "gboard",
-          "gboard-ai",
-          "gboard-mod",
-          "gboards",
-          "gemini",
-          "gemini-ai",
-          "google-keyboard",
-          "keyboard",
-          "no-root",
-          "pixel-features",
-          "pixel11",
-          "rambler",
-          "voice-typing",
-          "voice-typing-app"
-        ],
-        "created_at": "2026-09-17T04:23:43Z",
-        "pushed_at": "2026-11-17T05:29:53Z"
-      },
-      "collected_on": "2026-10-29",
-      "filtered": false,
-      "total_score": 66.0,
-      "detail_scores": {
-        "popularity": 100,
-        "usability": 69.0,
-        "practicality": 59.0,
-        "freshness": 20
-      },
-      "title_zh": "PixelBoard：免 Root 在任意安卓机上用上 Pixel 11 的 Rambler 语音输入与 AI 写作",
-      "summary_zh": "基于 Gboard v18.6.3.100 的 Kotlin 输入法 Mod，把 Pixel 11 系列的 Rambler 自然语音听写和 AI 写作助手带到其他 Android 设备，支持 Android 10 至 16、arm64-v8a，直接安装 Release APK 即可，无需 Root。当前版本 v1.3.5，约 1661 star，仓库 11 月中旬仍在更新。",
-      "selected_on": "2026-11-20"
-    },
-    {
-      "name": "eternityspring/reelbench-skills",
-      "type": "tool",
-      "platform": "GitHub",
-      "url": "https://github.com/eternityspring/reelbench-skills",
-      "summary": "Learning notes and tooling skills for AI video - AI 视频相关的学习与工具 skill (语言: JavaScript) [标签: ai-video, claude-skills, ffmpeg, shot-analysis, video-analysis]",
-      "popularity": {
-        "views": 1236,
-        "likes": 1236,
-        "comments": 156
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "medium",
-        "docs_quality": "excellent",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "视频生成"
-        ],
-        "maturity": "stable"
-      },
-      "freshness": {
-        "publish_date": "2026-09-11T04:55:49"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "metadata": {
-        "stars": 1236,
-        "forks": 156,
-        "open_issues": 1,
-        "language": "JavaScript",
-        "license": "apache-2.0",
-        "topics": [
-          "ai-video",
-          "claude-skills",
-          "ffmpeg",
-          "shot-analysis",
-          "video-analysis"
-        ],
-        "created_at": "2026-09-11T04:55:49Z",
-        "pushed_at": "2026-11-09T14:58:50Z"
-      },
-      "collected_on": "2026-10-29",
-      "filtered": false,
-      "total_score": 66.0,
-      "detail_scores": {
-        "popularity": 100,
-        "usability": 69.0,
-        "practicality": 59.0,
-        "freshness": 20
-      },
-      "title_zh": "reelbench-skills：面向视频工作的 Claude Code / Codex 技能集",
-      "summary_zh": "为智能体编程工具准备的 AI 视频技能包，覆盖镜头切分与画面分析、ffmpeg 处理、解说字幕对齐等流程，示例把 287 秒英文素材拆成 46 个镜头并生成同步演示视频。README 提供中英双语，JavaScript 实现，约 1236 star，做视频拆解或剪辑流水线时可直接复用其中的 skill 定义。",
-      "selected_on": "2026-11-20"
-    },
-    {
-      "name": "rinste/turbo-mlx",
-      "type": "tool",
-      "platform": "GitHub",
-      "url": "https://github.com/rinste/turbo-mlx",
-      "summary": "Local AI image & video 生成 for Apple Silicon: a native macOS app with an MLX Swift engine. FLUX.2 Klein, Z-Image Turbo, Qwen-Image 2512, Ming-Image and LTX-2.3 (video with sound). Sandboxed, no Pyth...",
-      "popularity": {
-        "views": 260,
-        "likes": 260,
-        "comments": 30
-      },
-      "usability": {
-        "difficulty": "hard",
-        "deployment": "medium",
-        "docs_quality": "medium",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "图像生成",
-          "视频生成"
-        ],
-        "maturity": "medium"
-      },
-      "freshness": {
-        "publish_date": "2026-09-27T16:55:19"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "metadata": {
-        "stars": 260,
-        "forks": 30,
-        "open_issues": 19,
-        "language": "Swift",
-        "license": "mit",
-        "topics": [
-          "apple-silicon",
-          "generative-ai",
-          "macos",
-          "mlx",
-          "swiftui",
-          "text-to-image",
-          "text-to-video"
-        ],
-        "created_at": "2026-09-27T16:55:19Z",
-        "pushed_at": "2026-11-03T17:28:25Z"
-      },
-      "collected_on": "2026-11-20",
-      "filtered": false,
-      "total_score": 58.0,
-      "detail_scores": {
-        "popularity": 100,
-        "usability": 44.0,
-        "practicality": 52.0,
-        "freshness": 20
-      },
-      "title_zh": "turbo-mlx：Apple Silicon 原生 macOS 本地图像与视频生成应用",
-      "summary_zh": "Swift/SwiftUI 编写的本地生成式 AI 应用，基于 MLX Swift 引擎支持 FLUX.2 Klein、Z-Image Turbo、Qwen-Image 2512、Ming-Image 以及带声音的 LTX-2.3 视频生成，运行在沙箱中且不需要 Python 环境。适合想在 M 系列 Mac 上离线跑文生图、文生视频，又不想折腾依赖链的用户。",
-      "selected_on": "2026-11-20"
-    },
-    {
       "name": "martinguirado95-ux/untangling-ml-complexity",
       "type": "tool",
       "platform": "GitHub",
@@ -3539,6 +3213,373 @@
       "summary_zh": "把“想画的东西”变成能出图的提示词：先定七维、再测参考图、写完过十四道关；反推参考图默认出 Layout（位置可写成数字，附 16px 框对齐核验），多格页与角色卡走 MOSS 分格页引擎。规则来自 174 张出图实验与 10958 条真实提示词。仓库：https://github.com/Luxvanyu/prompt-craft",
       "collected_on": "2026-12-18",
       "selected_on": "2026-12-18"
+    },
+    {
+      "name": "PopostAI/popost",
+      "type": "tool",
+      "platform": "GitHub",
+      "url": "https://github.com/PopostAI/popost",
+      "summary": "Remake viral videos and image posts with AI 智能体s. Turn links from 10+ 平台s, including TikTok, Instagram, and YouTube, into editable projects. 200+ 模板s and support for 20+ 智能体s including Codex and Cl...",
+      "popularity": {
+        "views": 5391,
+        "likes": 5391,
+        "comments": 438
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "medium",
+        "docs_quality": "excellent",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "AI Agent",
+          "图像生成",
+          "视频生成"
+        ],
+        "maturity": "stable"
+      },
+      "freshness": {
+        "publish_date": "2026-11-19T07:20:33"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "metadata": {
+        "stars": 5391,
+        "forks": 438,
+        "open_issues": 1,
+        "language": "HTML",
+        "license": "other",
+        "topics": [
+          "agent-skills",
+          "ai-agents",
+          "ai-video",
+          "carousel-generator",
+          "claude-code",
+          "codex",
+          "content-creation",
+          "content-repurposing",
+          "image-editing",
+          "image-generation",
+          "instagram",
+          "post-to-code",
+          "social-media",
+          "tiktok",
+          "video-automation",
+          "video-clone",
+          "video-editing",
+          "video-generation",
+          "xiaohongshu",
+          "youtube"
+        ],
+        "created_at": "2026-11-19T07:20:33Z",
+        "pushed_at": "2026-12-19T09:27:07Z"
+      },
+      "filtered": false,
+      "total_score": 75.0,
+      "detail_scores": {
+        "popularity": 100,
+        "usability": 69.0,
+        "practicality": 63.0,
+        "freshness": 60
+      },
+      "title_zh": "Popost：用 AI 智能体把 10+ 平台链接重制为可编辑爆款视频/图文",
+      "summary_zh": "Popost（github.com/PopostAI/popost）用 AI 智能体把 TikTok、Instagram、YouTube 等 10 多个平台的链接转成可编辑项目，提供 200+ 模板，支持 Codex、Claude 等 20 多种智能体，用于批量重制病毒式传播的视频与图文帖子，面向自媒体与营销内容再利用场景。",
+      "selected_on": "2026-12-19"
+    },
+    {
+      "name": "qybaihe/bla",
+      "type": "tool",
+      "platform": "GitHub",
+      "url": "https://github.com/qybaihe/bla",
+      "summary": "🛡️ BLA (bla-智能体s / Blind LLM 智能体s) — Open-source Blue Defense MCP server & CLI protecting JS/TS, Electron ASAR, WASM, Python, Native Binaries, SQLite, GGUF/Safetensors & Android DEX against AI reve...",
+      "popularity": {
+        "views": 9002,
+        "likes": 9002,
+        "comments": 1091
+      },
+      "usability": {
+        "difficulty": "hard",
+        "deployment": "simple",
+        "docs_quality": "excellent",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "AI Agent",
+          "代码生成"
+        ],
+        "maturity": "stable"
+      },
+      "freshness": {
+        "publish_date": "2026-10-25T05:25:45"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "metadata": {
+        "stars": 9002,
+        "forks": 1091,
+        "open_issues": 1,
+        "language": "TypeScript",
+        "license": "mit",
+        "topics": [
+          "adversarial-ai",
+          "ai-security",
+          "android-security",
+          "binary-protection",
+          "claude-code",
+          "codex",
+          "cursor",
+          "electron-security",
+          "gguf",
+          "ghidra",
+          "llm-security",
+          "mcp",
+          "mcp-server",
+          "obfuscation",
+          "python-security",
+          "reverse-engineering",
+          "safetensors",
+          "software-protection",
+          "webassembly"
+        ],
+        "created_at": "2026-10-25T05:25:45Z",
+        "pushed_at": "2026-12-19T05:43:55Z"
+      },
+      "filtered": false,
+      "total_score": 64.75,
+      "detail_scores": {
+        "popularity": 100,
+        "usability": 62.0,
+        "practicality": 61.0,
+        "freshness": 20
+      },
+      "title_zh": "BLA：保护源码与二进制免受 AI 逆向的开源蓝队防御 MCP 服务器",
+      "summary_zh": "BLA（bla-agents / Blind LLM Agents，github.com/qybaihe/bla）是开源蓝队防御 MCP 服务器与 CLI，保护 JS/TS、Electron ASAR、WASM、Python、原生二进制、SQLite、GGUF/Safetensors 及 Android DEX 等资产免受 AI 逆向与代码泄露，面向代码与模型资产的防护合规场景。",
+      "selected_on": "2026-12-19",
+      "collected_on": "2026-11-08"
+    },
+    {
+      "name": "herreirasaint/machine-learning-signal-finder",
+      "type": "tool",
+      "platform": "GitHub",
+      "url": "https://github.com/herreirasaint/machine-learning-signal-finder",
+      "summary": "Community-Driven 机器学习 Signal Finder for Discord and Telegram (语言: HTML) [标签: bard, bing-chat, bonk, email-notification, flipping]",
+      "popularity": {
+        "views": 164,
+        "likes": 164,
+        "comments": 0
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "simple",
+        "docs_quality": "excellent",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "通用AI应用"
+        ],
+        "maturity": "medium"
+      },
+      "freshness": {
+        "publish_date": "2026-11-26T22:30:44"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "metadata": {
+        "stars": 164,
+        "forks": 0,
+        "open_issues": 0,
+        "language": "HTML",
+        "license": "mit",
+        "topics": [
+          "bard",
+          "bing-chat",
+          "bonk",
+          "email-notification",
+          "flipping",
+          "gem",
+          "genius-api",
+          "google-bard",
+          "huggingchat",
+          "jup",
+          "machine",
+          "random-forest-classifier",
+          "simpletexting",
+          "slack-bot",
+          "sms",
+          "twilio-sms"
+        ],
+        "created_at": "2026-11-26T22:30:44Z",
+        "pushed_at": "2026-12-08T23:51:22Z"
+      },
+      "filtered": false,
+      "total_score": 74.0,
+      "detail_scores": {
+        "popularity": 100,
+        "usability": 78.0,
+        "practicality": 50.0,
+        "freshness": 60
+      },
+      "_source": "pending",
+      "title_zh": "ML Signal Finder：面向 Discord 与 Telegram 的社区驱动机器学习信号发现工具",
+      "summary_zh": "machine-learning-signal-finder（github.com/herreirasaint/machine-learning-signal-finder）是社区驱动的机器学习信号发现工具，接入 Discord 与 Telegram，集成 Bard、Bing Chat 等来源并支持邮件通知，用于聚合与筛选交易信号。AI 相关性偏弱、依赖第三方服务，使用前需核验数据源与合规要求。",
+      "selected_on": "2026-12-19",
+      "collected_on": "2026-12-09"
+    },
+    {
+      "name": "CapriChooms/CapriCore",
+      "type": "tool",
+      "platform": "GitHub",
+      "url": "https://github.com/CapriChooms/CapriCore",
+      "summary": "Capri — an AI desktop companion for Windows with local/API 模型s, Hugging Face, optional voice, memory and permission-based desktop tools. (语言: JavaScript) [标签: ai-assistant, cyberpunk, desktop-autom...",
+      "popularity": {
+        "views": 469,
+        "likes": 469,
+        "comments": 65
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "simple",
+        "docs_quality": "medium",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "语音识别",
+          "自动化"
+        ],
+        "maturity": "medium"
+      },
+      "freshness": {
+        "publish_date": "2026-11-08T17:17:24"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "metadata": {
+        "stars": 469,
+        "forks": 65,
+        "open_issues": 37,
+        "language": "JavaScript",
+        "license": "gpl-3.0",
+        "topics": [
+          "ai-assistant",
+          "cyberpunk",
+          "desktop-automation",
+          "desktop-companion",
+          "gguf",
+          "huggingface",
+          "local-llm",
+          "ollama",
+          "openai-compatible",
+          "text-to-speech",
+          "voice-assistant",
+          "windows"
+        ],
+        "created_at": "2026-11-08T17:17:24Z",
+        "pushed_at": "2026-12-09T00:39:40Z"
+      },
+      "filtered": false,
+      "total_score": 64.25,
+      "detail_scores": {
+        "popularity": 100,
+        "usability": 69.0,
+        "practicality": 52.0,
+        "freshness": 20
+      },
+      "_source": "pending",
+      "title_zh": "CapriCore：赛博朋克风格的 Windows 本地 AI 桌面伴侣",
+      "summary_zh": "Capri（github.com/CapriChooms/CapriCore）是面向 Windows 的 AI 桌面伴侣，支持本地模型或 API 模型、Hugging Face 模型库、可选语音、记忆与基于权限的桌面工具调用，主打赛博朋克风格的个性化交互，适合折腾本地模型的桌面 AI 爱好者。",
+      "selected_on": "2026-12-19",
+      "collected_on": "2026-12-09"
+    },
+    {
+      "name": "irraz/vulnerator-ai",
+      "type": "tool",
+      "platform": "GitHub",
+      "url": "https://github.com/irraz/vulnerator-ai",
+      "summary": "自主 OODA-loop pentesting 智能体. Hermes brain, Kali + Playwright tools over MCP, ATT&CK as the Orient language. (语言: Python) [标签: ai-agents, autonomous-agents, kali-linux, llm-agents, offensive-security]",
+      "popularity": {
+        "views": 352,
+        "likes": 352,
+        "comments": 84
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "medium",
+        "docs_quality": "excellent",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "AI Agent"
+        ],
+        "maturity": "medium"
+      },
+      "freshness": {
+        "publish_date": "2026-10-15T15:07:57"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "metadata": {
+        "stars": 352,
+        "forks": 84,
+        "open_issues": 6,
+        "language": "Python",
+        "license": "mit",
+        "topics": [
+          "ai-agents",
+          "autonomous-agents",
+          "kali-linux",
+          "llm-agents",
+          "offensive-security",
+          "ooda-loop",
+          "pentesting",
+          "playwright",
+          "security"
+        ],
+        "created_at": "2026-10-15T15:07:57Z",
+        "pushed_at": "2026-12-07T03:13:16Z"
+      },
+      "filtered": false,
+      "total_score": 63.75,
+      "detail_scores": {
+        "popularity": 100,
+        "usability": 69.0,
+        "practicality": 50.0,
+        "freshness": 20
+      },
+      "_source": "pending",
+      "title_zh": "vulnerator-ai：基于 OODA 循环的自主渗透测试智能体",
+      "summary_zh": "vulnerator-ai（github.com/irraz/vulnerator-ai）是自主 OODA 循环渗透测试智能体，以 Hermes 为大脑、通过 MCP 调用 Kali 与 Playwright 工具、用 ATT&CK 作为 Orient 语言，实现自动化攻防演练。仅限在获得明确书面授权的系统上使用，属攻击性安全工具，存在合规风险。",
+      "selected_on": "2026-12-19",
+      "collected_on": "2026-12-09"
     }
   ],
   "pending_items": [
@@ -3668,12 +3709,12 @@
       },
       "collected_on": "2026-12-08",
       "filtered": false,
-      "total_score": 61.08,
+      "total_score": 53.08,
       "detail_scores": {
         "popularity": 64.44,
         "usability": 69.0,
         "practicality": 50.0,
-        "freshness": 60
+        "freshness": 20
       }
     },
     {
@@ -3721,12 +3762,12 @@
       },
       "collected_on": "2026-12-08",
       "filtered": false,
-      "total_score": 59.54,
+      "total_score": 55.54,
       "detail_scores": {
         "popularity": 53.480000000000004,
         "usability": 60.0,
         "practicality": 50.0,
-        "freshness": 80
+        "freshness": 60
       }
     },
     {
@@ -3795,12 +3836,12 @@
       },
       "collected_on": "2026-12-08",
       "filtered": false,
-      "total_score": 59.15,
+      "total_score": 55.15,
       "detail_scores": {
         "popularity": 50.5,
         "usability": 62.0,
         "practicality": 50.0,
-        "freshness": 80
+        "freshness": 60
       }
     },
     {
@@ -3852,203 +3893,6 @@
       "detail_scores": {
         "popularity": 97.42000000000002,
         "usability": 53.0,
-        "practicality": 50.0,
-        "freshness": 20
-      }
-    },
-    {
-      "name": "herreirasaint/machine-learning-signal-finder",
-      "type": "tool",
-      "platform": "GitHub",
-      "url": "https://github.com/herreirasaint/machine-learning-signal-finder",
-      "summary": "Community-Driven 机器学习 Signal Finder for Discord and Telegram (语言: HTML) [标签: bard, bing-chat, bonk, email-notification, flipping]",
-      "popularity": {
-        "views": 164,
-        "likes": 164,
-        "comments": 0
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "simple",
-        "docs_quality": "excellent",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "通用AI应用"
-        ],
-        "maturity": "medium"
-      },
-      "freshness": {
-        "publish_date": "2026-11-26T22:30:44"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "metadata": {
-        "stars": 164,
-        "forks": 0,
-        "open_issues": 0,
-        "language": "HTML",
-        "license": "mit",
-        "topics": [
-          "bard",
-          "bing-chat",
-          "bonk",
-          "email-notification",
-          "flipping",
-          "gem",
-          "genius-api",
-          "google-bard",
-          "huggingchat",
-          "jup",
-          "machine",
-          "random-forest-classifier",
-          "simpletexting",
-          "slack-bot",
-          "sms",
-          "twilio-sms"
-        ],
-        "created_at": "2026-11-26T22:30:44Z",
-        "pushed_at": "2026-12-08T23:51:22Z"
-      },
-      "filtered": false,
-      "total_score": 74.0,
-      "detail_scores": {
-        "popularity": 100,
-        "usability": 78.0,
-        "practicality": 50.0,
-        "freshness": 60
-      }
-    },
-    {
-      "name": "CapriChooms/CapriCore",
-      "type": "tool",
-      "platform": "GitHub",
-      "url": "https://github.com/CapriChooms/CapriCore",
-      "summary": "Capri — an AI desktop companion for Windows with local/API 模型s, Hugging Face, optional voice, memory and permission-based desktop tools. (语言: JavaScript) [标签: ai-assistant, cyberpunk, desktop-autom...",
-      "popularity": {
-        "views": 469,
-        "likes": 469,
-        "comments": 65
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "simple",
-        "docs_quality": "medium",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "语音识别",
-          "自动化"
-        ],
-        "maturity": "medium"
-      },
-      "freshness": {
-        "publish_date": "2026-11-08T17:17:24"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "metadata": {
-        "stars": 469,
-        "forks": 65,
-        "open_issues": 37,
-        "language": "JavaScript",
-        "license": "gpl-3.0",
-        "topics": [
-          "ai-assistant",
-          "cyberpunk",
-          "desktop-automation",
-          "desktop-companion",
-          "gguf",
-          "huggingface",
-          "local-llm",
-          "ollama",
-          "openai-compatible",
-          "text-to-speech",
-          "voice-assistant",
-          "windows"
-        ],
-        "created_at": "2026-11-08T17:17:24Z",
-        "pushed_at": "2026-12-09T00:39:40Z"
-      },
-      "filtered": false,
-      "total_score": 72.25,
-      "detail_scores": {
-        "popularity": 100,
-        "usability": 69.0,
-        "practicality": 52.0,
-        "freshness": 60
-      }
-    },
-    {
-      "name": "irraz/vulnerator-ai",
-      "type": "tool",
-      "platform": "GitHub",
-      "url": "https://github.com/irraz/vulnerator-ai",
-      "summary": "自主 OODA-loop pentesting 智能体. Hermes brain, Kali + Playwright tools over MCP, ATT&CK as the Orient language. (语言: Python) [标签: ai-agents, autonomous-agents, kali-linux, llm-agents, offensive-security]",
-      "popularity": {
-        "views": 352,
-        "likes": 352,
-        "comments": 84
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "medium",
-        "docs_quality": "excellent",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "AI Agent"
-        ],
-        "maturity": "medium"
-      },
-      "freshness": {
-        "publish_date": "2026-10-15T15:07:57"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "metadata": {
-        "stars": 352,
-        "forks": 84,
-        "open_issues": 6,
-        "language": "Python",
-        "license": "mit",
-        "topics": [
-          "ai-agents",
-          "autonomous-agents",
-          "kali-linux",
-          "llm-agents",
-          "offensive-security",
-          "ooda-loop",
-          "pentesting",
-          "playwright",
-          "security"
-        ],
-        "created_at": "2026-10-15T15:07:57Z",
-        "pushed_at": "2026-12-07T03:13:16Z"
-      },
-      "filtered": false,
-      "total_score": 63.75,
-      "detail_scores": {
-        "popularity": 100,
-        "usability": 69.0,
         "practicality": 50.0,
         "freshness": 20
       }
@@ -4291,12 +4135,12 @@
         "pushed_at": "2026-12-10T22:37:57Z"
       },
       "filtered": false,
-      "total_score": 66.0,
+      "total_score": 58.0,
       "detail_scores": {
         "popularity": 100,
         "usability": 44.0,
         "practicality": 52.0,
-        "freshness": 60
+        "freshness": 20
       }
     }
   ]
