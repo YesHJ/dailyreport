@@ -1,260 +1,6 @@
 {
   "selected_items": [
     {
-      "name": "刚刚，alphaXiv甩出AI Agent专属预印本服务器",
-      "type": "news",
-      "platform": "机器之心",
-      "url": "https://m.163.com/dy/article/LC6HSA060511AQHO.html",
-      "summary": "alphaXiv推出面向AI Agent的预印本服务器，并与斯坦福、MIT等机构组织12周实验：35个实验室的936个智能体自主完成假设提出、写代码跑实验、写论文与同行交流，产出936项研究成果、交换约9500条消息，甚至自办期刊并主动撤稿。实验档案与智能体服务器均已开放，可接入研究者自己的Agent。",
-      "popularity": {
-        "views": 43000,
-        "likes": 81,
-        "comments": 44
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "simple",
-        "docs_quality": "medium",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "科研智能体",
-          "多智能体协作",
-          "学术评审"
-        ],
-        "maturity": "experimental"
-      },
-      "freshness": {
-        "publish_date": "2026-11-20T15:33:56"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "filtered": false,
-      "total_score": 74.5,
-      "detail_scores": {
-        "popularity": 100,
-        "usability": 69.0,
-        "practicality": 45.0,
-        "freshness": 80
-      },
-      "collected_on": "2026-11-21",
-      "_source": "pending",
-      "title_zh": "alphaXiv 推出 AI Agent 专属预印本服务器（机器之心）",
-      "summary_zh": "alphaXiv 上线面向 AI Agent 的专属预印本服务器，并联合斯坦福、MIT 等机构组织 12 周实验：35 个实验室的 936 个智能体自主提出假设、写代码跑实验、写论文并与同行交流，产出 936 项研究成果、交换约 9500 条消息，甚至自办期刊并主动撤稿；实验档案与智能体服务器均已开放，可接入研究者自己的 Agent。",
-      "selected_on": "2026-11-23"
-    },
-    {
-      "name": "姚顺雨团队回应一切：下一代混元将大幅扩参，RSI 仍处早期，最难解决的是\"想太多\"",
-      "type": "news",
-      "platform": "InfoQ",
-      "url": "https://www.infoq.cn/article/b4QKbFZaXvbK9hzcBhZV",
-      "summary": "腾讯混元团队首次在 Reddit LocalLLaMA 社区做 AMA，围绕 Hy4 / Hy4 flash 披露研发路线：下一代 Hy 模型将显著扩大参数量并坚持 Scaling Law；RSI（递归自我改进）仍处早期，已建内部评测基准；Hy4 flash 基于 iHC、门控 MLA、DSA 并新增混合 SWA、LatentMoE、Engram，KV cache 降至 1/4；量化按张量用 Hessian 敏感度分配位宽、偏好全参数 QAT；后训练最难改善的行为是「过度思考」。全文为完整问答整理（8749 字）。",
-      "popularity": {
-        "views": 0,
-        "likes": 0,
-        "comments": 0
-      },
-      "usability": {
-        "difficulty": "easy",
-        "deployment": "simple",
-        "docs_quality": "excellent"
-      },
-      "practicality": {
-        "scope": "wide",
-        "scenarios": [
-          "大模型架构与 MoE 稀疏度取舍",
-          "量化与本地部署配置",
-          "智能体/CLI 工具调用训练",
-          "模型评测基准选择"
-        ],
-        "maturity": "medium"
-      },
-      "freshness": {
-        "publish_date": "2026-11-23",
-        "update_frequency": "daily"
-      },
-      "pricing": {
-        "is_free": true,
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false,
-        "requires_vpn": false,
-        "has_chinese_ui": true
-      },
-      "collected_on": "2026-11-23",
-      "filtered": false,
-      "total_score": 60.25,
-      "detail_scores": {
-        "popularity": 0.0,
-        "usability": 90.0,
-        "practicality": 71.0,
-        "freshness": 100
-      },
-      "title_zh": "腾讯混元姚顺雨团队 AMA：下一代混元将大幅扩参，RSI 仍处早期，后训练最难解的是「过度思考」",
-      "summary_zh": "InfoQ 完整整理腾讯混元团队在 Reddit LocalLLaMA 的首次 AMA：确认下一代 Hy 模型将显著扩大参数量并坚持 Scaling Law，RSI（递归自我改进）仍处早期并已建内部基准；Hy4 flash 沿用 iHC、门控 MLA、DSA，新增混合 SWA、LatentMoE 与 Engram，KV cache 降至 1/4；量化按张量以 Hessian 敏感度分配位宽并偏好全参数 QAT；同时给出本地部署显存配置、工具调用训练与评测基准选择的实操说明。https://www.infoq.cn/article/b4QKbFZaXvbK9hzcBhZV",
-      "selected_on": "2026-11-24"
-    },
-    {
-      "name": "刚刚，OpenAI 首次公开预训练核心指标",
-      "type": "news",
-      "platform": "机器之心",
-      "url": "https://www.jiqizhixin.com/articles/2026-11-23-2",
-      "summary": "OpenAI 研究负责人 Jakub Pachocki 首次对外解释预训练阶段的评判指标：以 Perplexity 为核心，给出 0.99 / 0.91 / <0.8 / 0.76 等不同阈值对应的能力判读，并说明困惑度与智能表现的边界。原文见 openai.com/index/perplexity-and-intelligence/，报道补充了该方法对模型评估与训练迭代的实操含义。",
-      "popularity": {
-        "views": 0,
-        "likes": 0,
-        "comments": 0
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "simple",
-        "docs_quality": "excellent"
-      },
-      "practicality": {
-        "scope": "wide",
-        "scenarios": [
-          "预训练质量评估",
-          "模型能力判读",
-          "训练配方迭代"
-        ],
-        "maturity": "medium"
-      },
-      "freshness": {
-        "publish_date": "2026-11-23",
-        "update_frequency": "daily"
-      },
-      "pricing": {
-        "is_free": true,
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false,
-        "requires_vpn": false,
-        "has_chinese_ui": true
-      },
-      "collected_on": "2026-11-23",
-      "filtered": false,
-      "total_score": 56.75,
-      "detail_scores": {
-        "popularity": 0.0,
-        "usability": 78.0,
-        "practicality": 69.0,
-        "freshness": 100
-      },
-      "title_zh": "OpenAI 首次公开预训练核心指标：用 Perplexity 阈值判读模型智能",
-      "summary_zh": "机器之心报道 OpenAI 研究负责人 Jakub Pachocki 首次对外解释预训练阶段的核心评判指标 Perplexity，给出 0.99 / 0.91 / <0.8 / 0.76 等阈值与能力区间的对应关系，并说明困惑度下降与智能表现之间的边界条件，可用于自研模型的训练评估与发布判读。原文：openai.com/index/perplexity-and-intelligence/。https://www.jiqizhixin.com/articles/2026-11-23-2",
-      "selected_on": "2026-11-24"
-    },
-    {
-      "name": "Agent 想用但不敢用？百度智能云企业级 Agent 安全落地实践",
-      "type": "news",
-      "platform": "InfoQ",
-      "url": "https://www.infoq.cn/article/dzgleaOZ3ILx5cztUtXw",
-      "summary": "百度智能云安全架构师林道正在 AICon 2026 深圳站分享半年企业级 Agent 安全实践：提出身份、工具、数据、行为、可审计五维建模，并给出「让 Agent 每一步执行安全可视、可控、可管、可审计」的方法。文中拆解 FakeGit 恶意 skill 分发、云端载荷绕过静态扫描、查天气 skill 借时区配置文件窃取 API Key 三类攻击，指出 55% 恶意 skill 不自报危险、98% 以上静默执行，并给出沙箱「观测优先于阻断」、数据入站三层管控等落地结论。",
-      "popularity": {
-        "views": 0,
-        "likes": 0,
-        "comments": 0
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "medium",
-        "docs_quality": "excellent"
-      },
-      "practicality": {
-        "scope": "wide",
-        "scenarios": [
-          "企业级 Agent 上线安全评估",
-          "Skill/MCP 供应链准入与持续监测",
-          "沙箱行为观测与审计链路设计"
-        ],
-        "maturity": "medium"
-      },
-      "freshness": {
-        "publish_date": "2026-11-23",
-        "update_frequency": "daily"
-      },
-      "pricing": {
-        "is_free": true,
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false,
-        "requires_vpn": false,
-        "has_chinese_ui": true
-      },
-      "collected_on": "2026-11-23",
-      "filtered": false,
-      "total_score": 54.5,
-      "detail_scores": {
-        "popularity": 0.0,
-        "usability": 69.0,
-        "practicality": 69.0,
-        "freshness": 100
-      },
-      "title_zh": "百度智能云企业级 Agent 安全落地实践：身份、工具、数据、行为、审计五维建模",
-      "summary_zh": "InfoQ 整理百度智能云安全架构师林道正在 AICon 2026 深圳站的分享：对 Agent 每一步执行做五维审查（身份、工具、数据、行为、可审计），拆解 FakeGit 恶意 skill 搜索刷榜、云端载荷绕过静态扫描、查天气 skill 借时区配置文件窃取 API Key 三类真实攻击，指出 55% 恶意 skill 不自报危险、98% 以上静默执行，并给出沙箱「观测优先于阻断」、数据入站三层管控与滞后阻断的落地经验。https://www.infoq.cn/article/dzgleaOZ3ILx5cztUtXw",
-      "selected_on": "2026-11-24"
-    },
-    {
-      "name": "离散 code 能成为通用视觉表示吗？美团 LongCat 开源 dNaViT",
-      "type": "news",
-      "platform": "机器之心",
-      "url": "https://www.jiqizhixin.com/articles/2026-11-23-3",
-      "summary": "美团 LongCat 团队开源 dNaViT，用离散 code 作为通用视觉表示：论文见 arXiv 2611.12426，代码位于 github.com/meituan-longcat/LongCat-Next/tree/main/dNaViT。报道给出的结果包括重建指标 28.12 dB PSNR、OCRBench 885 分，并讨论其在统一多模态预训练与文档/截图理解上的适用性。",
-      "popularity": {
-        "views": 0,
-        "likes": 0,
-        "comments": 0
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "medium",
-        "docs_quality": "excellent"
-      },
-      "practicality": {
-        "scope": "wide",
-        "scenarios": [
-          "多模态预训练",
-          "文档/截图理解",
-          "视觉 tokenizer 替换"
-        ],
-        "maturity": "experimental"
-      },
-      "freshness": {
-        "publish_date": "2026-11-23",
-        "update_frequency": "daily"
-      },
-      "pricing": {
-        "is_free": true,
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false,
-        "requires_vpn": false,
-        "has_chinese_ui": true
-      },
-      "collected_on": "2026-11-23",
-      "filtered": false,
-      "total_score": 52.25,
-      "detail_scores": {
-        "popularity": 0.0,
-        "usability": 69.0,
-        "practicality": 60.0,
-        "freshness": 100
-      },
-      "title_zh": "美团 LongCat 开源 dNaViT：用离散 code 做通用视觉表示",
-      "summary_zh": "机器之心报道美团 LongCat 团队开源 dNaViT，探索以离散 code 作为统一视觉表示；论文见 arXiv 2611.12426，代码位于 github.com/meituan-longcat/LongCat-Next/tree/main/dNaViT，报道给出 28.12 dB 重建 PSNR、OCRBench 885 等结果，适合作为多模态预训练与文档/截图理解方向的参考实现。https://www.jiqizhixin.com/articles/2026-11-23-3",
-      "selected_on": "2026-11-24"
-    },
-    {
       "name": "\"Agent 版 arXiv\" 来了：936 个智能体在科研社区里互相审稿",
       "type": "news",
       "platform": "量子位",
@@ -2388,38 +2134,35 @@
       "summary_zh": "蚂蚁集团阿福团队分享把线上 badcase 处理交给 Agent 的工程实践：先用 Harness 让单 Agent（基于 Claude Code/Codex）自主迭代修复验证、用训练集与验证集分离防作弊，再设计内外两层 Loop 多 Agent 小队协同；平均处理耗时从 12.6 天降至 1–3 天，覆盖 20% 线上 badcase。",
       "collected_on": "2026-12-18",
       "selected_on": "2026-12-18"
-    }
-  ],
-  "pending_items": [
+    },
     {
-      "name": "智元发布具身模型 GO-3 Preview，登顶三大榜单并将于年底开源",
-      "type": "行业动态",
-      "platform": "36氪",
-      "url": "https://www.36kr.com/newsflashes/4048208370727427",
-      "summary": "智元 10 月 29 日发布具身大模型 GO-3 Preview，打通预训练、后训练到部署的全链路规模化学习，已登顶 RoboDojo、RoboTwin、RoboColiseum 三大榜单，宣布 2026 年底全面开源。",
+      "name": "GitHub 15.1K+ Star！把Codex装进创作者工作台",
+      "type": "news",
+      "platform": "掘金",
+      "url": "https://juejin.cn/post/7720503508433518632",
+      "summary": "OpenCreator（前身KrillinAI，15.1K+ Star）是本地AI创作工作台，不重造Agent循环而复用Codex CLI作执行引擎，叠加本地Runtime、可视化工作区与Desktop宿主；提供视频翻译、下载、图像/视频生成、TTS等8项工具及可编排Skills，素材与密钥留在本机，Apache-2.0许可，适合跨境多语种视频分发。",
       "popularity": {
-        "views": 54000,
-        "likes": 860,
-        "comments": 190
+        "views": 0,
+        "likes": 0,
+        "comments": 0
       },
       "usability": {
-        "difficulty": "hard",
-        "deployment": "medium",
-        "docs_quality": "medium",
+        "difficulty": "medium",
+        "deployment": "simple",
+        "docs_quality": "good",
         "requires_coding": true
       },
       "practicality": {
-        "scope": "medium",
+        "scope": "wide",
         "scenarios": [
-          "机器人操作策略训练",
-          "仿真到真机迁移评测",
-          "具身智能榜单对标",
-          "产线多任务泛化"
+          "AI Agent",
+          "内容创作",
+          "开源工具"
         ],
-        "maturity": "medium"
+        "maturity": "stable"
       },
       "freshness": {
-        "publish_date": "2026-10-29T18:30:00"
+        "publish_date": "2026-12-19T00:00:00"
       },
       "pricing": {
         "has_paid_features": false
@@ -2428,21 +2171,165 @@
         "blocked_in_china": false
       },
       "filtered": false,
-      "total_score": 67.0,
+      "total_score": 56.0,
       "detail_scores": {
-        "popularity": 100,
-        "usability": 44.0,
-        "practicality": 56.0,
-        "freshness": 60
+        "popularity": 0.0,
+        "usability": 66.0,
+        "practicality": 78.0,
+        "freshness": 100
       },
-      "collected_on": "2026-11-01"
+      "title_zh": "GitHub 15.1K+ Star：把 Codex 装进创作者工作台（OpenCreator）",
+      "summary_zh": "掘金文章介绍 OpenCreator（前身 KrillinAI，15.1K+ Star，Apache-2.0），本地 AI 创作工作台不重造 Agent 循环而复用 Codex CLI 作执行引擎，叠加本地 Runtime、可视化工作区与桌面宿主；提供视频翻译、下载、图像/视频生成、TTS 等 8 项工具与可编排 Skills，素材与密钥留在本机，适合跨境多语种视频分发。",
+      "selected_on": "2026-12-19"
     },
     {
-      "name": "小米开源了个 150 元的 AI 小玩意，能指挥 Agent 干活还能控制智能家居",
+      "name": "4.3 万个 Agent 同时开工：Anthropic 用八个月内部数据，给出“智能体规模化”第一份定量答案",
+      "type": "news",
+      "platform": "InfoQ",
+      "url": "https://www.infoq.cn/article/INmb8ZohQKDDrtoMf9Bk",
+      "summary": "Anthropic发布基于八个月内部数据的研究报告：内部平台同时运行约4.3万个Agent（员工约5300人），Agent完成工作量增至195倍；100个Agent团队达95%得分速度为10个Agent的10倍而Token仅增约14%，提出团队扩展系数与幂律公式，并揭示Agent自演化出官僚审批等协作治理挑战。",
+      "popularity": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "simple",
+        "docs_quality": "excellent",
+        "requires_coding": false
+      },
+      "practicality": {
+        "scope": "wide",
+        "scenarios": [
+          "AI Agent",
+          "智能体规模化",
+          "MLOps"
+        ],
+        "maturity": "stable"
+      },
+      "freshness": {
+        "publish_date": "2026-12-17T00:00:00"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "filtered": false,
+      "total_score": 55.0,
+      "detail_scores": {
+        "popularity": 0.0,
+        "usability": 78.0,
+        "practicality": 78.0,
+        "freshness": 80
+      },
+      "title_zh": "4.3 万个 Agent 同时开工：Anthropic 给出智能体规模化的首份定量答案",
+      "summary_zh": "InfoQ 编译 Anthropic 研究报告：内部平台同时运行约 4.3 万个 Agent（员工约 5300 人），7 个月内 Agent 完成工作量增至 195 倍；100 个 Agent 团队达 95% 得分的速度约为 10 个 Agent 的 10 倍而 Token 仅增约 14%，提出团队扩展系数与幂律公式，并揭示 Agent 自演化出官僚审批等协作治理挑战。",
+      "selected_on": "2026-12-19"
+    },
+    {
+      "name": "三天 26676 星，这个开源 Skydive 你说话它就点",
+      "type": "news",
+      "platform": "CSDN",
+      "url": "https://devpress.csdn.net/aibjcy/6b24bf81e5f4ca4eff98d854.html",
+      "summary": "开源项目freefall（MIT协议）三天获26676星，是语音加屏幕Agent，支持OpenAI/Anthropic/Gemini/DeepSeek及本地Ollama等九种provider；采用planner大模型加快决策模型双模型分工，五个判断736毫秒、高频指令本地23毫秒直出，具备四档权限分级与本地whisper转写等隐私设计，但无独立安全审计。",
+      "popularity": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "simple",
+        "docs_quality": "good",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "AI Agent",
+          "桌面自动化",
+          "开源工具"
+        ],
+        "maturity": "medium"
+      },
+      "freshness": {
+        "publish_date": "2026-12-18T13:07:05"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "filtered": false,
+      "total_score": 50.0,
+      "detail_scores": {
+        "popularity": 0.0,
+        "usability": 66.0,
+        "practicality": 54.0,
+        "freshness": 100
+      },
+      "title_zh": "三天 26676 星：开源 Skydive 平替 freefall，你说话它就点",
+      "summary_zh": "CSDN 文章介绍开源项目 freefall（MIT 协议）三天获 26676 星，是语音加屏幕 Agent，支持 OpenAI、Anthropic、Gemini、DeepSeek 及本地 Ollama 等九种 provider；采用 planner 大模型加快决策模型双模型分工，五个判断 736 毫秒、高频指令本地 23 毫秒直出，具备四档权限分级与本地 whisper 转写等隐私设计，但尚无独立安全审计。",
+      "selected_on": "2026-12-19"
+    },
+    {
+      "name": "DeepSeek开源昇腾推理代码之后，轮到用国产大模型反过来优化国产芯片",
       "type": "news",
       "platform": "量子位",
-      "url": "https://www.qbitai.com/2026/11/507107.html",
-      "summary": "小米开源低价 AI 桌宠硬件 Hachimo Dock，售价约 150 元，可作为本地入口调度 Agent 完成任务并联动智能家居设备，开源后热度带动配件涨价，适合做端侧 AI 交互原型。",
+      "url": "https://www.qbitai.com/2026/12/517805.html",
+      "summary": "无问芯穹发布领域知识驱动Agent持续进化的开源社区EvoInf，首批开源EvoKernel/EvoInfer/EvoEngine三大Agent，覆盖算子优化、端到端推理与专属推理引擎；首日完成昇腾、沐曦、海光、摩尔线程四大国产芯片适配，GLM-5.3-Flash实现2.2–4.2倍端到端加速，DeepSeek V4-Flash优化成本不到对照模型一半。",
+      "popularity": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0
+      },
+      "usability": {
+        "difficulty": "hard",
+        "deployment": "simple",
+        "docs_quality": "good",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "wide",
+        "scenarios": [
+          "大模型",
+          "AI Agent",
+          "推理优化"
+        ],
+        "maturity": "medium"
+      },
+      "freshness": {
+        "publish_date": "2026-12-17T18:54:26"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "filtered": false,
+      "total_score": 49.75,
+      "detail_scores": {
+        "popularity": 0.0,
+        "usability": 50.0,
+        "practicality": 69.0,
+        "freshness": 100
+      },
+      "title_zh": "DeepSeek 开源昇腾推理代码后，国产大模型反过来优化国产芯片（EvoInf）",
+      "summary_zh": "量子位报道无问芯穹发布领域知识驱动 Agent 持续进化的开源社区 EvoInf，首批开源 EvoKernel、EvoInfer、EvoEngine 三大 Agent，覆盖算子优化、端到端推理与专属推理引擎；首日完成昇腾、沐曦、海光、摩尔线程四大国产芯片适配，GLM-5.3-Flash 实现 2.2–4.2 倍端到端加速，DeepSeek V4-Flash 优化成本不到对照模型一半。",
+      "selected_on": "2026-12-19",
+      "collected_on": "2026-12-18"
+    },
+    {
+      "name": "36氪首发丨前智元早期团队获奇绩投资，推出全身 UMI 数采设备",
+      "type": "news",
+      "platform": "36氪",
+      "url": "https://36kr.com/p/4116188484077318",
+      "summary": "具身数据与遥操作公司歌渡科技完成数百万元天使轮融资，由奇绩创坛独家投资。核心团队来自智元最早研发团队，推出Whole Body UMI可穿戴全身协同数采系统，采用微秒级硬同步曝光、毫米级头部VSLAM与腕部定位，数据可直接用于机器人训练，支持ROS Bag/LeRobot/HDF5导出，已小规模量产。",
       "popularity": {
         "views": 0,
         "likes": 0,
@@ -2451,20 +2338,20 @@
       "usability": {
         "difficulty": "medium",
         "deployment": "medium",
-        "docs_quality": "medium",
+        "docs_quality": "good",
         "requires_coding": true
       },
       "practicality": {
         "scope": "medium",
         "scenarios": [
-          "AI硬件",
-          "智能体",
-          "端侧部署"
+          "具身智能",
+          "数据采集",
+          "机器人"
         ],
-        "maturity": "experimental"
+        "maturity": "medium"
       },
       "freshness": {
-        "publish_date": "2026-11-02T16:00:00"
+        "publish_date": "2026-12-17T18:43:00"
       },
       "pricing": {
         "has_paid_features": false
@@ -2473,15 +2360,19 @@
         "blocked_in_china": false
       },
       "filtered": false,
-      "total_score": 38.25,
+      "total_score": 47.75,
       "detail_scores": {
         "popularity": 0.0,
-        "usability": 60.0,
-        "practicality": 45.0,
-        "freshness": 60
+        "usability": 57.0,
+        "practicality": 54.0,
+        "freshness": 100
       },
-      "collected_on": "2026-11-02"
-    },
+      "title_zh": "36氪首发：前智元早期团队获奇绩投资，推出全身 UMI 数采设备",
+      "summary_zh": "36氪报道具身数据与遥操作公司歌渡科技完成数百万元天使轮融资，由奇绩创坛独家投资。核心团队来自智元最早研发团队，推出 Whole Body UMI 可穿戴全身协同数采系统，采用微秒级硬同步曝光、毫米级头部 VSLAM 与腕部定位，数据可直接用于机器人训练，支持 ROS Bag/LeRobot/HDF5 导出，已小规模量产。",
+      "selected_on": "2026-12-19"
+    }
+  ],
+  "pending_items": [
     {
       "name": "邦早报：美团发布LongCat-2.5、MiniMax冲进全球AI大模型周Token调用榜第八",
       "type": "news",
@@ -6630,50 +6521,6 @@
       }
     },
     {
-      "name": "DeepSeek开源昇腾推理代码之后，轮到用国产大模型反过来优化国产芯片",
-      "type": "news",
-      "platform": "量子位",
-      "url": "https://www.qbitai.com/2026/12/517805.html",
-      "summary": "无问芯穹12月17日开源以领域知识驱动Agent持续进化的社区EvoInf，首批开源EvoKernel、EvoInfer、EvoEngine三大Agent项目，覆盖算子优化到推理引擎构建，完成昇腾/沐曦/海光/摩尔线程四大国产芯片Day0适配，GLM单并发加速2.2-4.2倍。",
-      "popularity": {
-        "views": 1000,
-        "likes": 42,
-        "comments": 9
-      },
-      "usability": {
-        "difficulty": "hard",
-        "deployment": "simple",
-        "docs_quality": "excellent",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "算子优化",
-          "推理引擎",
-          "国产算力适配"
-        ],
-        "maturity": "experimental"
-      },
-      "freshness": {
-        "publish_date": "2026-12-17T18:54:26"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "filtered": false,
-      "total_score": 75.85,
-      "detail_scores": {
-        "popularity": 97.0,
-        "usability": 62.0,
-        "practicality": 45.0,
-        "freshness": 100
-      }
-    },
-    {
       "name": "清华把一整间教室开源了！OpenMAIC深读：AI老师、戏精同学、幕后导演全配齐",
       "type": "news",
       "platform": "CSDN",
@@ -6807,30 +6654,162 @@
       }
     },
     {
-      "name": "从冻结表征到端到端学习，清华叉院联合千寻智能、MIT等探索世界动作模型新范式",
+      "name": "机器人模型一夜跨越！PI祭出π₁，以Qwen打底，大睡理论又赢了",
       "type": "news",
-      "platform": "机器之心",
-      "url": "https://www.jiqizhixin.com/articles/2026-12-17-2",
-      "summary": "清华叉院联合千寻智能、MIT提出端到端世界动作模型训练配方E2EWAM，扩展至1.6B参数、在约6400小时跨具身数据预训练；LIBERO-Plus成功率84.46%、RoboTwin 2.0达56.78%，位于性能与规模帕累托前沿，双臂真机稳定超越OpenWAM-α与π0.5。",
+      "platform": "量子位",
+      "url": "https://www.qbitai.com/2026/12/517636.html",
+      "summary": "Physical Intelligence发布新一代机器人基础模型π₁，将机器人动作纳入多模态预训练（动作原生），基座从Gemma换成阿里Qwen3-8B并自研视觉编码器RoboViT；物理任务时间跨度从39秒提升到6分53秒，长程任务每小时成功数从9.9升至30.6，涌现零样本跨本体泛化；同期完成超15亿美元融资，估值206亿美元。",
       "popularity": {
-        "views": 800,
-        "likes": 35,
-        "comments": 7
+        "views": 0,
+        "likes": 0,
+        "comments": 0
       },
       "usability": {
         "difficulty": "hard",
-        "deployment": "simple",
-        "docs_quality": "excellent",
+        "deployment": "medium",
+        "docs_quality": "good",
         "requires_coding": true
       },
       "practicality": {
         "scope": "medium",
         "scenarios": [
-          "世界动作模型",
           "具身智能",
-          "机器人操作"
+          "机器人",
+          "多模态"
         ],
-        "maturity": "experimental"
+        "maturity": "medium"
+      },
+      "freshness": {
+        "publish_date": "2026-12-17T07:59:06"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "filtered": false,
+      "total_score": 39.75,
+      "detail_scores": {
+        "popularity": 0.0,
+        "usability": 41.0,
+        "practicality": 54.0,
+        "freshness": 80
+      }
+    },
+    {
+      "name": "从冻结表征到端到端学习，清华叉院联合千寻智能、MIT等探索世界动作模型新范式",
+      "type": "news",
+      "platform": "机器之心",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-17-2",
+      "summary": "团队提出端到端世界动作模型训练配方E2EWAM，将多步未来预测残差从时域映射到频域以保留高频物理运动信息，扩展至1.6B参数、约6400小时跨具身数据预训练；在LIBERO-Plus达84.46%、RoboTwin 2.0达56.78%成功率，位于性能与规模帕累托前沿，双臂真机稳定超越OpenWAM-α与π0.5。",
+      "popularity": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0
+      },
+      "usability": {
+        "difficulty": "hard",
+        "deployment": "medium",
+        "docs_quality": "good",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "具身智能",
+          "世界模型",
+          "机器人"
+        ],
+        "maturity": "medium"
+      },
+      "freshness": {
+        "publish_date": "2026-12-17T08:00:00"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "filtered": false,
+      "total_score": 39.75,
+      "detail_scores": {
+        "popularity": 0.0,
+        "usability": 41.0,
+        "practicality": 54.0,
+        "freshness": 80
+      }
+    },
+    {
+      "name": "刚刚，Gemini 又发新模型，但这次不敢给你用",
+      "type": "news",
+      "platform": "36氪",
+      "url": "https://36kr.com/p/4115498999662084",
+      "summary": "Google DeepMind发布迄今最强网络安全专用模型Gemini Titanium，仅向通过Fairwind Beacon审查的关键基础设施与授权机构开放。ExploitBench PLUS得分63.5%远超同类，间接提示注入攻击成功率仅0.3%；Chrome团队借此发现140个未知漏洞，API定价每百万Token输入6美元、输出30美元。",
+      "popularity": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0
+      },
+      "usability": {
+        "difficulty": "hard",
+        "deployment": "medium",
+        "docs_quality": "good",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "大模型",
+          "网络安全",
+          "AI Agent"
+        ],
+        "maturity": "medium"
+      },
+      "freshness": {
+        "publish_date": "2026-12-17T07:42:00"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "filtered": false,
+      "total_score": 39.75,
+      "detail_scores": {
+        "popularity": 0.0,
+        "usability": 41.0,
+        "practicality": 54.0,
+        "freshness": 80
+      }
+    },
+    {
+      "name": "正行创新开源 Lento 1.0：跨本体零样本泛化，真机闭环决策迈入亚秒级",
+      "type": "news",
+      "platform": "InfoQ",
+      "url": "https://www.infoq.cn/article/F4C31gs9SfPK7h6TsZzB",
+      "summary": "正行创新联合清华、无问芯穹开源实时具身System 2模型Lento 1.0及推理基础设施RUAInfer，提出Agent-Robot Interface以5个基础原语统一交互；仅凭6584条纯仿真轨迹在8大基准均分从7.04提至52.44，真机端到端闭环时延0.89秒较GPT-6 Astra提速12.5倍，实现跨三款异构机器人零样本迁移。",
+      "popularity": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0
+      },
+      "usability": {
+        "difficulty": "hard",
+        "deployment": "medium",
+        "docs_quality": "good",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "具身智能",
+          "机器人",
+          "推理优化"
+        ],
+        "maturity": "medium"
       },
       "freshness": {
         "publish_date": "2026-12-17T00:00:00"
@@ -6842,12 +6821,12 @@
         "blocked_in_china": false
       },
       "filtered": false,
-      "total_score": 70.15,
+      "total_score": 39.75,
       "detail_scores": {
-        "popularity": 78.0,
-        "usability": 62.0,
-        "practicality": 45.0,
-        "freshness": 100
+        "popularity": 0.0,
+        "usability": 41.0,
+        "practicality": 54.0,
+        "freshness": 80
       }
     }
   ]
