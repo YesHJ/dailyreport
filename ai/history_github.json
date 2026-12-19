@@ -1,292 +1,6 @@
 {
   "selected_items": [
     {
-      "name": "martinguirado95-ux/untangling-ml-complexity",
-      "type": "tool",
-      "platform": "GitHub",
-      "url": "https://github.com/martinguirado95-ux/untangling-ml-complexity",
-      "summary": "Clean ML 框架 2026: Simplify 机器学习 Code Structure and Hyperparameters (语言: HTML) [标签: keras, load-data, machine-learning, ml, model]",
-      "popularity": {
-        "views": 56,
-        "likes": 56,
-        "comments": 1
-      },
-      "usability": {
-        "difficulty": "hard",
-        "deployment": "medium",
-        "docs_quality": "excellent",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "代码生成",
-          "数据处理"
-        ],
-        "maturity": "medium"
-      },
-      "freshness": {
-        "publish_date": "2026-09-21T21:46:02"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "metadata": {
-        "stars": 56,
-        "forks": 1,
-        "open_issues": 0,
-        "language": "HTML",
-        "license": "",
-        "topics": [
-          "keras",
-          "load-data",
-          "machine-learning",
-          "ml",
-          "model",
-          "postprocessing",
-          "preprocessing",
-          "python",
-          "trainer"
-        ],
-        "created_at": "2026-09-21T21:46:02Z",
-        "pushed_at": "2026-11-10T18:26:05Z"
-      },
-      "filtered": false,
-      "total_score": 48.72,
-      "detail_scores": {
-        "popularity": 61.56,
-        "usability": 53.0,
-        "practicality": 52.0,
-        "freshness": 20
-      },
-      "collected_on": "2026-11-01",
-      "_source": "pending",
-      "title_zh": "untangling-ml-complexity（MLForge）：宣称简化机器学习代码结构与超参数的框架",
-      "summary_zh": "自称 MLForge 的“织机式”ML 框架，主打解耦数据加载与模型代码、超参数管理和实验治理，Python 3.10+、MIT 许可，仓库以 HTML 文档站形式呈现。需要提醒：README 表述高度营销化，缺少可验证的基准与真实用例，建议先跑最小示例再判断是否采用，对其中 7x24 支持、12 语言等宣传章节保持谨慎。",
-      "selected_on": "2026-11-20"
-    },
-    {
-      "name": "bookwjitchieni1986/blender-ai-mcp-addon",
-      "type": "tool",
-      "platform": "GitHub",
-      "url": "https://github.com/bookwjitchieni1986/blender-ai-mcp-addon",
-      "summary": "AI 助手 and MCP server for Blender: visual chat, scene tools, 多智能体 workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP int...",
-      "popularity": {
-        "views": 1747,
-        "likes": 1747,
-        "comments": 3
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "medium",
-        "docs_quality": "medium",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "AI Agent",
-          "代码生成",
-          "自动化"
-        ],
-        "maturity": "stable"
-      },
-      "freshness": {
-        "publish_date": "2026-11-19T14:43:10"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "metadata": {
-        "stars": 1747,
-        "forks": 3,
-        "open_issues": 38,
-        "language": "",
-        "license": "mit",
-        "topics": [
-          "ai-agents",
-          "ai-assistant",
-          "blender",
-          "blender-addon",
-          "blender-ai",
-          "blender-automation",
-          "blender-mcp",
-          "blender-plugin",
-          "blender-scripting",
-          "bpy",
-          "chatgpt",
-          "claude",
-          "gemini",
-          "llm",
-          "mcp",
-          "mcp-for-blender",
-          "mcp-server",
-          "model-context-protocol",
-          "ollama",
-          "opencode"
-        ],
-        "created_at": "2026-11-19T14:43:10Z",
-        "pushed_at": "2026-11-19T14:44:11Z"
-      },
-      "collected_on": "2026-11-21",
-      "filtered": false,
-      "total_score": 80.75,
-      "detail_scores": {
-        "popularity": 100,
-        "usability": 60.0,
-        "practicality": 63.0,
-        "freshness": 100
-      },
-      "title_zh": "Blender AI MCP 插件：让 Claude、ChatGPT 等智能体直接操控 3D 场景",
-      "summary_zh": "为 Blender 提供 AI 助手与 MCP 服务器（github.com/bookwjitchieni1986/blender-ai-mcp-addon，1747 star，MIT），支持可视化对话、场景工具与多智能体工作流，可对接 ChatGPT、Claude、Gemini、Ollama、OpenCode，通过 bpy Python 脚本驱动建模自动化。",
-      "selected_on": "2026-11-21"
-    },
-    {
-      "name": "e2sy/jailbreak-archives",
-      "type": "tool",
-      "platform": "GitHub",
-      "url": "https://github.com/e2sy/jailbreak-archives",
-      "summary": "A structured, versioned archive of adversarial prompt engineering techniques against 大语言模型s — for AI safety 研究, red-teaming, and 防御性 hardening. (语言: Roff) [标签: adversarial-prompts, ai-red-team, ai-...",
-      "popularity": {
-        "views": 118,
-        "likes": 118,
-        "comments": 15
-      },
-      "usability": {
-        "difficulty": "hard",
-        "deployment": "medium",
-        "docs_quality": "excellent",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "对话交互"
-        ],
-        "maturity": "medium"
-      },
-      "freshness": {
-        "publish_date": "2026-09-30T07:34:14"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "metadata": {
-        "stars": 118,
-        "forks": 15,
-        "open_issues": 0,
-        "language": "Roff",
-        "license": "mit",
-        "topics": [
-          "adversarial-prompts",
-          "ai-red-team",
-          "ai-safety",
-          "chatbot",
-          "chatgpt",
-          "claude",
-          "cybersecurity",
-          "deepseek",
-          "jailbreak",
-          "jailbreak-prompts",
-          "jailbreak-script",
-          "llm",
-          "llm-jailbreak",
-          "llm-security",
-          "offensive-security",
-          "prompt-engineering",
-          "prompt-injection",
-          "qwen",
-          "red-teaming",
-          "responsible-disclosure"
-        ],
-        "created_at": "2026-09-30T07:34:14Z",
-        "pushed_at": "2026-11-20T06:34:06Z"
-      },
-      "collected_on": "2026-10-30",
-      "filtered": false,
-      "total_score": 59.75,
-      "detail_scores": {
-        "popularity": 100,
-        "usability": 53.0,
-        "practicality": 50.0,
-        "freshness": 20
-      },
-      "title_zh": "Jailbreak Archives：面向大模型的越狱提示词结构化版本库",
-      "summary_zh": "以结构化、可版本追溯的方式收集针对大语言模型的对抗提示技术（github.com/e2sy/jailbreak-archives，118 star，MIT），覆盖 ChatGPT、Claude、DeepSeek、Qwen 等目标，面向 AI 安全研究、红队测评与防御加固；2026-10-30 首次入库，本次首次入选。",
-      "selected_on": "2026-11-21"
-    },
-    {
-      "name": "nicklucenasantanalucenasant-maker/yapt-core",
-      "type": "tool",
-      "platform": "GitHub",
-      "url": "https://github.com/nicklucenasantanalucenasant-maker/yapt-core",
-      "summary": "YAPT 2026: Modern PyTorch 训练 框架 for Faster 深度学习 Workflows (语言: HTML) [标签: deep-learning, neptune-ai, pytorch, trainer]",
-      "popularity": {
-        "views": 53,
-        "likes": 53,
-        "comments": 0
-      },
-      "usability": {
-        "difficulty": "hard",
-        "deployment": "medium",
-        "docs_quality": "excellent",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "模型训练"
-        ],
-        "maturity": "medium"
-      },
-      "freshness": {
-        "publish_date": "2026-09-21T22:54:48"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "metadata": {
-        "stars": 53,
-        "forks": 0,
-        "open_issues": 0,
-        "language": "HTML",
-        "license": "",
-        "topics": [
-          "deep-learning",
-          "neptune-ai",
-          "pytorch",
-          "trainer"
-        ],
-        "created_at": "2026-09-21T22:54:48Z",
-        "pushed_at": "2026-11-10T20:17:47Z"
-      },
-      "filtered": false,
-      "total_score": 45.81,
-      "detail_scores": {
-        "popularity": 53.53000000000001,
-        "usability": 53.0,
-        "practicality": 50.0,
-        "freshness": 20
-      },
-      "collected_on": "2026-10-30",
-      "_source": "pending",
-      "title_zh": "YAPT 2026：更轻快的现代 PyTorch 训练框架",
-      "summary_zh": "面向深度学习工作流的 PyTorch 训练框架（github.com/nicklucenasantanalucenasant-maker/yapt-core，53 star），提供训练器抽象与 Neptune.ai 实验跟踪集成，用配置替代手写训练循环；文档较全但上手偏陡。",
-      "selected_on": "2026-11-21"
-    },
-    {
       "name": "wangzan101/Mika",
       "type": "tool",
       "platform": "GitHub",
@@ -3580,269 +3294,6 @@
       "summary_zh": "vulnerator-ai（github.com/irraz/vulnerator-ai）是自主 OODA 循环渗透测试智能体，以 Hermes 为大脑、通过 MCP 调用 Kali 与 Playwright 工具、用 ATT&CK 作为 Orient 语言，实现自动化攻防演练。仅限在获得明确书面授权的系统上使用，属攻击性安全工具，存在合规风险。",
       "selected_on": "2026-12-19",
       "collected_on": "2026-12-09"
-    }
-  ],
-  "pending_items": [
-    {
-      "name": "push-based/ai-life-performance-coach",
-      "type": "tool",
-      "platform": "GitHub",
-      "url": "https://github.com/push-based/ai-life-performance-coach",
-      "summary": "Second Brain: Set goals across projects, areas, and habits, break them into deliverable workstreams from years down to days, reuse finished work as Intermediate Packets, and synthesize sources for ...",
-      "popularity": {
-        "views": 53,
-        "likes": 53,
-        "comments": 9
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "medium",
-        "docs_quality": "excellent",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "通用AI应用"
-        ],
-        "maturity": "medium"
-      },
-      "freshness": {
-        "publish_date": "2026-11-03T08:47:58"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "metadata": {
-        "stars": 53,
-        "forks": 9,
-        "open_issues": 6,
-        "language": "TypeScript",
-        "license": "mit",
-        "topics": [
-          "ai-tutor",
-          "angular",
-          "gemini",
-          "gemma",
-          "knowledge-base",
-          "knowledge-distillation",
-          "knowledge-graph",
-          "knowledge-management",
-          "learning",
-          "learning-by-doing",
-          "learning-exercise",
-          "learning-project",
-          "learning-resources",
-          "nx",
-          "obsidian",
-          "ollama",
-          "para-method",
-          "second-brain",
-          "second-brain-vault",
-          "typescript"
-        ],
-        "created_at": "2026-11-03T08:47:58Z",
-        "pushed_at": "2026-12-07T19:19:44Z"
-      },
-      "collected_on": "2026-12-08",
-      "filtered": false,
-      "total_score": 63.31,
-      "detail_scores": {
-        "popularity": 98.53000000000002,
-        "usability": 69.0,
-        "practicality": 50.0,
-        "freshness": 20
-      }
-    },
-    {
-      "name": "Clare-Nie/MemOnce",
-      "type": "tool",
-      "platform": "GitHub",
-      "url": "https://github.com/Clare-Nie/MemOnce",
-      "summary": "Official implementation of \"MemOnce: A 可扩展 Memory Architecture for 大语言模型s\". (语言: Python) [标签: continual-learning, llm, long-context, memory, memory-architecture]",
-      "popularity": {
-        "views": 44,
-        "likes": 44,
-        "comments": 4
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "medium",
-        "docs_quality": "excellent",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "通用AI应用"
-        ],
-        "maturity": "medium"
-      },
-      "freshness": {
-        "publish_date": "2026-11-11T11:32:46"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "metadata": {
-        "stars": 44,
-        "forks": 4,
-        "open_issues": 0,
-        "language": "Python",
-        "license": "apache-2.0",
-        "topics": [
-          "continual-learning",
-          "llm",
-          "long-context",
-          "memory",
-          "memory-architecture",
-          "sparse-attention"
-        ],
-        "created_at": "2026-11-11T11:32:46Z",
-        "pushed_at": "2026-11-27T03:19:46Z"
-      },
-      "collected_on": "2026-12-08",
-      "filtered": false,
-      "total_score": 53.08,
-      "detail_scores": {
-        "popularity": 64.44,
-        "usability": 69.0,
-        "practicality": 50.0,
-        "freshness": 20
-      }
-    },
-    {
-      "name": "sebkrier/intelligence-as-a-resource",
-      "type": "tool",
-      "platform": "GitHub",
-      "url": "https://github.com/sebkrier/intelligence-as-a-resource",
-      "summary": "Intelligence as a Resource: How exactly should we think about 人工智能? (Sébastien Krier, 2026)",
-      "popularity": {
-        "views": 48,
-        "likes": 48,
-        "comments": 1
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "medium",
-        "docs_quality": "medium",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "通用AI应用"
-        ],
-        "maturity": "medium"
-      },
-      "freshness": {
-        "publish_date": "2026-12-04T02:46:26"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "metadata": {
-        "stars": 48,
-        "forks": 1,
-        "open_issues": 0,
-        "language": "",
-        "license": "",
-        "topics": [],
-        "created_at": "2026-12-04T02:46:26Z",
-        "pushed_at": "2026-12-04T03:41:31Z"
-      },
-      "collected_on": "2026-12-08",
-      "filtered": false,
-      "total_score": 55.54,
-      "detail_scores": {
-        "popularity": 53.480000000000004,
-        "usability": 60.0,
-        "practicality": 50.0,
-        "freshness": 60
-      }
-    },
-    {
-      "name": "SignMediatorFlange/luminar-neo-free",
-      "type": "tool",
-      "platform": "GitHub",
-      "url": "https://github.com/SignMediatorFlange/luminar-neo-free",
-      "summary": "Luminar Neo Free is an 人工智能 photo editing suite designed for retouching portraits, replacing skies, and enhancing lighting with automated adjustment layers. Photographers and digital creators use t...",
-      "popularity": {
-        "views": 50,
-        "likes": 50,
-        "comments": 0
-      },
-      "usability": {
-        "difficulty": "hard",
-        "deployment": "simple",
-        "docs_quality": "excellent",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "图像生成"
-        ],
-        "maturity": "medium"
-      },
-      "freshness": {
-        "publish_date": "2026-12-06T14:08:39"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "metadata": {
-        "stars": 50,
-        "forks": 0,
-        "open_issues": 0,
-        "language": "Rust",
-        "license": "other",
-        "topics": [
-          "reflect",
-          "reflect-backup",
-          "reflection",
-          "reflection-framework",
-          "reflection-library",
-          "reflections",
-          "reflectometry",
-          "skylum",
-          "skylum-2026",
-          "skylum-aurora",
-          "skylum-aurora-2026",
-          "skylum-aurora-hdr",
-          "skylum-luminar",
-          "skylum-luminar-2026",
-          "skylum-reflect-ai",
-          "skylum-reflect-ai-download",
-          "skylum-reflect-ai-free",
-          "skylum-reflect-ai-installer",
-          "skylum-reflect-ai-setup",
-          "skylum-reflect-ai-windows"
-        ],
-        "created_at": "2026-12-06T14:08:39Z",
-        "pushed_at": "2026-12-07T21:27:31Z"
-      },
-      "collected_on": "2026-12-08",
-      "filtered": false,
-      "total_score": 55.15,
-      "detail_scores": {
-        "popularity": 50.5,
-        "usability": 62.0,
-        "practicality": 50.0,
-        "freshness": 60
-      }
     },
     {
       "name": "gryszzz/reverse-engineer-everything",
@@ -3895,118 +3346,11 @@
         "usability": 53.0,
         "practicality": 50.0,
         "freshness": 20
-      }
-    },
-    {
-      "name": "somastllc/nlp-for-machine-learning-bootcamp",
-      "type": "tool",
-      "platform": "GitHub",
-      "url": "https://github.com/somastllc/nlp-for-machine-learning-bootcamp",
-      "summary": "NLP for 机器学习 Bootcamp. (语言: Python) [标签: ai, bootcamp, machine-learning, nlp]",
-      "popularity": {
-        "views": 121,
-        "likes": 121,
-        "comments": 65
       },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "medium",
-        "docs_quality": "medium",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "自然语言处理"
-        ],
-        "maturity": "medium"
-      },
-      "freshness": {
-        "publish_date": "2026-10-20T19:48:09"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "metadata": {
-        "stars": 121,
-        "forks": 65,
-        "open_issues": 0,
-        "language": "Python",
-        "license": "other",
-        "topics": [
-          "ai",
-          "bootcamp",
-          "machine-learning",
-          "nlp"
-        ],
-        "created_at": "2026-10-20T19:48:09Z",
-        "pushed_at": "2026-12-08T18:13:03Z"
-      },
-      "filtered": false,
-      "total_score": 61.5,
-      "detail_scores": {
-        "popularity": 100,
-        "usability": 60.0,
-        "practicality": 50.0,
-        "freshness": 20
-      },
-      "collected_on": "2026-11-01"
-    },
-    {
-      "name": "Barry81-666/kaggle-portfolio",
-      "type": "tool",
-      "platform": "GitHub",
-      "url": "https://github.com/Barry81-666/kaggle-portfolio",
-      "summary": "Curated Kaggle projects in computational biology, medical imaging, data science and 机器学习. (语言: Jupyter Notebook)",
-      "popularity": {
-        "views": 100,
-        "likes": 100,
-        "comments": 0
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "medium",
-        "docs_quality": "medium",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "数据处理"
-        ],
-        "maturity": "medium"
-      },
-      "freshness": {
-        "publish_date": "2026-10-24T14:00:16"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "metadata": {
-        "stars": 100,
-        "forks": 0,
-        "open_issues": 0,
-        "language": "Jupyter Notebook",
-        "license": "",
-        "topics": [],
-        "created_at": "2026-10-24T14:00:16Z",
-        "pushed_at": "2026-12-01T17:23:01Z"
-      },
-      "filtered": false,
-      "total_score": 61.5,
-      "detail_scores": {
-        "popularity": 100,
-        "usability": 60.0,
-        "practicality": 50.0,
-        "freshness": 20
-      },
-      "collected_on": "2026-11-05"
+      "_source": "pending",
+      "title_zh": "逆向一切：面向软件与物理世界的本地 AI 工作台",
+      "summary_zh": "一款基于 TypeScript 的本地 AI 逆向工程工作台（MIT，约 42 星），把大模型能力用于分析软件与物理世界的结构，适合安全研究与逆向分析场景。操作需在本机完成，涉及软件逆向请仅在自有或已授权对象上使用，并遵守相关法律法规。",
+      "selected_on": "2026-12-20"
     },
     {
       "name": "stmorgenstern/diff-soup",
@@ -4069,21 +3413,26 @@
         "usability": 69.0,
         "practicality": 50.0,
         "freshness": 20
-      }
+      },
+      "_source": "pending",
+      "title_zh": "Diff-Soup：JAX 中的可微分多物理场仿真与物理约束机器学习",
+      "summary_zh": "基于 JAX 的可微分仿真库（BSD-3，约 58 星），用 GPU 加速的刚性求解器与稀疏数值方法，实现多物理场建模、可微分仿真和物理约束机器学习。面向科研与工程仿真，需要较强的数值方法与编程基础。",
+      "collected_on": "2026-12-10",
+      "selected_on": "2026-12-20"
     },
     {
-      "name": "farhanshn/spam",
+      "name": "sebkrier/intelligence-as-a-resource",
       "type": "tool",
       "platform": "GitHub",
-      "url": "https://github.com/farhanshn/spam",
-      "summary": "An 端到端 机器学习 project for email spam 检测 using the Spambase 数据集. Includes exploratory data 分析, data pre处理, feature engineering, and 分类 模型 development using Logistic Regression and Random Forest. Focus...",
+      "url": "https://github.com/sebkrier/intelligence-as-a-resource",
+      "summary": "Intelligence as a Resource: How exactly should we think about 人工智能? (Sébastien Krier, 2026)",
       "popularity": {
-        "views": 116,
-        "likes": 116,
+        "views": 48,
+        "likes": 48,
         "comments": 1
       },
       "usability": {
-        "difficulty": "hard",
+        "difficulty": "medium",
         "deployment": "medium",
         "docs_quality": "medium",
         "requires_coding": true
@@ -4091,13 +3440,12 @@
       "practicality": {
         "scope": "medium",
         "scenarios": [
-          "模型训练",
-          "数据处理"
+          "通用AI应用"
         ],
         "maturity": "medium"
       },
       "freshness": {
-        "publish_date": "2026-11-18T13:22:00"
+        "publish_date": "2026-12-04T02:46:26"
       },
       "pricing": {
         "has_paid_features": false
@@ -4106,42 +3454,93 @@
         "blocked_in_china": false
       },
       "metadata": {
-        "stars": 116,
+        "stars": 48,
         "forks": 1,
         "open_issues": 0,
-        "language": "Jupyter Notebook",
-        "license": "mit",
-        "topics": [
-          "deep-learning",
-          "exploitation",
-          "jupyter-notebook",
-          "jupyter-notebooks",
-          "jupyterlab",
-          "logistic-regression",
-          "machine-learning",
-          "modeltraining",
-          "numpy",
-          "pandas",
-          "preprocessing",
-          "python",
-          "random-forest",
-          "scikit-learn",
-          "scikit-learn-python",
-          "spam",
-          "spam-classification",
-          "spam-detection"
-        ],
-        "created_at": "2026-11-18T13:22:00Z",
-        "pushed_at": "2026-12-10T22:37:57Z"
+        "language": "",
+        "license": "",
+        "topics": [],
+        "created_at": "2026-12-04T02:46:26Z",
+        "pushed_at": "2026-12-04T03:41:31Z"
       },
+      "collected_on": "2026-12-08",
       "filtered": false,
-      "total_score": 58.0,
+      "total_score": 55.54,
       "detail_scores": {
-        "popularity": 100,
-        "usability": 44.0,
-        "practicality": 52.0,
+        "popularity": 53.480000000000004,
+        "usability": 60.0,
+        "practicality": 50.0,
+        "freshness": 60
+      },
+      "_source": "pending",
+      "title_zh": "智能作为一种资源：我们该如何理解人工智能？",
+      "summary_zh": "Sébastien Krier 于 2026 年发表的一篇 AI 思辨文章（约 48 星），探讨把“智能”视为一种可度量、可配置资源的理论框架。偏理论与观点性内容，无代码与部署要求，适合关注 AI 哲学与经济学视角的读者。",
+      "selected_on": "2026-12-20"
+    },
+    {
+      "name": "Clare-Nie/MemOnce",
+      "type": "tool",
+      "platform": "GitHub",
+      "url": "https://github.com/Clare-Nie/MemOnce",
+      "summary": "Official implementation of \"MemOnce: A 可扩展 Memory Architecture for 大语言模型s\". (语言: Python) [标签: continual-learning, llm, long-context, memory, memory-architecture]",
+      "popularity": {
+        "views": 44,
+        "likes": 44,
+        "comments": 4
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "medium",
+        "docs_quality": "excellent",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "通用AI应用"
+        ],
+        "maturity": "medium"
+      },
+      "freshness": {
+        "publish_date": "2026-11-11T11:32:46"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "metadata": {
+        "stars": 44,
+        "forks": 4,
+        "open_issues": 0,
+        "language": "Python",
+        "license": "apache-2.0",
+        "topics": [
+          "continual-learning",
+          "llm",
+          "long-context",
+          "memory",
+          "memory-architecture",
+          "sparse-attention"
+        ],
+        "created_at": "2026-11-11T11:32:46Z",
+        "pushed_at": "2026-11-27T03:19:46Z"
+      },
+      "collected_on": "2026-12-08",
+      "filtered": false,
+      "total_score": 53.08,
+      "detail_scores": {
+        "popularity": 64.44,
+        "usability": 69.0,
+        "practicality": 50.0,
         "freshness": 20
-      }
+      },
+      "_source": "pending",
+      "title_zh": "MemOnce：面向大语言模型的可扩展记忆架构",
+      "summary_zh": "论文 MemOnce 的官方实现（Python，Apache-2.0，约 44 星），提出面向大语言模型的可扩展记忆架构，结合稀疏注意力、长上下文与持续学习，目标是在长对话与持续学习场景中高效管理记忆，适合 LLM 记忆方向研究者。",
+      "selected_on": "2026-12-20"
     }
-  ]
+  ],
+  "pending_items": []
 }
