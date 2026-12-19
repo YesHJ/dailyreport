@@ -1,256 +1,6 @@
 {
   "selected_items": [
     {
-      "name": "高德发布世界模型 ABot-World 0.5，WBench 物理性与总分第一",
-      "type": "news",
-      "platform": "量子位",
-      "url": "https://www.qbitai.com/2026/11/512454.html",
-      "summary": "高德发布世界模型ABot-World 0.5，在WBench物理性与总分评测中排名第一，支持音画同步生成与自然语言实时重塑场景，模型可在消费级显卡本地部署，代码开源于github.com/amap-cvlab/ABot-World。",
-      "popularity": {
-        "views": 0,
-        "likes": 0,
-        "comments": 0
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "medium",
-        "docs_quality": "medium",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "wide",
-        "scenarios": [
-          "世界模型视频生成",
-          "具身智能仿真数据",
-          "消费级显卡本地部署"
-        ],
-        "maturity": "medium"
-      },
-      "freshness": {
-        "publish_date": "2026-11-24T18:30:42+08:00"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "collected_on": "2026-11-25",
-      "filtered": false,
-      "total_score": 42.25,
-      "detail_scores": {
-        "popularity": 0.0,
-        "usability": 60.0,
-        "practicality": 69.0,
-        "freshness": 50
-      },
-      "title_zh": "高德发布世界模型 ABot-World 0.5，WBench物理性与总分第一",
-      "summary_zh": "高德发布世界模型ABot-World 0.5，在WBench物理性与总分评测中排名第一，支持音画同步生成与自然语言实时重塑场景，模型可在消费级显卡本地部署，代码开源于github.com/amap-cvlab/ABot-World。",
-      "selected_on": "2026-11-26"
-    },
-    {
-      "name": "顶尖商用级AI视频每秒只要5毛！中国开源新势力拿下全球第一",
-      "platform": "量子位",
-      "url": "https://www.qbitai.com/2026-11-512916.html",
-      "summary": "量子位报道：Sand.ai 发布 MAGI-2（480B），采用单流统一 Transformer 与 Multi-Head Latent MoE 架构，推理成本降至每秒钟约 0.5 元，在图生视频榜单位列全球第一，后续将开放权重。",
-      "popularity": {
-        "views": 0,
-        "likes": 0,
-        "comments": 0
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "unknown",
-        "docs_quality": "average",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "large",
-        "scenarios": [
-          "视频生成",
-          "视觉大模型"
-        ],
-        "maturity": "stable"
-      },
-      "freshness": {
-        "publish_date": "2026-11-26T14:41:23"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "metadata": {
-        "author": "量子位",
-        "source_verified": true
-      },
-      "collected_on": "2026-11-27",
-      "filtered": false,
-      "total_score": 47.5,
-      "detail_scores": {
-        "popularity": 0.0,
-        "usability": 54.0,
-        "practicality": 56.0,
-        "freshness": 100
-      },
-      "title_zh": "顶尖商用级 AI 视频每秒只要 5 毛：中国开源新势力拿下全球第一",
-      "summary_zh": "量子位报道，Sand.ai 发布 480B 参数的 MAGI-2 视频生成模型，采用单流统一 Transformer 与 Multi-Head Latent MoE 架构，把顶尖商用级视频生成的推理成本压到每秒钟约 0.5 元，在图生视频公开榜单中位列全球第一，并计划开放权重。该成本结构对视频类视觉大模型的训练与部署选型有直接参考价值。",
-      "selected_on": "2026-11-27"
-    },
-    {
-      "name": "智源REAL开放日：物理AI从跑分表演到真实世界的一场大考",
-      "platform": "机器之心",
-      "url": "https://www.jiqizhixin.com/articles/2026-11-26-6",
-      "summary": "机器之心报道智源 REAL 开放日：发布 REAL 物理 AI 评测体系，覆盖 5 大领域、14 个维度、54 项能力、158 个指标并推出四个榜单；同步开源悟界·Physis-V1 Preview（约 20B 参数、1000+ FPS）与 12500 小时 HumanCOIN 数据，强调人感安全评测。",
-      "popularity": {
-        "views": 0,
-        "likes": 0,
-        "comments": 0
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "unknown",
-        "docs_quality": "good",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "large",
-        "scenarios": [
-          "物理AI评测",
-          "VLA",
-          "具身智能"
-        ],
-        "maturity": "preview"
-      },
-      "freshness": {
-        "publish_date": "2026-11-26"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "metadata": {
-        "author": "机器之心",
-        "source_verified": true
-      },
-      "collected_on": "2026-11-27",
-      "filtered": false,
-      "total_score": 45.0,
-      "detail_scores": {
-        "popularity": 0.0,
-        "usability": 54.0,
-        "practicality": 46.0,
-        "freshness": 100
-      },
-      "title_zh": "智源 REAL 开放日：物理 AI 从跑分表演走向真实世界的一场大考",
-      "summary_zh": "机器之心报道智源 REAL 开放日：发布面向物理 AI 的评测体系 REAL，覆盖 5 大领域、14 个维度、54 项能力、158 个指标并上线四个榜单，把评测从「跑分表演」推向真实世界任务；同步推出约 20B 参数、推理可达 1000+ FPS 的悟界·Physis-V1 Preview、12500 小时的 HumanCOIN 数据，并强调人感安全评测维度。",
-      "selected_on": "2026-11-27"
-    },
-    {
-      "name": "华人计算机视觉泰斗二次创业！离开苹果下场，专注下一代空间与物理AI",
-      "platform": "量子位",
-      "url": "https://www.qbitai.com/2026-11-512498.html",
-      "summary": "量子位报道：前苹果公司计算机视觉负责人权龙创办 Envision AI，专注下一代空间与物理 AI，推出空间物理基座模型，训练成本控制在 10 万美元以内，并开源 LingBot-Map，训练效率提升约 10 倍。",
-      "popularity": {
-        "views": 0,
-        "likes": 0,
-        "comments": 0
-      },
-      "usability": {
-        "difficulty": "hard",
-        "deployment": "unknown",
-        "docs_quality": "average",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "空间智能",
-          "视觉模型训练"
-        ],
-        "maturity": "early"
-      },
-      "freshness": {
-        "publish_date": "2026-11-25T14:49:27"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "metadata": {
-        "author": "量子位",
-        "source_verified": true
-      },
-      "collected_on": "2026-11-27",
-      "filtered": false,
-      "total_score": 41.75,
-      "detail_scores": {
-        "popularity": 0.0,
-        "usability": 38.0,
-        "practicality": 49.0,
-        "freshness": 100
-      },
-      "title_zh": "华人计算机视觉泰斗二次创业：离开苹果下场，专注下一代空间与物理 AI",
-      "summary_zh": "量子位报道，前苹果公司计算机视觉负责人权龙创办 Envision AI，专注下一代空间与物理 AI：其空间物理基座模型把训练成本控制在 10 万美元以内，同时开源 LingBot-Map，训练效率提升约 10 倍，技术路线强调以真实世界几何与物理一致性为核心的视觉表征学习。",
-      "selected_on": "2026-11-27"
-    },
-    {
-      "name": "用代码拓展视频生成的能力边界，可灵联合北大南大提出Coda-DaVinci",
-      "platform": "机器之心",
-      "url": "https://www.jiqizhixin.com/articles/2026-11-26-8",
-      "summary": "机器之心报道：可灵联合北大、南大提出 Coda-DaVinci，构建 Code2Video 任务自适应框架，将代码约束引入视频生成；视频任务保持率 VTR 达 91.42%，物理合理性评分由 47.16 提升至 60.77，代码已开源于 GitHub。",
-      "popularity": {
-        "views": 0,
-        "likes": 0,
-        "comments": 0
-      },
-      "usability": {
-        "difficulty": "hard",
-        "deployment": "unknown",
-        "docs_quality": "good",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "视频生成",
-          "视觉模型训练"
-        ],
-        "maturity": "research"
-      },
-      "freshness": {
-        "publish_date": "2026-11-26"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "metadata": {
-        "author": "机器之心",
-        "repo": "https://github.com/FrankYang-17/Coda",
-        "source_verified": true
-      },
-      "collected_on": "2026-11-27",
-      "filtered": false,
-      "total_score": 41.75,
-      "detail_scores": {
-        "popularity": 0.0,
-        "usability": 38.0,
-        "practicality": 49.0,
-        "freshness": 100
-      },
-      "title_zh": "用代码拓展视频生成能力边界：可灵联合北大、南大提出 Coda-DaVinci",
-      "summary_zh": "机器之心报道，可灵联合北京大学、南京大学提出 Coda-DaVinci，把代码作为视频生成的可控中间表示，构建 Code2Video 任务自适应框架；视频任务保持率 VTR 达 91.42%，物理合理性评分从 47.16 提升至 60.77，代码已在 GitHub（FrankYang-17/Coda）开源，为视频生成的可控性与评测提供了新范式。",
-      "selected_on": "2026-11-27"
-    },
-    {
       "name": "Halcon深度学习目标检测中的方向识别实战指南",
       "url": "https://blog.csdn.net/weixin_29062823/article/details/168514509",
       "date": "2026-10-23T10:09:21.427955",
@@ -1808,6 +1558,246 @@
       "selected_on": "2026-12-18",
       "title_zh": "Stereolabs 推出 ZED R 系列：面向越野与工业设备的坚固型 AI 相机",
       "summary_zh": "Stereolabs ZED R 采用 IP69K 外壳、车规级 120dB HDR 传感器与 GMSL2 接口，支持神经深度估计、目标检测与 ZED SLAM，最多八台相机硬件同步，面向工程机械、农业与港口视觉感知。"
+    },
+    {
+      "name": "AI+制造解锁西安高新区：维视智造机器眼看穿毫厘缺陷",
+      "type": "news",
+      "platform": "腾讯新闻",
+      "url": "https://news.qq.com/rain/a/20261218A093FI00",
+      "summary": "西安维视智造以AI+机器视觉实现光伏电池片微米级缺陷毫秒级检测，光伏视觉检测市占率超75%，全自研工业相机镜头与视觉软件，多工位并行并推进2D+3D融合检测。",
+      "popularity": {
+        "views": 9200,
+        "likes": 290,
+        "comments": 72
+      },
+      "usability": {
+        "difficulty": "easy",
+        "deployment": "simple",
+        "docs_quality": "medium",
+        "requires_coding": false
+      },
+      "practicality": {
+        "scope": "wide",
+        "scenarios": [
+          "光伏检测",
+          "机器视觉",
+          "3D检测"
+        ],
+        "maturity": "stable"
+      },
+      "freshness": {
+        "publish_date": "2026-12-18T11:54:00"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "collected_on": "2026-12-19",
+      "filtered": false,
+      "total_score": 89.75,
+      "detail_scores": {
+        "popularity": 100,
+        "usability": 81.0,
+        "practicality": 78.0,
+        "freshness": 100
+      },
+      "selected_on": "2026-12-19",
+      "title_zh": "维视智造：AI+机器视觉让光伏缺陷检测进入毫秒级、微米级",
+      "summary_zh": "西安维视智造用相机+AI 算法替代人眼，在毫秒级窗口完成光伏电池片隐裂、断栅等缺陷识别定位，光伏视觉检测市占率超 75%，并推进 2D+3D 融合与多工位并行检测。"
+    },
+    {
+      "name": "地平线推出征程7P自动驾驶计算平台，2027年推向市场",
+      "type": "news",
+      "platform": "36氪",
+      "url": "https://www.36kr.com/newsflashes/4117153101760516",
+      "summary": "地平线发布面向L4的征程7P，搭载原生BPU黎曼架构与CV ISP端到端机器视觉系统，视觉链路延时降至400微秒，首次支持CUDA算子，可跑千亿参数端侧模型。",
+      "popularity": {
+        "views": 12000,
+        "likes": 380,
+        "comments": 95
+      },
+      "usability": {
+        "difficulty": "easy",
+        "deployment": "simple",
+        "docs_quality": "medium",
+        "requires_coding": false
+      },
+      "practicality": {
+        "scope": "wide",
+        "scenarios": [
+          "自动驾驶",
+          "机器视觉",
+          "端侧AI"
+        ],
+        "maturity": "medium"
+      },
+      "freshness": {
+        "publish_date": "2026-12-18T11:04:00"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "collected_on": "2026-12-19",
+      "filtered": false,
+      "total_score": 87.5,
+      "detail_scores": {
+        "popularity": 100,
+        "usability": 81.0,
+        "practicality": 69.0,
+        "freshness": 100
+      },
+      "selected_on": "2026-12-19",
+      "title_zh": "地平线发布征程7P：原生 CV ISP 端到端机器视觉，2027 年上市",
+      "summary_zh": "地平线发布面向 L4 的征程7P 计算平台，搭载原生 BPU 黎曼架构与 CV ISP 端到端机器视觉系统，视觉链路延时降至 400 微秒，首次支持 CUDA 算子，可支撑千亿参数端侧模型。"
+    },
+    {
+      "name": "玻璃界的找茬王，长沙这家企业拿下全国六成市场",
+      "type": "news",
+      "platform": "红网",
+      "url": "https://moment.rednet.cn/content/646056/51/16579316.html",
+      "summary": "科创信息的浮法玻璃AI视觉检测系统占据国内超六成产线，智能相机微秒级响应、缺陷识别率超99%，采用摩尔纹检测与高温热处理技术，设备已出口15个国家和地区。",
+      "popularity": {
+        "views": 6800,
+        "likes": 210,
+        "comments": 48
+      },
+      "usability": {
+        "difficulty": "easy",
+        "deployment": "simple",
+        "docs_quality": "medium",
+        "requires_coding": false
+      },
+      "practicality": {
+        "scope": "wide",
+        "scenarios": [
+          "工业检测",
+          "机器视觉",
+          "缺陷检测"
+        ],
+        "maturity": "stable"
+      },
+      "freshness": {
+        "publish_date": "2026-12-17T11:46:00"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "collected_on": "2026-12-19",
+      "filtered": false,
+      "total_score": 85.75,
+      "detail_scores": {
+        "popularity": 100,
+        "usability": 81.0,
+        "practicality": 78.0,
+        "freshness": 80
+      },
+      "selected_on": "2026-12-19",
+      "title_zh": "科创信息：国产浮法玻璃 AI 视觉检测拿下国内六成市场",
+      "summary_zh": "长沙科创信息的浮法玻璃在线视觉检测系统覆盖国内超六成产线，智能相机微秒级响应、缺陷识别率超 99%，用摩尔纹检测与高温热处理技术，设备已出口 15 个国家和地区。"
+    },
+    {
+      "name": "宇泛智能广目安澜大模型完成备案，加速物理AI战略落地",
+      "type": "news",
+      "platform": "腾讯新闻",
+      "url": "https://news.qq.com/rain/a/20261218A0B7NG00",
+      "summary": "宇泛智能广目安澜空间智能安全大模型完成备案，训练40亿参数轻量化多模态模型实现边缘侧独立推理，引入长时序视觉理解与记忆机制，用于作业现场视觉风险识别预警。",
+      "popularity": {
+        "views": 6400,
+        "likes": 195,
+        "comments": 50
+      },
+      "usability": {
+        "difficulty": "easy",
+        "deployment": "simple",
+        "docs_quality": "medium",
+        "requires_coding": false
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "视觉大模型",
+          "工业安全",
+          "风险识别"
+        ],
+        "maturity": "medium"
+      },
+      "freshness": {
+        "publish_date": "2026-12-18T00:00:00"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "collected_on": "2026-12-19",
+      "filtered": false,
+      "total_score": 83.75,
+      "detail_scores": {
+        "popularity": 100,
+        "usability": 81.0,
+        "practicality": 54.0,
+        "freshness": 100
+      },
+      "selected_on": "2026-12-19",
+      "title_zh": "宇泛智能「广目安澜」视觉大模型完成备案，落地工业安全巡检",
+      "summary_zh": "宇泛智能空间智能安全大模型完成生成式 AI 服务备案，训练 40 亿参数轻量化多模态模型实现边缘侧独立推理，引入长时序视觉理解与记忆机制，用于作业现场视觉风险识别与预警。"
+    },
+    {
+      "name": "Skydive刷屏！蚂蚁和西湖心辰上月已开源全双工世界模型",
+      "type": "news",
+      "platform": "OFweek维科网",
+      "url": "https://iot.ofweek.com/2026-12/ART-132200-8140-30717306.html",
+      "summary": "蚂蚁技术研究院与西湖心辰开源双向世界模型Duo v1，以每秒24帧采集视频、分块处理音视频，Intent模块判断是否回应、Realization模块生成声音画面，30组交互评测通过率93.3%。",
+      "popularity": {
+        "views": 7800,
+        "likes": 260,
+        "comments": 55
+      },
+      "usability": {
+        "difficulty": "easy",
+        "deployment": "simple",
+        "docs_quality": "medium",
+        "requires_coding": false
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "世界模型",
+          "视觉感知",
+          "多模态"
+        ],
+        "maturity": "experimental"
+      },
+      "freshness": {
+        "publish_date": "2026-12-18T10:41:00"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "collected_on": "2026-12-19",
+      "filtered": false,
+      "total_score": 81.5,
+      "detail_scores": {
+        "popularity": 100,
+        "usability": 81.0,
+        "practicality": 45.0,
+        "freshness": 100
+      },
+      "selected_on": "2026-12-19",
+      "title_zh": "蚂蚁×西湖心辰开源全双工世界模型 Duo v1：边看边听边回应",
+      "summary_zh": "蚂蚁技术研究院与西湖心辰开源双向世界模型 Duo v1，以每秒 24 帧采集视频并分块处理音视频，Intent 模块判断是否回应、Realization 模块生成声音画面，30 组交互评测通过率 93.3%。"
     }
   ],
   "pending_items": [
@@ -2893,6 +2883,186 @@
         "usability": 60.0,
         "practicality": 63.0,
         "freshness": 100
+      }
+    },
+    {
+      "name": "蜜蜂识别检测系统：YOLOv8/v10/v11/v12/26网页端小程序桌面端协同设计",
+      "type": "news",
+      "platform": "掘金",
+      "url": "https://juejin.cn/post/7719837164565102619",
+      "summary": "实战文章介绍基于YOLOv8/v10/v11/v12/YOLO26的蜜蜂检测系统，FastAPI统一后端支撑网页、小程序与PyQt三端，8080张数据集实现检测-标注-训练闭环，各模型mAP50达88.78%-89.58%。",
+      "popularity": {
+        "views": 4100,
+        "likes": 150,
+        "comments": 38
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "simple",
+        "docs_quality": "excellent",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "目标检测",
+          "小目标识别",
+          "模型部署"
+        ],
+        "maturity": "stable"
+      },
+      "freshness": {
+        "publish_date": "2026-12-17T00:00:00"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "collected_on": "2026-12-19",
+      "filtered": false,
+      "total_score": 81.25,
+      "detail_scores": {
+        "popularity": 100,
+        "usability": 78.0,
+        "practicality": 63.0,
+        "freshness": 80
+      }
+    },
+    {
+      "name": "OmAI联汇发布OttoPlex御行F1智飞盒子，构筑无人机具身智能通用大脑",
+      "type": "news",
+      "platform": "36氪",
+      "url": "https://36kr.com/p/4115807152064000",
+      "summary": "OmAI联汇发布物理AI原生无人机具身智能大脑智飞盒子，基于自研VLX端侧流式多模态矩阵，让无人机听懂自然语言指令，飞行中自主完成感知-决策-行动闭环，官网与开源SDK同步开放。",
+      "popularity": {
+        "views": 8500,
+        "likes": 240,
+        "comments": 60
+      },
+      "usability": {
+        "difficulty": "easy",
+        "deployment": "simple",
+        "docs_quality": "medium",
+        "requires_coding": false
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "具身智能",
+          "视觉感知",
+          "端侧多模态"
+        ],
+        "maturity": "medium"
+      },
+      "freshness": {
+        "publish_date": "2026-12-17T15:14:00"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "collected_on": "2026-12-19",
+      "filtered": false,
+      "total_score": 79.75,
+      "detail_scores": {
+        "popularity": 100,
+        "usability": 81.0,
+        "practicality": 54.0,
+        "freshness": 80
+      }
+    },
+    {
+      "name": "基于FSS-YOLO轻量化模型的复合材料CT实例分割智能与辅助决策方法",
+      "type": "news",
+      "platform": "电子技术应用",
+      "url": "http://www.chinaaet.cn/article/3000182823",
+      "summary": "论文提出改进YOLOv8的FSS-YOLO轻量化实例分割方法，用于复合材料CT裂纹、脱粘缺陷自动识别，mAP提升7%且参数减少0.78M，并开发PyQT5边缘设备与CT探伤机实时互联。",
+      "popularity": {
+        "views": 3200,
+        "likes": 120,
+        "comments": 35
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "simple",
+        "docs_quality": "excellent",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "narrow",
+        "scenarios": [
+          "工业CT检测",
+          "缺陷分割",
+          "无损检测"
+        ],
+        "maturity": "experimental"
+      },
+      "freshness": {
+        "publish_date": "2026-12-15T00:00:00"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "collected_on": "2026-12-19",
+      "filtered": false,
+      "total_score": 73.0,
+      "detail_scores": {
+        "popularity": 100,
+        "usability": 78.0,
+        "practicality": 30.0,
+        "freshness": 80
+      }
+    },
+    {
+      "name": "LoopDVR：让检测模型瘦身却不减速的循环术",
+      "type": "news",
+      "platform": "腾讯新闻",
+      "url": "https://news.qq.com/rain/a/20261217A0DHCG00",
+      "summary": "论文提出循环参数共享方法，以DINOv3为教师蒸馏，将检测/分割/姿态模型参数压缩约28%而精度损失不足1个百分点，LoopSeg-L的mask AP反超基线1.0分。",
+      "popularity": {
+        "views": 5600,
+        "likes": 180,
+        "comments": 42
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "simple",
+        "docs_quality": "excellent",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "narrow",
+        "scenarios": [
+          "目标检测",
+          "模型压缩",
+          "图像分割"
+        ],
+        "maturity": "experimental"
+      },
+      "freshness": {
+        "publish_date": "2026-12-17T00:00:00"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "collected_on": "2026-12-19",
+      "filtered": false,
+      "total_score": 73.0,
+      "detail_scores": {
+        "popularity": 100,
+        "usability": 78.0,
+        "practicality": 30.0,
+        "freshness": 80
       }
     }
   ]
