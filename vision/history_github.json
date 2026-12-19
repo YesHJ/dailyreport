@@ -1,335 +1,6 @@
 {
   "selected_items": [
     {
-      "name": "HuRo：把人类第一视角视频机器人化，用于可扩展VLA预训练（CoRL 2026）",
-      "type": "tool",
-      "platform": "GitHub",
-      "url": "https://github.com/3587jjh/HuRo",
-      "summary": "HuRo: Robotizing Human 视频s for Scalable VLA Pre训练 (CoRL 2026) (语言: Python) [标签: egocentric-video, motion-retargeting, robot-learning, robotization, vision-language-action]",
-      "popularity": {
-        "views": 72,
-        "likes": 72,
-        "comments": 3
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "medium",
-        "docs_quality": "excellent",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "视觉-语言-动作",
-          "视觉语言模型",
-          "视频理解"
-        ],
-        "maturity": "medium"
-      },
-      "freshness": {
-        "publish_date": "2026-09-12T06:13:11"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "metadata": {
-        "stars": 72,
-        "forks": 3,
-        "open_issues": 4,
-        "language": "Python",
-        "license": "apache-2.0",
-        "topics": [
-          "egocentric-video",
-          "motion-retargeting",
-          "robot-learning",
-          "robotization",
-          "vision-language-action",
-          "vla"
-        ],
-        "created_at": "2026-09-12T06:13:11Z",
-        "pushed_at": "2026-11-10T19:29:54Z"
-      },
-      "collected_on": "2026-11-10",
-      "filtered": false,
-      "total_score": 61.07,
-      "detail_scores": {
-        "popularity": 87.72,
-        "usability": 69.0,
-        "practicality": 54.0,
-        "freshness": 20
-      },
-      "title_zh": "HuRo：把人类第一视角视频机器人化，用于可扩展VLA预训练（CoRL 2026）",
-      "summary_zh": "CoRL 2026工作，通过动作重定向把egocentric人类视频转成机器人可学习的轨迹用于VLA预训练，已发布arXiv论文、项目页与HuggingFace数据集，Apache-2.0许可，缓解真机数据不足。",
-      "name_original": "3587jjh/HuRo",
-      "selected_on": "2026-11-26"
-    },
-    {
-      "name": "RiO-DETRv2：几何感知不确定性建模的实时旋转目标检测Transformer",
-      "type": "tool",
-      "platform": "GitHub",
-      "url": "https://github.com/RicePasteM/RiO-DETRv2",
-      "summary": "The official implementation for RiO-DETRv2: Geometry-Aware Uncertainty 模型ing Meets 实时 Oriented 目标检测 Transformer (语言: Python)",
-      "popularity": {
-        "views": 16,
-        "likes": 16,
-        "comments": 1
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "medium",
-        "docs_quality": "medium",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "目标检测"
-        ],
-        "maturity": "medium"
-      },
-      "freshness": {
-        "publish_date": "2026-10-21T02:16:55"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "metadata": {
-        "stars": 16,
-        "forks": 1,
-        "open_issues": 2,
-        "language": "Python",
-        "license": "agpl-3.0",
-        "topics": [],
-        "created_at": "2026-10-21T02:16:55Z",
-        "pushed_at": "2026-11-20T03:10:15Z"
-      },
-      "collected_on": "2026-11-06",
-      "filtered": false,
-      "total_score": 37.85,
-      "detail_scores": {
-        "popularity": 21.16,
-        "usability": 60.0,
-        "practicality": 50.0,
-        "freshness": 20
-      },
-      "_source": "pending",
-      "title_zh": "RiO-DETRv2：几何感知不确定性建模的实时旋转目标检测Transformer",
-      "summary_zh": "旋转框目标检测官方实现，把几何感知不确定性建模引入DETRv2实现实时oriented detection，提供PyTorch训练推理代码与HuggingFace权重（AGPL-3.0），可用于工业缺陷与倾斜小目标检测。",
-      "name_original": "RicePasteM/RiO-DETRv2",
-      "selected_on": "2026-11-26"
-    },
-    {
-      "name": "chenyizhi123/Zeta0",
-      "type": "tool",
-      "platform": "GitHub",
-      "url": "https://github.com/chenyizhi123/Zeta0",
-      "summary": "ζ₀ (Zeta0): World Action 模型s with Joint Scene & Body Foresight — Unitree G1 + SONIC + BrainCo capture, Ψ₀ / GR00T N1.7 训练, RTC deploy & 三维-printable wrist mounts (语言: Python) [标签: 3d-printing, dext...",
-      "popularity": {
-        "views": 78,
-        "likes": 78,
-        "comments": 9
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "medium",
-        "docs_quality": "excellent",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "视觉-语言-动作",
-          "视觉语言模型",
-          "三维视觉"
-        ],
-        "maturity": "medium"
-      },
-      "freshness": {
-        "publish_date": "2026-11-22T07:22:49"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "metadata": {
-        "stars": 78,
-        "forks": 9,
-        "open_issues": 0,
-        "language": "Python",
-        "license": "apache-2.0",
-        "topics": [
-          "3d-printing",
-          "dexterous-manipulation",
-          "embodied-ai",
-          "flow-matching",
-          "gr00t",
-          "humanoid-robotics",
-          "lerobot",
-          "robotics",
-          "unitree-g1",
-          "vision-language-action",
-          "vla",
-          "whole-body-control",
-          "world-action-model",
-          "world-model"
-        ],
-        "created_at": "2026-11-22T07:22:49Z",
-        "pushed_at": "2026-11-24T03:15:19Z"
-      },
-      "collected_on": "2026-11-27",
-      "filtered": false,
-      "total_score": 76.75,
-      "detail_scores": {
-        "popularity": 100,
-        "usability": 69.0,
-        "practicality": 54.0,
-        "freshness": 80
-      },
-      "title_zh": "Zeta0：面向人形机器人控制的「场景 + 身体」联合前瞻世界-动作模型框架",
-      "summary_zh": "开源框架 ζ₀（Zeta0）把 Ψ₀、GR00T N1.7 等分层 VLA 模型升级为世界-动作模型：从因果输入同时预测未来场景特征与 29 个全身关节状态（+0.2/0.4/0.6 秒），并用 Dual-Response Transfer 在动作空间施加监督。HumanoidArena 七任务平均成功率由 44.8% 提升至 63.6%（Ψ₀）、70.5% 提升至 79.5%（GR00T N1.7），真机宇树 G1 六项任务 61.7% 提升至 78.3%；同步开放 739 段真机数据、不依赖私有权重的训练/导出/RTC 部署链路以及可 3D 打印的 RealSense D415 腕部相机支架，Apache-2.0，78 star。",
-      "selected_on": "2026-11-27"
-    },
-    {
-      "name": "tuotuoLyu/ForesightSafety-VLA",
-      "type": "tool",
-      "platform": "GitHub",
-      "url": "https://github.com/tuotuoLyu/ForesightSafety-VLA",
-      "summary": "Official code for ForesightSafety-VLA (IROS 2026): a unified diagnostic safety 基准测试 for 视觉-语言-动作 模型s on RoboTwin (语言: Python) [标签: benchmark, embodied-ai, iros2026, robot-safety, robotics]",
-      "popularity": {
-        "views": 86,
-        "likes": 86,
-        "comments": 3
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "medium",
-        "docs_quality": "excellent",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "视觉-语言-动作",
-          "视觉语言模型",
-          "机器人视觉"
-        ],
-        "maturity": "medium"
-      },
-      "freshness": {
-        "publish_date": "2026-10-29T03:52:03"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "metadata": {
-        "stars": 86,
-        "forks": 3,
-        "open_issues": 0,
-        "language": "Python",
-        "license": "other",
-        "topics": [
-          "benchmark",
-          "embodied-ai",
-          "iros2026",
-          "robot-safety",
-          "robotics",
-          "robotwin",
-          "safety-evaluation",
-          "vision-language-action"
-        ],
-        "created_at": "2026-10-29T03:52:03Z",
-        "pushed_at": "2026-10-29T03:52:24Z"
-      },
-      "collected_on": "2026-10-30",
-      "filtered": false,
-      "total_score": 72.75,
-      "detail_scores": {
-        "popularity": 100,
-        "usability": 69.0,
-        "practicality": 54.0,
-        "freshness": 60
-      },
-      "title_zh": "ForesightSafety-VLA：视觉-语言-动作模型的统一诊断式安全基准（IROS 2026）",
-      "summary_zh": "IROS 2026 论文官方代码，在 RoboTwin 2.0 上构造 66 个安全增强场景与 13 类安全分类体系（物理交互 Safe-Core、指令 Safe-Lang、感知 Safe-Vis），支持场景结构 L0-L2、语言 W0-W4、视觉 V0-V4 单因子扫描，并用累计安全代价 CC、风险暴露时间 RET、安全校正成功率 SASR 等过程级指标把结果拆成安全成功/不安全成功/安全失败/不安全失败四象限。对 ACT、Diffusion Policy、RDT、OpenVLA-OFT 的评测显示无基线完全安全，且视觉与结构扰动比常规语言变化更能拖垮安全性；MIT，86 star。",
-      "selected_on": "2026-11-27"
-    },
-    {
-      "name": "tuotuoLyu/FPO",
-      "type": "tool",
-      "platform": "GitHub",
-      "url": "https://github.com/tuotuoLyu/FPO",
-      "summary": "Official code for \"Reinforcement 微调 of Flow-Matching Policies for 视觉-语言-动作 模型s\" (ICRA 2026): Flow Policy 优化 for pi0 (语言: Python) [标签: aloha, flow-matching, icra2026, jax, libero]",
-      "popularity": {
-        "views": 133,
-        "likes": 133,
-        "comments": 5
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "medium",
-        "docs_quality": "excellent",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "视觉语言模型"
-        ],
-        "maturity": "medium"
-      },
-      "freshness": {
-        "publish_date": "2026-10-29T03:51:55"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "metadata": {
-        "stars": 133,
-        "forks": 5,
-        "open_issues": 0,
-        "language": "Python",
-        "license": "mit",
-        "topics": [
-          "aloha",
-          "flow-matching",
-          "icra2026",
-          "jax",
-          "libero",
-          "reinforcement-learning",
-          "robot-learning",
-          "vision-language-action"
-        ],
-        "created_at": "2026-10-29T03:51:55Z",
-        "pushed_at": "2026-10-29T04:06:24Z"
-      },
-      "collected_on": "2026-10-30",
-      "filtered": false,
-      "total_score": 71.75,
-      "detail_scores": {
-        "popularity": 100,
-        "usability": 69.0,
-        "practicality": 50.0,
-        "freshness": 60
-      },
-      "title_zh": "FPO：视觉-语言-动作模型流匹配策略的强化学习微调（ICRA 2026）",
-      "summary_zh": "ICRA 2026 论文官方实现，提出 Flow Policy Optimization：在冻结的 pi0 之上训练输出噪声隐变量的流策略，用逐样本条件流匹配（CFM）损失差构造免似然概率比，配合 PPO 式裁剪替代、Q 集成 critic 与多步欧拉隐变量探索完成在线强化微调。LIBERO 四套件平均成功率 87.2%（pi0-FPO）优于 pi0-FAST 的 85.5%，ALOHA Transfer Cube 从约 40% 提升到 65% 以上；仓库提供 CPU 单元测试与全部消融开关，MIT，133 star。",
-      "selected_on": "2026-11-27"
-    },
-    {
       "name": "jeremyipark/vision-demos",
       "type": "tool",
       "platform": "GitHub",
@@ -2846,6 +2517,332 @@
       "selected_on": "2026-12-19",
       "title_zh": "EASI：纯 PyTorch 的 GPU 原生切片推理，高分辨率小目标检测提速",
       "summary_zh": "边缘感知切片推理库，用纯 PyTorch 在 1080p/4K/8K 图像上做小目标检测，是 SAHI 的替代方案，官方称 4K 下可达 43 FPS、较 SAHI 快至 5 倍。"
+    },
+    {
+      "name": "OceanMind-Lab/MarrBench",
+      "type": "tool",
+      "platform": "GitHub",
+      "url": "https://github.com/OceanMind-Lab/MarrBench",
+      "summary": "MarrBench tests whether 多模态 agents can solve classic 计算机视觉 tasks with their own perception (语言: Python)",
+      "collected_on": "2026-12-20",
+      "popularity": {
+        "views": 117,
+        "likes": 117,
+        "comments": 32
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "medium",
+        "docs_quality": "medium",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "多模态"
+        ],
+        "maturity": "medium"
+      },
+      "freshness": {
+        "publish_date": "2026-11-20T14:18:15"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "metadata": {
+        "stars": 117,
+        "forks": 32,
+        "open_issues": 1,
+        "language": "Python",
+        "license": "apache-2.0",
+        "topics": [],
+        "created_at": "2026-11-20T14:18:15Z",
+        "pushed_at": "2026-11-22T14:20:17Z"
+      },
+      "filtered": false,
+      "total_score": 69.5,
+      "detail_scores": {
+        "popularity": 100,
+        "usability": 60.0,
+        "practicality": 50.0,
+        "freshness": 60
+      },
+      "selected_on": "2026-12-20",
+      "title_zh": "MarrBench：多模态智能体能用自己的“眼睛”解决经典计算机视觉任务吗？",
+      "summary_zh": "MarrBench 提出 54 项经典计算机视觉任务、8 大类别（边缘、分组、表面、隐藏结构、运动、重建、布局、科学图像）。规则是图像只留在主机端、智能体仅看到渲染视图，需编写程序绘制完整结果图，再在无图像容器中重跑并对照真值评分，衡量的是智能体自身的感知能力。代码 Apache 2.0 开源，数据与基准公开。"
+    },
+    {
+      "name": "Temperature-ai/RCPT",
+      "type": "tool",
+      "platform": "GitHub",
+      "url": "https://github.com/Temperature-ai/RCPT",
+      "summary": "Official implementation of RCPT: Towards Reliable Confidence Post-训练 in 目标检测. (语言: Python)",
+      "collected_on": "2026-12-20",
+      "popularity": {
+        "views": 35,
+        "likes": 35,
+        "comments": 0
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "medium",
+        "docs_quality": "medium",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "目标检测"
+        ],
+        "maturity": "medium"
+      },
+      "freshness": {
+        "publish_date": "2026-12-16T04:33:05"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "metadata": {
+        "stars": 35,
+        "forks": 0,
+        "open_issues": 0,
+        "language": "Python",
+        "license": "",
+        "topics": [],
+        "created_at": "2026-12-16T04:33:05Z",
+        "pushed_at": "2026-12-18T07:16:18Z"
+      },
+      "filtered": false,
+      "total_score": 54.11,
+      "detail_scores": {
+        "popularity": 35.35,
+        "usability": 60.0,
+        "practicality": 50.0,
+        "freshness": 80
+      },
+      "selected_on": "2026-12-20",
+      "title_zh": "RCPT：面向目标检测的可靠置信度后训练框架",
+      "summary_zh": "RCPT 是一种通用后训练框架，用于提升目标检测器的置信度可靠性与检测性能，无需修改网络结构、零额外推理开销，仅更新置信度相关参数。已在 YOLOv5、YOLO26、Faster R-CNN、Deformable DETR 上开源实现，覆盖 2D、开放词汇、红外小目标、多光谱及雷达-相机 3D 检测等多种场景。"
+    },
+    {
+      "name": "synsis/StreamRUA",
+      "type": "tool",
+      "platform": "GitHub",
+      "url": "https://github.com/synsis/StreamRUA",
+      "summary": "Built on Freefall & OpenAI Skydive: full-duplex streaming Robot-Use Agents (RUAs) for 实时 三维 manipulation with line-by-line Robot DSL, JIT 三维 re-binding, and <300 ms TTFM. (语言: Python) [标签: ai-agent...",
+      "collected_on": "2026-12-20",
+      "popularity": {
+        "views": 19,
+        "likes": 19,
+        "comments": 0
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "medium",
+        "docs_quality": "medium",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "视觉语言模型",
+          "视觉-语言-动作",
+          "三维视觉"
+        ],
+        "maturity": "medium"
+      },
+      "freshness": {
+        "publish_date": "2026-12-15T22:05:47"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "metadata": {
+        "stars": 19,
+        "forks": 0,
+        "open_issues": 0,
+        "language": "Python",
+        "license": "mit",
+        "topics": [
+          "ai-agent",
+          "computer-use",
+          "deepseek",
+          "embodied-ai",
+          "freefall",
+          "libero",
+          "libero-pro",
+          "llm",
+          "mujoco",
+          "openai-skydive",
+          "real-time-control",
+          "robot-manipulation",
+          "robot-use-agent",
+          "robotics",
+          "sam3",
+          "skydive",
+          "streaming",
+          "vision-language-action",
+          "vla",
+          "vlm"
+        ],
+        "created_at": "2026-12-15T22:05:47Z",
+        "pushed_at": "2026-12-17T17:30:09Z"
+      },
+      "filtered": false,
+      "total_score": 50.26,
+      "detail_scores": {
+        "popularity": 19.19,
+        "usability": 60.0,
+        "practicality": 54.0,
+        "freshness": 80
+      },
+      "selected_on": "2026-12-20",
+      "title_zh": "StreamRUA：全双工流式机器人智能体，首动作延迟低于 300 毫秒",
+      "summary_zh": "StreamRUA 基于 Freefall 与 OpenAI Skydive，用逐行 SSE 机器人 DSL 驱动全双工流式 Robot-Use Agent，实现实时三维操作。它引入提交时 3D 证据契约、静默 JIT 位姿重绑定与流中抢占，首动作延迟低于 300 毫秒，在 LIBERO-PRO、RoboSuite、RoboDojo 等基准上较基线快 4.8～40.2 倍且成功率更高，MIT 协议开源。"
+    },
+    {
+      "name": "WayneJin0918/Echo-RoboWorld",
+      "type": "tool",
+      "platform": "GitHub",
+      "url": "https://github.com/WayneJin0918/Echo-RoboWorld",
+      "summary": "Echo-RoboWorld: Turning MiniMax-H3 into a 1M-clip bimanual robotic data 平台 — 推理, Spatial EEF 训练, VSA/Few-Step Acceleration & ERWBench (语言: Python) [标签: action-conditioned, bimanual-manipulation, da...",
+      "collected_on": "2026-12-20",
+      "popularity": {
+        "views": 23,
+        "likes": 23,
+        "comments": 0
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "simple",
+        "docs_quality": "medium",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "视觉-语言-动作",
+          "机器人视觉",
+          "视频理解"
+        ],
+        "maturity": "medium"
+      },
+      "freshness": {
+        "publish_date": "2026-12-03T09:38:34"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "metadata": {
+        "stars": 23,
+        "forks": 0,
+        "open_issues": 0,
+        "language": "Python",
+        "license": "other",
+        "topics": [
+          "action-conditioned",
+          "bimanual-manipulation",
+          "data-platform",
+          "diffusion-transformer",
+          "echo-roboworld",
+          "embodied-ai",
+          "minimax",
+          "minimax-h3",
+          "pytorch",
+          "rectified-flow",
+          "robot-learning",
+          "robot-manipulation",
+          "robotics",
+          "sparse-attention",
+          "synthetic-data",
+          "video-distillation",
+          "video-generation",
+          "vla",
+          "world-model",
+          "world-models"
+        ],
+        "created_at": "2026-12-03T09:38:34Z",
+        "pushed_at": "2026-12-19T21:22:41Z"
+      },
+      "filtered": false,
+      "total_score": 49.72,
+      "detail_scores": {
+        "popularity": 23.230000000000004,
+        "usability": 69.0,
+        "practicality": 54.0,
+        "freshness": 60
+      },
+      "selected_on": "2026-12-20",
+      "title_zh": "Echo-RoboWorld：把动作条件视频世界模型变成通用机器人数据平台",
+      "summary_zh": "Echo-RoboWorld 将动作条件的视频世界模型（MiniMax-H3/Ref2VA）打造为通用机器人数据平台：输入第一帧头相机画面、场景描述与双臂末端轨迹，生成高频头相机视频。项目开源训练与加速代码、Base 权重、92MB Fast LoRA 及 ERWBench 基准，用 VSA 稀疏注意力和少步蒸馏实现工业级批量数据生成，属 cs.CV 方向。"
+    },
+    {
+      "name": "duaud001520-ux/vlm-staged-crosscheck",
+      "type": "tool",
+      "platform": "GitHub",
+      "url": "https://github.com/duaud001520-ux/vlm-staged-crosscheck",
+      "summary": "Staged screening and heterogeneous 模型 cross-checking for 视觉语言模型 image interpretation (语言: Python)",
+      "collected_on": "2026-12-20",
+      "popularity": {
+        "views": 12,
+        "likes": 12,
+        "comments": 3
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "medium",
+        "docs_quality": "medium",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "视觉语言模型"
+        ],
+        "maturity": "medium"
+      },
+      "freshness": {
+        "publish_date": "2026-11-26T07:38:50"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "metadata": {
+        "stars": 12,
+        "forks": 3,
+        "open_issues": 0,
+        "language": "Python",
+        "license": "mit",
+        "topics": [],
+        "created_at": "2026-11-26T07:38:50Z",
+        "pushed_at": "2026-11-26T07:44:31Z"
+      },
+      "filtered": false,
+      "total_score": 47.64,
+      "detail_scores": {
+        "popularity": 27.12,
+        "usability": 60.0,
+        "practicality": 50.0,
+        "freshness": 60
+      },
+      "selected_on": "2026-12-20",
+      "title_zh": "vlm-staged-crosscheck：用分阶段筛选与异构模型交叉校验提升 VLM 图像判读",
+      "summary_zh": "该项目面向视觉语言模型的图像判读任务，提出分阶段筛选与异构模型交叉校验流程：先做分级筛查，再用不同架构的模型相互印证判断，以减少单一模型的误判与幻觉。以 Python 实现，适合需要提高 VLM 图像理解可靠性的应用场景。"
     }
   ],
   "pending_items": [
@@ -3393,6 +3390,566 @@
         "popularity": 4.04,
         "usability": 60.0,
         "practicality": 54.0,
+        "freshness": 20
+      }
+    },
+    {
+      "name": "halleewong/Segmento",
+      "type": "tool",
+      "platform": "GitHub",
+      "url": "https://github.com/halleewong/Segmento",
+      "summary": "Flexible in-context 分割 for 三维 bio医学影像 数据集s (语言: Jupyter Notebook) [标签: in-context-segmentation, medical-image-segmentation, medical-imaging, segmentation]",
+      "collected_on": "2026-12-20",
+      "popularity": {
+        "views": 11,
+        "likes": 11,
+        "comments": 1
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "medium",
+        "docs_quality": "excellent",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "图像分割",
+          "三维视觉",
+          "医学影像"
+        ],
+        "maturity": "medium"
+      },
+      "freshness": {
+        "publish_date": "2026-12-08T15:52:05"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "metadata": {
+        "stars": 11,
+        "forks": 1,
+        "open_issues": 0,
+        "language": "Jupyter Notebook",
+        "license": "apache-2.0",
+        "topics": [
+          "in-context-segmentation",
+          "medical-image-segmentation",
+          "medical-imaging",
+          "segmentation"
+        ],
+        "created_at": "2026-12-08T15:52:05Z",
+        "pushed_at": "2026-12-16T21:18:28Z"
+      },
+      "filtered": false,
+      "total_score": 47.58,
+      "detail_scores": {
+        "popularity": 16.11,
+        "usability": 69.0,
+        "practicality": 54.0,
+        "freshness": 60
+      }
+    },
+    {
+      "name": "Tony-817/SamSegmentAnnotator",
+      "type": "tool",
+      "platform": "GitHub",
+      "url": "https://github.com/Tony-817/SamSegmentAnnotator",
+      "summary": "Interactive SAM-based 图像分割 标注 tool with point, box, and polygon prompts, mask editing, multi-class management, YOLO/COCO/LabelMe export, and depth-guided 标注 prediction for adjacent images. (语言: Pyt...",
+      "collected_on": "2026-12-20",
+      "popularity": {
+        "views": 11,
+        "likes": 11,
+        "comments": 0
+      },
+      "usability": {
+        "difficulty": "easy",
+        "deployment": "medium",
+        "docs_quality": "medium",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "图像分割",
+          "深度估计",
+          "数据标注"
+        ],
+        "maturity": "medium"
+      },
+      "freshness": {
+        "publish_date": "2026-11-24T02:36:22"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "metadata": {
+        "stars": 11,
+        "forks": 0,
+        "open_issues": 0,
+        "language": "Python",
+        "license": "mit",
+        "topics": [],
+        "created_at": "2026-11-24T02:36:22Z",
+        "pushed_at": "2026-11-24T02:43:03Z"
+      },
+      "filtered": false,
+      "total_score": 46.83,
+      "detail_scores": {
+        "popularity": 11.11,
+        "usability": 72.0,
+        "practicality": 54.0,
+        "freshness": 60
+      }
+    },
+    {
+      "name": "TaegooKang/GeoDistill",
+      "type": "tool",
+      "platform": "GitHub",
+      "url": "https://github.com/TaegooKang/GeoDistill",
+      "summary": "[AAAI 2027] Official PyTorch implementation of \"GeoDistill: Distilling Volumetric Scene Geometry for 相机-Only 三维 目标检测\" (语言: Python)",
+      "collected_on": "2026-12-20",
+      "popularity": {
+        "views": 9,
+        "likes": 9,
+        "comments": 0
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "medium",
+        "docs_quality": "medium",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "目标检测",
+          "三维视觉",
+          "相机成像"
+        ],
+        "maturity": "medium"
+      },
+      "freshness": {
+        "publish_date": "2026-12-10T03:58:21"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "metadata": {
+        "stars": 9,
+        "forks": 0,
+        "open_issues": 0,
+        "language": "Python",
+        "license": "other",
+        "topics": [],
+        "created_at": "2026-12-10T03:58:21Z",
+        "pushed_at": "2026-12-10T07:57:00Z"
+      },
+      "filtered": false,
+      "total_score": 43.23,
+      "detail_scores": {
+        "popularity": 9.09,
+        "usability": 60.0,
+        "practicality": 54.0,
+        "freshness": 60
+      }
+    },
+    {
+      "name": "zhtstar/ReworkVLM",
+      "type": "tool",
+      "platform": "GitHub",
+      "url": "https://github.com/zhtstar/ReworkVLM",
+      "summary": "Official implementation of “What Should Be Fixed? Rule-Grounded Corrective Actions for Reworkable Logical Anomalies in 工业检测” (EMNLP 2026 Industry Track). (语言: Python)",
+      "collected_on": "2026-12-20",
+      "popularity": {
+        "views": 5,
+        "likes": 5,
+        "comments": 0
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "medium",
+        "docs_quality": "medium",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "工业检测",
+          "工业视觉"
+        ],
+        "maturity": "medium"
+      },
+      "freshness": {
+        "publish_date": "2026-11-26T06:52:28"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "metadata": {
+        "stars": 5,
+        "forks": 0,
+        "open_issues": 0,
+        "language": "Python",
+        "license": "mit",
+        "topics": [],
+        "created_at": "2026-11-26T06:52:28Z",
+        "pushed_at": "2026-11-26T07:39:12Z"
+      },
+      "filtered": false,
+      "total_score": 41.52,
+      "detail_scores": {
+        "popularity": 5.05,
+        "usability": 60.0,
+        "practicality": 52.0,
+        "freshness": 60
+      }
+    },
+    {
+      "name": "qiannian2005/Inspection-Simulation",
+      "type": "tool",
+      "platform": "GitHub",
+      "url": "https://github.com/qiannian2005/Inspection-Simulation",
+      "summary": "C# / WinForms / HALCON 垫圈视觉检测：模拟 PLC 与本地图片相机，真实算法检测、结果回写和记录保存，无需真实硬件。 (语言: C#)",
+      "collected_on": "2026-12-20",
+      "popularity": {
+        "views": 2,
+        "likes": 2,
+        "comments": 0
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "medium",
+        "docs_quality": "medium",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "HALCON 应用"
+        ],
+        "maturity": "medium"
+      },
+      "freshness": {
+        "publish_date": "2026-11-25T08:14:43"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "metadata": {
+        "stars": 2,
+        "forks": 0,
+        "open_issues": 0,
+        "language": "C#",
+        "license": "",
+        "topics": [],
+        "created_at": "2026-11-25T08:14:43Z",
+        "pushed_at": "2026-11-25T08:21:46Z"
+      },
+      "filtered": false,
+      "total_score": 40.11,
+      "detail_scores": {
+        "popularity": 2.02,
+        "usability": 60.0,
+        "practicality": 50.0,
+        "freshness": 60
+      }
+    },
+    {
+      "name": "Deepesh1024/DimBench-RL",
+      "type": "tool",
+      "platform": "GitHub",
+      "url": "https://github.com/Deepesh1024/DimBench-RL",
+      "summary": "Teaching 视觉语言模型s to read engineering drawings for manufacturing quotes. DimBench-RFQ 基准测试, built into lmms-eval, and a Qwen3-VL-4B trained with GRPO on one GPU that beats an untrained 8B (90.0% vs ...",
+      "collected_on": "2026-12-20",
+      "popularity": {
+        "views": 5,
+        "likes": 5,
+        "comments": 0
+      },
+      "usability": {
+        "difficulty": "hard",
+        "deployment": "medium",
+        "docs_quality": "excellent",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "文字识别",
+          "视觉语言模型"
+        ],
+        "maturity": "medium"
+      },
+      "freshness": {
+        "publish_date": "2026-12-05T06:55:20"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "metadata": {
+        "stars": 5,
+        "forks": 0,
+        "open_issues": 0,
+        "language": "Python",
+        "license": "mit",
+        "topics": [
+          "cad",
+          "document-understanding",
+          "engineering-drawings",
+          "grpo",
+          "manufacturing",
+          "ocr",
+          "rfq",
+          "vision-language-model"
+        ],
+        "created_at": "2026-12-05T06:55:20Z",
+        "pushed_at": "2026-12-16T21:52:20Z"
+      },
+      "filtered": false,
+      "total_score": 39.77,
+      "detail_scores": {
+        "popularity": 5.05,
+        "usability": 53.0,
+        "practicality": 52.0,
+        "freshness": 60
+      }
+    },
+    {
+      "name": "monurcan/simit_paper",
+      "type": "tool",
+      "platform": "GitHub",
+      "url": "https://github.com/monurcan/simit_paper",
+      "summary": "SIMIT: Self-Improving 视觉语言模型s via Imagination at Test-Time, official implementation of the paper (语言: Python) [标签: llm, multimodal-llm, self-improvement, test-time-training, vision-language-model]",
+      "collected_on": "2026-12-20",
+      "popularity": {
+        "views": 11,
+        "likes": 11,
+        "comments": 0
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "medium",
+        "docs_quality": "excellent",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "视觉语言模型",
+          "多模态"
+        ],
+        "maturity": "medium"
+      },
+      "freshness": {
+        "publish_date": "2026-10-02T19:02:45"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "metadata": {
+        "stars": 11,
+        "forks": 0,
+        "open_issues": 0,
+        "language": "Python",
+        "license": "apache-2.0",
+        "topics": [
+          "llm",
+          "multimodal-llm",
+          "self-improvement",
+          "test-time-training",
+          "vision-language-model",
+          "vlm"
+        ],
+        "created_at": "2026-10-02T19:02:45Z",
+        "pushed_at": "2026-11-23T15:47:31Z"
+      },
+      "filtered": false,
+      "total_score": 37.58,
+      "detail_scores": {
+        "popularity": 11.11,
+        "usability": 69.0,
+        "practicality": 52.0,
+        "freshness": 20
+      }
+    },
+    {
+      "name": "Icefrog97/lightning-lm-livo",
+      "type": "tool",
+      "platform": "GitHub",
+      "url": "https://github.com/Icefrog97/lightning-lm-livo",
+      "summary": "LIVO based on lightning-lm and FAST-LIVO2, with global relocalization, dynamic object removal, and degeneracy 检测 and handling (语言: C++)",
+      "collected_on": "2026-12-20",
+      "popularity": {
+        "views": 13,
+        "likes": 13,
+        "comments": 1
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "medium",
+        "docs_quality": "medium",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "目标检测"
+        ],
+        "maturity": "medium"
+      },
+      "freshness": {
+        "publish_date": "2026-11-19T04:48:47"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "metadata": {
+        "stars": 13,
+        "forks": 1,
+        "open_issues": 0,
+        "language": "C++",
+        "license": "gpl-3.0",
+        "topics": [],
+        "created_at": "2026-11-19T04:48:47Z",
+        "pushed_at": "2026-11-26T06:30:00Z"
+      },
+      "filtered": false,
+      "total_score": 36.94,
+      "detail_scores": {
+        "popularity": 18.13,
+        "usability": 60.0,
+        "practicality": 50.0,
+        "freshness": 20
+      }
+    },
+    {
+      "name": "zhangyin1996/GIFT",
+      "type": "tool",
+      "platform": "GitHub",
+      "url": "https://github.com/zhangyin1996/GIFT",
+      "summary": "🧩 [NeurIPS 2026] GIFT: Representation Geometry Matters for Single-Domain Generalized 目标检测 (语言: Python)",
+      "collected_on": "2026-12-20",
+      "popularity": {
+        "views": 9,
+        "likes": 9,
+        "comments": 1
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "medium",
+        "docs_quality": "medium",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "目标检测"
+        ],
+        "maturity": "medium"
+      },
+      "freshness": {
+        "publish_date": "2026-10-26T06:28:54"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "metadata": {
+        "stars": 9,
+        "forks": 1,
+        "open_issues": 0,
+        "language": "Python",
+        "license": "apache-2.0",
+        "topics": [],
+        "created_at": "2026-10-26T06:28:54Z",
+        "pushed_at": "2026-12-18T08:40:28Z"
+      },
+      "filtered": false,
+      "total_score": 35.73,
+      "detail_scores": {
+        "popularity": 14.09,
+        "usability": 60.0,
+        "practicality": 50.0,
+        "freshness": 20
+      }
+    },
+    {
+      "name": "Toaster-lab/GestureMirror",
+      "type": "tool",
+      "platform": "GitHub",
+      "url": "https://github.com/Toaster-lab/GestureMirror",
+      "summary": "A vision-controlled robotic hand that uses 计算机视觉, 机器学习, and an ESP32 to mirror human hand gestures in real time. (语言: Python)",
+      "collected_on": "2026-12-20",
+      "popularity": {
+        "views": 4,
+        "likes": 4,
+        "comments": 0
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "medium",
+        "docs_quality": "medium",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "机器视觉应用"
+        ],
+        "maturity": "medium"
+      },
+      "freshness": {
+        "publish_date": "2026-10-29T22:27:33"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "metadata": {
+        "stars": 4,
+        "forks": 0,
+        "open_issues": 0,
+        "language": "Python",
+        "license": "mit",
+        "topics": [],
+        "created_at": "2026-10-29T22:27:33Z",
+        "pushed_at": "2026-12-17T22:07:22Z"
+      },
+      "filtered": false,
+      "total_score": 32.71,
+      "detail_scores": {
+        "popularity": 4.04,
+        "usability": 60.0,
+        "practicality": 50.0,
         "freshness": 20
       }
     }
