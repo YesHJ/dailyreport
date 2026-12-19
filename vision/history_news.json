@@ -1,41 +1,6 @@
 {
   "selected_items": [
     {
-      "name": "Halcon深度学习目标检测中的方向识别实战指南",
-      "url": "https://blog.csdn.net/weixin_29062823/article/details/168514509",
-      "date": "2026-10-23T10:09:21.427955",
-      "platform": "CSDN",
-      "type": "tutorial"
-    },
-    {
-      "name": "YOLO26与Qwen3-VL-Seg构建工业质检闭环系统，突破99%准确率瓶颈",
-      "url": "https://blog.csdn.net/weixin_29056701/article/details/163455617",
-      "date": "2026-10-23T10:09:21.427955",
-      "platform": "CSDN",
-      "type": "tutorial"
-    },
-    {
-      "name": "爱集微：视觉检测标准打底，AI智能打开工业质检新空间（“灵枢”AI工业视觉平台发布）",
-      "url": "https://www.laoyaoba.com/xqxq/wenchang-20261005074136985789610/",
-      "date": "2026-10-23T10:09:21.427955",
-      "platform": "爱集微",
-      "type": "news"
-    },
-    {
-      "name": "宇树科技王兴兴：行业竞争惨烈，当前VLA数据质量不够，更看好世界模型方向",
-      "url": "https://baijiahao.baidu.com/s?id=1879751396801917608&wfr=spider&for=pc",
-      "date": "2026-10-23T10:09:21.427955",
-      "platform": "百家号",
-      "type": "news"
-    },
-    {
-      "name": "曲维自动化申请基于机器视觉的烘缸表面缺陷在线检测与精准标识方法及系统专利",
-      "url": "https://c.m.163.com/news/a/L9MDPCA60519QIKK.html",
-      "date": "2026-10-23T10:09:21.427955",
-      "platform": "金融界/网易",
-      "type": "news"
-    },
-    {
       "name": "“AI+视觉”智能化曲轴表面缺陷检测（广西工信厅典型应用场景）",
       "url": "http://gxt.gxzf.gov.cn/wzsy/zwdt/gxdt/t28201687.shtml",
       "date": "2026-10-24T08:15:19.910928",
@@ -1798,6 +1763,246 @@
       "selected_on": "2026-12-19",
       "title_zh": "蚂蚁×西湖心辰开源全双工世界模型 Duo v1：边看边听边回应",
       "summary_zh": "蚂蚁技术研究院与西湖心辰开源双向世界模型 Duo v1，以每秒 24 帧采集视频并分块处理音视频，Intent 模块判断是否回应、Realization 模块生成声音画面，30 组交互评测通过率 93.3%。"
+    },
+    {
+      "name": "三个真实案例拆解：质检、排产、设备预测性维护怎么落地",
+      "type": "news",
+      "platform": "腾讯云开发者社区",
+      "url": "https://cloud.tencent.com/developer/article/2815822",
+      "summary": "文章完整拆解三个投产制造AI项目，其中视觉质检案例将铸件表面缺陷从5%抽检做到100%全检：边缘工控机部署YOLOv8n+知识蒸馏，靠调光照、主动学习和分块检测把漏检率降至0.03%，附完整踩坑记录。",
+      "popularity": {
+        "views": 8300,
+        "likes": 360,
+        "comments": 70
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "medium",
+        "docs_quality": "excellent",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "wide",
+        "scenarios": [
+          "视觉质检",
+          "表面缺陷检测",
+          "边缘部署"
+        ],
+        "maturity": "stable"
+      },
+      "freshness": {
+        "publish_date": "2026-12-19T21:03:48"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "collected_on": "2026-12-20",
+      "filtered": false,
+      "total_score": 86.75,
+      "detail_scores": {
+        "popularity": 100,
+        "usability": 69.0,
+        "practicality": 78.0,
+        "freshness": 100
+      },
+      "selected_on": "2026-12-20",
+      "title_zh": "三个真实案例拆解：质检、排产、设备预测性维护怎么落地",
+      "summary_zh": "文章完整拆解三个已投产的制造业 AI 项目。视觉质检案例中，某企业将铸件表面缺陷从 5% 抽检做到 100% 全检：边缘工控机部署 YOLOv8n 加知识蒸馏，靠调光照、主动学习和分块检测把漏检率降至 0.03%，并详述每个环节的关键实现与踩坑记录。"
+    },
+    {
+      "name": "绷，GPT-6.3 Astra学会汽修了，听声就能修",
+      "type": "news",
+      "platform": "量子位",
+      "url": "https://www.qbitai.com/2026/12/518009.html",
+      "summary": "量子位报道GPT-6.3 Astra音视频推理升级：可直接处理音频Token并对视频多帧联合编码，从单视角画面与声音反推三维运动轨迹或汽修故障，为工业质检、设备巡检等依赖感官判断的场景带来新AI辅助工具。",
+      "popularity": {
+        "views": 11000,
+        "likes": 420,
+        "comments": 88
+      },
+      "usability": {
+        "difficulty": "easy",
+        "deployment": "simple",
+        "docs_quality": "medium",
+        "requires_coding": false
+      },
+      "practicality": {
+        "scope": "wide",
+        "scenarios": [
+          "工业质检",
+          "多模态推理",
+          "视觉感知"
+        ],
+        "maturity": "experimental"
+      },
+      "freshness": {
+        "publish_date": "2026-12-19T11:00:00"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "collected_on": "2026-12-20",
+      "filtered": false,
+      "total_score": 85.25,
+      "detail_scores": {
+        "popularity": 100,
+        "usability": 81.0,
+        "practicality": 60.0,
+        "freshness": 100
+      },
+      "selected_on": "2026-12-20",
+      "title_zh": "量子位：GPT-6.3 Astra 学会“听声修车”，音视频推理升级",
+      "summary_zh": "量子位报道 GPT-6.3 Astra 的音视频推理升级：可直接处理音频 Token，并对视频多帧联合编码，从而从单视角画面与声音反推三维运动轨迹或汽修故障。这类逆问题能力有望为工业质检、设备巡检等依赖经验与感官判断的场景提供新的 AI 辅助工具。"
+    },
+    {
+      "name": "准确率仅56%！视频理解基准VIKON用「知识冲突」考倒13款大模型",
+      "type": "news",
+      "platform": "新智元",
+      "url": "https://aiera.com.cn/asi-post.html?id=128245",
+      "summary": "新智元报道VIKON视频理解基准：构造画面自然却与常识冲突的视频，考察视频大模型是否真正依据视觉证据作答。13款主流模型准确率仅约56%，人类达91%；配套无需训练的VKCD解码可提升10%-45%并提速70%。",
+      "popularity": {
+        "views": 9200,
+        "likes": 310,
+        "comments": 62
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "simple",
+        "docs_quality": "excellent",
+        "requires_coding": false
+      },
+      "practicality": {
+        "scope": "wide",
+        "scenarios": [
+          "视频理解",
+          "VLM评测",
+          "多模态"
+        ],
+        "maturity": "experimental"
+      },
+      "freshness": {
+        "publish_date": "2026-12-18T09:00:00"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "collected_on": "2026-12-20",
+      "filtered": false,
+      "total_score": 84.5,
+      "detail_scores": {
+        "popularity": 100,
+        "usability": 78.0,
+        "practicality": 60.0,
+        "freshness": 100
+      },
+      "selected_on": "2026-12-20",
+      "title_zh": "新智元：视频理解基准 VIKON 用“知识冲突”考倒 13 款大模型",
+      "summary_zh": "新智元报道 VIKON 视频理解基准：构造画面自然却与现实常识冲突的视频，考察视频大语言模型是否真正依据视觉证据作答。13 款主流模型准确率仅约 56%，人类达 91%；配套的免训练 VKCD 解码可提升 10%～45% 准确率并提速超 70%。"
+    },
+    {
+      "name": "机械臂边想边做有多难？RUABench实时测试中，7个智能体成功率均低于3%",
+      "type": "news",
+      "platform": "机器之心",
+      "url": "https://www.aitop100.cn/ruabench-robot-agent-real-time-evaluation",
+      "summary": "机器之心报道清华等20余家机构推出机器人操作评测基准RUABench：73种动态任务、四档时间流速，最贴近现实的实时模式下7个零样本智能体成功率全部低于3%；视觉感知仅占耗时3%，而模型推理占53.5%-87.1%。",
+      "popularity": {
+        "views": 8600,
+        "likes": 290,
+        "comments": 55
+      },
+      "usability": {
+        "difficulty": "easy",
+        "deployment": "simple",
+        "docs_quality": "excellent",
+        "requires_coding": false
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "具身智能评测",
+          "机器人视觉感知",
+          "VLA"
+        ],
+        "maturity": "experimental"
+      },
+      "freshness": {
+        "publish_date": "2026-12-19T08:00:00"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "collected_on": "2026-12-20",
+      "filtered": false,
+      "total_score": 83.75,
+      "detail_scores": {
+        "popularity": 100,
+        "usability": 90.0,
+        "practicality": 45.0,
+        "freshness": 100
+      },
+      "selected_on": "2026-12-20",
+      "title_zh": "机器之心：RUABench 实时测试中，7 个机器人智能体成功率均低于 3%",
+      "summary_zh": "机器之心报道清华等 20 余家机构推出的机器人操作评测基准 RUABench：73 种动态任务、四档时间流速，在最贴近现实的实时模式下 7 个零样本智能体成功率全部低于 3%。测试显示视觉感知仅占耗时 3%，而模型推理占 53.5%～87.1%。"
+    },
+    {
+      "name": "CertDefect：小样本表面缺陷检测新SOTA，2026年12月首发",
+      "type": "news",
+      "platform": "CSDN",
+      "url": "https://cv2023.blog.csdn.net/article/details/172225799",
+      "summary": "CertDefect提出共享正常图像参考集标定范式：按生产计划比例混合多产品正常图构建统一参考池，不改检测模型即可提召回。105张标定图下Dinomaly召回率从55.77%升至92.29%，并给出有限样本误报上界保证，适合工业视觉检测落地。",
+      "popularity": {
+        "views": 294,
+        "likes": 45,
+        "comments": 12
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "simple",
+        "docs_quality": "medium",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "wide",
+        "scenarios": [
+          "表面缺陷检测",
+          "工业视觉检测",
+          "异常检测"
+        ],
+        "maturity": "experimental"
+      },
+      "freshness": {
+        "publish_date": "2026-12-18T16:15:34"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "collected_on": "2026-12-20",
+      "filtered": false,
+      "total_score": 82.25,
+      "detail_scores": {
+        "popularity": 100,
+        "usability": 69.0,
+        "practicality": 60.0,
+        "freshness": 100
+      },
+      "selected_on": "2026-12-20",
+      "title_zh": "CertDefect：小样本表面缺陷检测新 SOTA",
+      "summary_zh": "CertDefect 提出共享正常图像参考集的标定范式：按生产计划比例混合多产品正常图构建统一参考池，不改检测模型即可提升召回。105 张标定图下 Dinomaly 召回率从 55.77% 升至 92.29%，并给出有限样本误报上界保证，适合工业视觉检测落地。"
     }
   ],
   "pending_items": [
@@ -3062,6 +3267,186 @@
         "popularity": 100,
         "usability": 78.0,
         "practicality": 30.0,
+        "freshness": 80
+      }
+    },
+    {
+      "name": "物理AI落地的“妙手”藏在这方寸之间：芯明发布Mercury与Eris微型3D视觉模组",
+      "type": "news",
+      "platform": "广州日报",
+      "url": "https://huacheng.gz-cmc.com/pages/2026/12/18/a9fdf24ef7f24af9a3cef62fce1b187c.html",
+      "summary": "广州日报报道芯明两款3D视觉模组：Mercury双模式视觉AI模组集成深度测量、实例分割与位姿估计，端侧算力3.5TOPS、功耗不足1瓦；硬币大小的Eris微型3D模组采用dTOF+RGB端侧融合，面向灵巧手精密装配与狭窄腔体检测。",
+      "popularity": {
+        "views": 7400,
+        "likes": 240,
+        "comments": 48
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "simple",
+        "docs_quality": "medium",
+        "requires_coding": false
+      },
+      "practicality": {
+        "scope": "wide",
+        "scenarios": [
+          "3D视觉",
+          "工业检测",
+          "机器人手眼协同"
+        ],
+        "maturity": "experimental"
+      },
+      "freshness": {
+        "publish_date": "2026-12-18T21:48:29"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "collected_on": "2026-12-20",
+      "filtered": false,
+      "total_score": 82.25,
+      "detail_scores": {
+        "popularity": 100,
+        "usability": 69.0,
+        "practicality": 60.0,
+        "freshness": 100
+      }
+    },
+    {
+      "name": "废塑料分选线上，红外视觉光源在哪些工位真能替下人工？",
+      "type": "news",
+      "platform": "OFweek维科网",
+      "url": "https://mp.ofweek.com/gongkong/a856714649667",
+      "summary": "维科网文章拆解废塑料分选线红外视觉方案：按材质识别、找异物、测含水拆分独立工位，采用940/1050/1550nm等多波段光源配光谱与线阵相机，强调工位拆开、阈值分开、标准件留档，让机器视觉分选线长期稳定运行。",
+      "popularity": {
+        "views": 5600,
+        "likes": 180,
+        "comments": 36
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "medium",
+        "docs_quality": "medium",
+        "requires_coding": false
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "机器视觉分选",
+          "光谱检测",
+          "工业检测"
+        ],
+        "maturity": "stable"
+      },
+      "freshness": {
+        "publish_date": "2026-12-18T14:46:00"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "collected_on": "2026-12-20",
+      "filtered": false,
+      "total_score": 80.75,
+      "detail_scores": {
+        "popularity": 100,
+        "usability": 60.0,
+        "practicality": 63.0,
+        "freshness": 100
+      }
+    },
+    {
+      "name": "北京人形发布原生物理感知多模态视觉语言模型Pelican-VL 3.0",
+      "type": "news",
+      "platform": "东方财富",
+      "url": "https://finance.eastmoney.com/a/202612193959788510.html",
+      "summary": "2026北京人形全球生态大会发布统一具身世界模型Pelican-Unify 2.0、原生物理感知多模态视觉语言模型Pelican-VL 3.0与全身通用智能体系TG-WGI；Pelican-VL 3.0引入模型自主进化，虚拟测试环境中泛化任务成功率由41.7%提升至83.3%。",
+      "popularity": {
+        "views": 7900,
+        "likes": 230,
+        "comments": 44
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "medium",
+        "docs_quality": "medium",
+        "requires_coding": false
+      },
+      "practicality": {
+        "scope": "wide",
+        "scenarios": [
+          "视觉语言模型",
+          "具身智能",
+          "物理感知"
+        ],
+        "maturity": "experimental"
+      },
+      "freshness": {
+        "publish_date": "2026-12-19T10:00:00"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "collected_on": "2026-12-20",
+      "filtered": false,
+      "total_score": 80.0,
+      "detail_scores": {
+        "popularity": 100,
+        "usability": 60.0,
+        "practicality": 60.0,
+        "freshness": 100
+      }
+    },
+    {
+      "name": "速腾聚创机器人动力及感知模组合作落地，将在CES 2027首发空间相机新品",
+      "type": "news",
+      "platform": "OFweek维科网",
+      "url": "https://robot.ofweek.com/2026-12/ART-898890-8120-30717362.html",
+      "summary": "OFweek报道速腾聚创与曦元机器人订立感知模组框架协议，并将在CES 2027首发新一代空间相机，展出触觉与动力模组，展示覆盖第一视角采集、全身动捕与Real2Sim仿真重建的全链路机器人视觉感知方案。",
+      "popularity": {
+        "views": 6800,
+        "likes": 210,
+        "comments": 41
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "medium",
+        "docs_quality": "medium",
+        "requires_coding": false
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "机器人视觉感知",
+          "空间相机",
+          "3D视觉"
+        ],
+        "maturity": "experimental"
+      },
+      "freshness": {
+        "publish_date": "2026-12-17T10:00:00"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "collected_on": "2026-12-20",
+      "filtered": false,
+      "total_score": 72.25,
+      "detail_scores": {
+        "popularity": 100,
+        "usability": 60.0,
+        "practicality": 45.0,
         "freshness": 80
       }
     }
