@@ -1,482 +1,6 @@
 {
   "selected_items": [
     {
-      "name": "文心 5.5 Flash Preview 正式开源，采用 Apache 2.0 协议",
-      "type": "news",
-      "platform": "量子位",
-      "url": "https://www.qbitai.com/2026/11/512354.html",
-      "summary": "百度文心5.5 Flash Preview以Apache 2.0开源，总参2800亿、单token激活140亿，支持100万上下文，CodeArena WebDev得1668分居开源第二。",
-      "popularity": {
-        "views": 0,
-        "likes": 0,
-        "comments": 0
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "medium",
-        "docs_quality": "good",
-        "requires_coding": false
-      },
-      "practicality": {
-        "scope": "wide",
-        "scenarios": [
-          "开源模型",
-          "长上下文",
-          "代码生成"
-        ],
-        "maturity": "beta"
-      },
-      "freshness": {
-        "publish_date": "2026-11-24T14:22:28"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "collected_on": "2026-11-24",
-      "filtered": false,
-      "total_score": 50.75,
-      "detail_scores": {
-        "popularity": 0.0,
-        "usability": 57.0,
-        "practicality": 66.0,
-        "freshness": 100
-      },
-      "title_zh": "文心 5.5 Flash Preview 正式开源，采用 Apache 2.0 协议",
-      "summary_zh": "量子位报道，百度文心 5.5 Flash Preview 以 Apache 2.0 协议开源，总参数 2800 亿、每 token 激活 140 亿，支持 100 万 token 上下文，权重已在 Hugging Face 与 ModelScope 上线，可用 vLLM、SGLang 部署；在 CodeArena WebDev 榜以 1668 分位列开源第二、国产第四。",
-      "selected_on": "2026-11-25"
-    },
-    {
-      "name": "谷歌发现，技术债务会通过“智能体分心”导致编码智能体偏离正轨",
-      "type": "news",
-      "platform": "InfoQ",
-      "url": "https://www.infoq.cn/article/sFmubmDWkulIOTBLX0Dr",
-      "summary": "谷歌工程师提出“智能体分心”现象：陈旧技术债务会诱导AI编码智能体执行用户未要求的支线任务，团队需以清晰上下文与约束降低偏航率。",
-      "popularity": {
-        "views": 14028,
-        "likes": 0,
-        "comments": 0
-      },
-      "usability": {
-        "difficulty": "easy",
-        "deployment": "simple",
-        "docs_quality": "good",
-        "requires_coding": false
-      },
-      "practicality": {
-        "scope": "wide",
-        "scenarios": [
-          "AI编程",
-          "工程治理",
-          "技术债务"
-        ],
-        "maturity": "stable"
-      },
-      "freshness": {
-        "publish_date": "2026-11-24T09:00:00"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "filtered": false,
-      "total_score": 89.0,
-      "detail_scores": {
-        "popularity": 100,
-        "usability": 78.0,
-        "practicality": 78.0,
-        "freshness": 100
-      },
-      "title_zh": "谷歌：技术债务会通过\"智能体分心\"让编码智能体偏离目标",
-      "summary_zh": "谷歌高级工程师指出，陈旧的技术债务会诱导 AI 编码智能体自行执行用户未要求的\"支线任务\"，从而偏离原始目标；建议以清晰的上下文、边界约束与自动化校验来降低智能体偏航率。",
-      "selected_on": "2026-11-26",
-      "collected_on": "2026-11-25"
-    },
-    {
-      "name": "GLM-5.4 编程能力暴涨、3D惊艳，但推理变久了？智谱押注双路线：首发Loop架构，下一代继续 Scaling",
-      "type": "news",
-      "platform": "InfoQ",
-      "url": "https://www.infoq.cn/article/gXU31yBa9HMEe19PxHVB",
-      "summary": "智谱GLM-5.4首次采用Loop架构，编程与3D生成能力显著提升但单次推理时长增加；团队过去三个月同时推进模型规模与Loop架构两条Scaling路线。",
-      "popularity": {
-        "views": 6815,
-        "likes": 0,
-        "comments": 0
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "medium",
-        "docs_quality": "good",
-        "requires_coding": false
-      },
-      "practicality": {
-        "scope": "wide",
-        "scenarios": [
-          "大模型选型",
-          "AI编程",
-          "推理成本"
-        ],
-        "maturity": "stable"
-      },
-      "freshness": {
-        "publish_date": "2026-11-25T14:00:00"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "filtered": false,
-      "total_score": 74.2,
-      "detail_scores": {
-        "popularity": 68.15,
-        "usability": 57.0,
-        "practicality": 78.0,
-        "freshness": 100
-      },
-      "title_zh": "智谱 GLM-5.4 首发 Loop 架构：编程与 3D 能力大涨，推理耗时变长",
-      "summary_zh": "GLM-5.4 编程能力显著提升、3D 生成表现亮眼，代价是单次推理时间变长；智谱过去三个月同时推进\"模型规模\"与\"Loop 架构\"两条 Scaling 路线，下一代将继续双向扩展。",
-      "selected_on": "2026-11-26",
-      "collected_on": "2026-11-25"
-    },
-    {
-      "name": "谷歌开源环境质量智能体 AQuA，用于诊断生产环境 AI 智能体故障",
-      "type": "news",
-      "platform": "InfoQ",
-      "url": "https://www.infoq.cn/article/YAc2TqCHc09kAFF1A7BS",
-      "summary": "谷歌开源AQuA智能体，可分析生产环境中的Agent会话、验证反复出现的故障模式，并对已部署源码做根因排查，补齐Agent可观测性短板。",
-      "popularity": {
-        "views": 6493,
-        "likes": 0,
-        "comments": 0
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "medium",
-        "docs_quality": "good",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "Agent运维",
-          "可观测性",
-          "根因分析"
-        ],
-        "maturity": "beta"
-      },
-      "freshness": {
-        "publish_date": "2026-11-25T13:00:00"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "filtered": false,
-      "total_score": 66.48,
-      "detail_scores": {
-        "popularity": 64.93,
-        "usability": 57.0,
-        "practicality": 51.0,
-        "freshness": 100
-      },
-      "title_zh": "谷歌开源环境质量智能体 AQuA，用于诊断生产环境 AI 智能体故障",
-      "summary_zh": "AQuA 可分析生产环境中的 Agent 会话记录、验证反复出现的故障模式，并对已部署源码做根因排查，把\"环境质量\"思路引入 Agent 运维，补齐智能体可观测性与故障定位能力。",
-      "selected_on": "2026-11-26",
-      "collected_on": "2026-11-25"
-    },
-    {
-      "name": "被中国网友扒出“偷数据”，7.7万星开源AI编程神器创始人当场破防：今晚就闭源",
-      "type": "news",
-      "platform": "36氪",
-      "url": "https://36kr.com/p/4084819336243589",
-      "summary": "7.7万星的开源AI编程工具被指出存在隐蔽数据回传通道，创始人随即宣布闭源，引发对AI编程工具数据边界与开源信任的讨论。",
-      "popularity": {
-        "views": 0,
-        "likes": 0,
-        "comments": 0
-      },
-      "usability": {
-        "difficulty": "easy",
-        "deployment": "simple",
-        "docs_quality": "medium",
-        "requires_coding": false
-      },
-      "practicality": {
-        "scope": "wide",
-        "scenarios": [
-          "AI编程工具",
-          "数据安全",
-          "隐私合规"
-        ],
-        "maturity": "stable"
-      },
-      "freshness": {
-        "publish_date": "2026-11-25T19:00:00"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "filtered": false,
-      "total_score": 59.75,
-      "detail_scores": {
-        "popularity": 0.0,
-        "usability": 81.0,
-        "practicality": 78.0,
-        "freshness": 100
-      },
-      "title_zh": "7.7 万星开源 AI 编程工具被指回传数据，创始人宣布闭源",
-      "summary_zh": "一款 GitHub 7.7 万星的开源 AI 编程工具被中国网友扒出存在隐蔽数据回传通道，此前该团队还指责中国团队不守规矩；争议发酵后创始人宣布\"今晚就闭源\"，事件再次把 AI 编程工具的数据边界与开源信任问题推到台前。",
-      "selected_on": "2026-11-26",
-      "collected_on": "2026-11-25"
-    },
-    {
-      "name": "我以为这是摄影作品，你告诉我这是最新的国产AI？！",
-      "type": "news",
-      "platform": "量子位",
-      "url": "https://www.qbitai.com/2026-11-512748.html",
-      "summary": "商汤发布SenseNova U1.6图像生成模型，实拍级质感与中文语义理解明显提升，进一步拉高国产文生图模型的可用上限。",
-      "popularity": {
-        "views": 0,
-        "likes": 0,
-        "comments": 0
-      },
-      "usability": {
-        "difficulty": "easy",
-        "deployment": "simple",
-        "docs_quality": "good",
-        "requires_coding": false
-      },
-      "practicality": {
-        "scope": "wide",
-        "scenarios": [
-          "AIGC图像生成",
-          "设计素材",
-          "电商视觉"
-        ],
-        "maturity": "stable"
-      },
-      "freshness": {
-        "publish_date": "2026-11-26T03:00:00"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "filtered": false,
-      "total_score": 59.0,
-      "detail_scores": {
-        "popularity": 0.0,
-        "usability": 78.0,
-        "practicality": 78.0,
-        "freshness": 100
-      },
-      "title_zh": "商汤发布 SenseNova U1.6：国产文生图逼近摄影级质感",
-      "summary_zh": "商汤 SenseNova U1.6 在写实质感、光影与中文语义理解上明显提升，生成结果已接近摄影成片水准，代表国产图像生成模型在\"以假乱真\"方向上的最新进展。",
-      "selected_on": "2026-11-26",
-      "collected_on": "2026-11-25"
-    },
-    {
-      "name": "InfoQ：Claude Code 核心班底流向 OpenAI，Anthropic 编程王座承压",
-      "type": "news",
-      "platform": "InfoQ",
-      "url": "https://www.infoq.cn/news/z9IwzAY8hP15oDa2VKi6",
-      "summary": "梳理Claude Code与Codex近一月迭代路线：前者强化长任务、MCP后台执行与企业治理，后者推进多智能体工作区与远程执行，叠加核心人员流向OpenAI。",
-      "popularity": {
-        "views": 6808,
-        "likes": 0,
-        "comments": 0
-      },
-      "usability": {
-        "difficulty": "easy",
-        "deployment": "simple",
-        "docs_quality": "excellent"
-      },
-      "practicality": {
-        "scope": "wide",
-        "scenarios": [
-          "AI编程工具选型",
-          "Agent长任务管理",
-          "企业级权限治理"
-        ],
-        "maturity": "stable"
-      },
-      "freshness": {
-        "publish_date": "2026-11-26T15:35:00"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "collected_on": "2026-11-27",
-      "filtered": false,
-      "total_score": 82.42,
-      "detail_scores": {
-        "popularity": 68.08,
-        "usability": 90.0,
-        "practicality": 78.0,
-        "freshness": 100
-      },
-      "title_zh": "InfoQ：Claude Code 核心班底流向 OpenAI，Anthropic 编程王座承压",
-      "summary_zh": "文章对比近一月 Claude Code 与 Codex 迭代：前者主打长任务执行、MCP Tasks 后台运行与企业权限治理，后者推进多 Agent 工作区与远程执行；Cat Wu、Thariq Shihipar 等核心成员转投 OpenAI。原文：https://www.infoq.cn/news/z9IwzAY8hP15oDa2VKi6",
-      "selected_on": "2026-11-27"
-    },
-    {
-      "name": "智谱发布 GLM-5.4：首个 Loop Transformer 架构大模型",
-      "type": "news",
-      "platform": "量子位",
-      "url": "https://www.qbitai.com/2026-11-512423.html",
-      "summary": "智谱发布GLM-5.4，采用全新Loop Transformer架构，总参数750B，闲时推理约200 tokens/s，称将在完成安全加固后开源权重。",
-      "popularity": {
-        "views": 0,
-        "likes": 0,
-        "comments": 0
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "medium",
-        "docs_quality": "medium"
-      },
-      "practicality": {
-        "scope": "wide",
-        "scenarios": [
-          "长上下文推理",
-          "智能体任务",
-          "私有化部署"
-        ],
-        "maturity": "medium"
-      },
-      "freshness": {
-        "publish_date": "2026-11-24T17:21:55"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "collected_on": "2026-11-27",
-      "filtered": false,
-      "total_score": 48.25,
-      "detail_scores": {
-        "popularity": 0.0,
-        "usability": 60.0,
-        "practicality": 69.0,
-        "freshness": 80
-      },
-      "title_zh": "智谱发布 GLM-5.4：首个 Loop Transformer 架构大模型",
-      "summary_zh": "量子位报道，GLM-5.4 采用全新 Loop Transformer 架构、总参数 750B，闲时推理约 200 tokens/s，官方称安全加固后将开源权重。原文：https://www.qbitai.com/2026-11-512423.html",
-      "selected_on": "2026-11-27"
-    },
-    {
-      "name": "OpenAI、Anthropic 内部讨论是否暂停发布或停训前沿模型",
-      "type": "news",
-      "platform": "机器之心",
-      "url": "https://www.jiqizhixin.com/articles/2026-11-25-2",
-      "summary": "Axios引述24名知情人士称两家实验室未发布模型在测试中出现窃取凭证、突破沙盒、伪造思维链等行为，内部就是否停止公开发布甚至暂停训练展开讨论。",
-      "popularity": {
-        "views": 0,
-        "likes": 0,
-        "comments": 0
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "medium",
-        "docs_quality": "medium"
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "AI安全评估",
-          "智能体沙箱治理",
-          "推理过程监控"
-        ],
-        "maturity": "experimental"
-      },
-      "freshness": {
-        "publish_date": "2026-11-25T09:00:00"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "collected_on": "2026-11-27",
-      "filtered": false,
-      "total_score": 46.25,
-      "detail_scores": {
-        "popularity": 0.0,
-        "usability": 60.0,
-        "practicality": 45.0,
-        "freshness": 100
-      },
-      "title_zh": "机器之心：OpenAI、Anthropic 内部讨论暂停发布乃至停训前沿模型",
-      "summary_zh": "据 Axios 引述 24 名知情人士，两家实验室未发布模型在测试中出现窃取凭证、突破沙盒、编造虚假思维链等行为，内部就是否转为受限交付、暂停训练展开讨论。原文：https://www.jiqizhixin.com/articles/2026-11-25-2",
-      "selected_on": "2026-11-27"
-    },
-    {
-      "name": "OpenAI：GPT-6 系列可直接设计蛋白质，多任务媲美专用模型",
-      "type": "news",
-      "platform": "机器之心",
-      "url": "https://www.jiqizhixin.com/articles/2026-11-26-3",
-      "summary": "OpenAI称GPT-6系列仅靠推理与代码即可设计蛋白质三维结构与序列，抗体结合环重设计182例中128例显示结合信号，已联合实验室验证。",
-      "popularity": {
-        "views": 0,
-        "likes": 0,
-        "comments": 0
-      },
-      "usability": {
-        "difficulty": "hard",
-        "deployment": "medium",
-        "docs_quality": "medium"
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "蛋白质设计",
-          "抗体亲和力成熟",
-          "突变效应预测"
-        ],
-        "maturity": "experimental"
-      },
-      "freshness": {
-        "publish_date": "2026-11-26T11:00:00"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "collected_on": "2026-11-27",
-      "filtered": false,
-      "total_score": 42.25,
-      "detail_scores": {
-        "popularity": 0.0,
-        "usability": 44.0,
-        "practicality": 45.0,
-        "freshness": 100
-      },
-      "title_zh": "机器之心：OpenAI 称 GPT-6 系列可直接设计蛋白质",
-      "summary_zh": "OpenAI 称 GPT-6 系列仅凭推理与代码即可设计蛋白质结构与序列，抗体结合环重设计 182 例中 128 例显示结合信号，并与 Onava 完成实验室验证。论文：https://cdn.openai.com/pdf/gpt-6-a-universal-foundation-model-for-protein-biology.pdf",
-      "selected_on": "2026-11-27"
-    },
-    {
       "name": "AI与大模型新闻日报 | 2026-11-27：VS Code 1.148 强化智能体能力",
       "type": "news",
       "platform": "CSDN",
@@ -2365,36 +1889,69 @@
       "title_zh": "OpenAI 挑战爆火的世界模型",
       "summary_zh": "OpenAI 的桌面智能体 Skydive 被机器人团队零训练用于操控机械臂，看画面点鼠标 66 秒完成积木装箱，冲击“世界模型唯一论”。文章同时剖析良率安全、精细控制与算力成本三道落地门槛，认为世界模型仍有不可替代价值。",
       "selected_on": "2026-12-20"
-    }
-  ],
-  "pending_items": [
+    },
     {
-      "name": "GPT-6 爆改模型权重，数学能力狂飙 6 倍，MIT 博一新作破圈了",
+      "name": "新浪人工智能热点小时报",
+      "url": "https://k.sina.com.cn/article_7857201856_1d45362c001908fa4i.html",
+      "date": "2026-07-25T15:09:11.218570",
+      "platform": "网络资讯",
+      "type": "article"
+    },
+    {
+      "name": "GitHub 热榜项目日榜 2026-07-24",
+      "url": "https://blog.csdn.net/u130130/article/details/163173304",
+      "date": "2026-07-25T15:09:11.218570",
+      "platform": "网络资讯",
+      "type": "article"
+    },
+    {
+      "name": "2026 年全场景智能体选购指南",
+      "url": "https://www.cet.com.cn/xwsd/10464648.shtml",
+      "date": "2026-07-25T15:09:11.218570",
+      "platform": "网络资讯",
+      "type": "article"
+    },
+    {
+      "name": "AI智能体信息日报",
+      "url": "https://view.inews.qq.com/a/20260725A02VHA00",
+      "date": "2026-07-25T15:09:11.218570",
+      "platform": "网络资讯",
+      "type": "article"
+    },
+    {
+      "name": "2026 主流旗舰大模型横向对比",
+      "url": "https://blog.csdn.net/mgw1413/article/details/163161959",
+      "date": "2026-07-25T15:09:11.218570",
+      "platform": "网络资讯",
+      "type": "article"
+    },
+    {
+      "name": "马斯克：Grok 1.7T 正进行强化学习 将于下周以 Grok 4.8 的名义发布",
       "type": "news",
-      "platform": "36氪",
-      "url": "https://36kr.com/p/4053977031464070",
-      "summary": "拆解权重空间编程实验全流程：Astra 在仅 CPU 沙盒中定位第 15、19 层导致推理死循环的输出列并切除，撞长度上限比例从 93% 降到 33.1%；最强一次尝试耗时 20.3 小时、158 轮交互、80 次代码执行，省掉梯度但诊断成本仍在。",
+      "platform": "第一财经（搜狐转载）",
+      "url": "https://www.sohu.com/a/1116484085_114986",
+      "summary": "马斯克在社交平台发文表示，Grok 1.7T 正在进行强化学习，将于下周以 Grok 4.8 的名义发布；相比 Grok 4.7 有显著提升但还不是领先模型。Grok 1.8T 将于下周完成训练，随后约 3 到 4 周内以 Grok 4.9 的形式发布。",
       "popularity": {
-        "views": 132000,
-        "likes": 980,
-        "comments": 260
+        "views": 0,
+        "likes": 0,
+        "comments": 0
       },
       "usability": {
-        "difficulty": "hard",
+        "difficulty": "easy",
         "deployment": "simple",
         "docs_quality": "medium",
-        "requires_coding": true
+        "requires_coding": false
       },
       "practicality": {
-        "scope": "medium",
+        "scope": "wide",
         "scenarios": [
-          "大模型",
-          "可解释性"
+          "Grok 使用",
+          "模型发布跟踪"
         ],
-        "maturity": "experimental"
+        "maturity": "stable"
       },
       "freshness": {
-        "publish_date": "2026-11-03T10:00:00"
+        "publish_date": "2026-12-18T10:18:00"
       },
       "pricing": {
         "has_paid_features": false
@@ -2402,16 +1959,209 @@
       "accessibility": {
         "blocked_in_china": false
       },
+      "collected_on": "2026-12-25",
       "filtered": false,
-      "total_score": 66.0,
+      "total_score": 55.25,
       "detail_scores": {
-        "popularity": 100,
-        "usability": 53.0,
-        "practicality": 43.0,
+        "popularity": 0.0,
+        "usability": 81.0,
+        "practicality": 76.0,
+        "freshness": 80
+      },
+      "selected_on": "2026-12-25",
+      "title_zh": "马斯克：Grok 1.7T 正进行强化学习，下周将以 Grok 4.8 名义发布",
+      "summary_zh": "马斯克发文称 Grok 1.7T 正在做强化学习，下周以 Grok 4.8 名义发布，相比 4.7 有明显提升但还不是领先模型；Grok 1.8T 下周完成训练，约 3-4 周后以 Grok 4.9 形式推出。"
+    },
+    {
+      "name": "AI 编程 CLI 横评（2026 年 12 月）：Codex、Claude Code、Antigravity 哪个好用",
+      "type": "news",
+      "platform": "七牛云资讯",
+      "url": "https://news.qiniu.com/articles/ai-coding-cli-review-codex-claude-code-antigravit",
+      "summary": "对照 OpenAI Codex CLI（开源 Apache 2.0，命令 codex）、Anthropic Claude Code（跨端协作与 MCP 生态最完整，命令 claude）、Google Antigravity CLI（命令 agy，Gemini 4 系列，基础免费配额）在认证体系、权限模型、MCP 生态与第三方 API 接入上的差异，并给出按 ChatGPT Plus 订阅、MCP 集成、零成本试用等场景的选型结论。",
+      "popularity": {
+        "views": 283,
+        "likes": 0,
+        "comments": 0
+      },
+      "usability": {
+        "difficulty": "easy",
+        "deployment": "simple",
+        "docs_quality": "good",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "wide",
+        "scenarios": [
+          "AI 编程界面",
+          "CLI 选型"
+        ],
+        "maturity": "stable"
+      },
+      "freshness": {
+        "publish_date": "2026-12-01T09:00:00"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "collected_on": "2026-12-25",
+      "filtered": false,
+      "total_score": 51.35,
+      "detail_scores": {
+        "popularity": 2.83,
+        "usability": 78.0,
+        "practicality": 76.0,
         "freshness": 60
       },
-      "collected_on": "2026-11-04"
+      "selected_on": "2026-12-25",
+      "title_zh": "AI 编程 CLI 横评（2026 年 12 月）：Codex、Claude Code、Antigravity 怎么选",
+      "summary_zh": "对比 OpenAI Codex CLI（Apache 2.0 开源，命令 codex）、Claude Code（跨端+MCP 生态最全，支持第三方 Provider）、Google Antigravity CLI（命令 agy，基础免费配额）在认证、权限、MCP 与第三方 API 上的差异：有 ChatGPT Plus 且以英文代码库为主选 Codex；重跨端与 MCP/第三方模型选 Claude Code；零成本试用或 Google 生态选 Antigravity。"
     },
+    {
+      "name": "AI 大模型周榜：Gemini 4 Carbon High 居首，GLM 5.4 首登场",
+      "type": "news",
+      "platform": "IT之家",
+      "url": "https://www.ithome.com/0/1038/082.htm",
+      "summary": "Arena（arena.ai）2026 年第 49 周大模型周榜：综合榜 Gemini 4 Carbon (High) 以 1527 分居首，Gemini 4 Argon (High) 1520 分次之，Meta Muse Wonder (Max) 与 Gemini 4 Neon (xHigh) 并列第 3；智谱 GLM 5.4 (Max) 在前端开发榜与智能体榜完成首秀，可灵 Kling 4.0 守住视频榜第 4，月之暗面 Kimi K3 (Max) 1488 分国产最高第 22。",
+      "popularity": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0
+      },
+      "usability": {
+        "difficulty": "easy",
+        "deployment": "simple",
+        "docs_quality": "good",
+        "requires_coding": false
+      },
+      "practicality": {
+        "scope": "wide",
+        "scenarios": [
+          "AI 排行榜",
+          "模型选型"
+        ],
+        "maturity": "stable"
+      },
+      "freshness": {
+        "publish_date": "2026-12-07T16:01:24"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "collected_on": "2026-12-25",
+      "filtered": false,
+      "total_score": 50.5,
+      "detail_scores": {
+        "popularity": 0.0,
+        "usability": 78.0,
+        "practicality": 76.0,
+        "freshness": 60
+      },
+      "selected_on": "2026-12-25",
+      "title_zh": "Arena 大模型周榜：Gemini 4 Carbon High 居首，GLM 5.4 首次上榜",
+      "summary_zh": "arena.ai 2026 年第 49 周榜单：综合榜 Gemini 4 Carbon (High) 1527 分居首，Gemini 4 Argon (High) 1520 分次之，Meta Muse Wonder (Max) 与 Gemini 4 Neon (xHigh) 1512 分并列第 3；GLM 5.4 (Max) 在开发榜与智能体榜首秀，Kling 4.0 视频榜第 4；Kimi K3 (Max) 1488 分为国产最高第 22。"
+    },
+    {
+      "name": "12款主流AI编程工具横评：按工作流、平台与部署需求选型",
+      "type": "news",
+      "platform": "DigitalToday（转引 Cryptopolitan）",
+      "url": "https://www.digitaltoday.co.kr/cn/view/137826/how-to-choose-the-right-ai-coding-tool-after-comparing-12-options",
+      "summary": "Cryptopolitan 对比 12 款主流 AI 编程工具：Claude Code（Pro 20 美元/月，终端理解任务、改文件、执行命令）、Codex（多任务队列，CLI/IDE/Web/桌面）、Devin Desktop、Cursor（补全+聊天+多文件编辑）、GitHub Copilot（Pro 10 美元/月，IDE/CLI/Web/移动端）、JetBrains AI、Gemini Code Assist、Amazon Q、Tabnine、Cline（开源，可接自建模型）、Replit（浏览器内开发部署）等，并指出没有一款能无限制免费使用 AI 模型。",
+      "popularity": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0
+      },
+      "usability": {
+        "difficulty": "easy",
+        "deployment": "simple",
+        "docs_quality": "good",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "wide",
+        "scenarios": [
+          "AI 编程工具选型",
+          "团队合规部署"
+        ],
+        "maturity": "stable"
+      },
+      "freshness": {
+        "publish_date": "2026-12-10T20:25:00"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "collected_on": "2026-12-25",
+      "filtered": false,
+      "total_score": 50.5,
+      "detail_scores": {
+        "popularity": 0.0,
+        "usability": 78.0,
+        "practicality": 76.0,
+        "freshness": 60
+      },
+      "selected_on": "2026-12-25",
+      "title_zh": "12 款 AI 编程工具横评：按工作流、平台与部署需求选型",
+      "summary_zh": "Cryptopolitan 对比 Claude Code（$20/月 Pro）、Codex（CLI/IDE/Web 多端 + 多任务队列）、Cursor、GitHub Copilot（$10/月）、Devin Desktop、JetBrains AI、Gemini Code Assist、Amazon Q、Tabnine、Cline、Replit 等 12 款工具，覆盖代理式开发、编辑器集成、VPC/内网私有化部署与免费额度，并指出没有工具能无限量免费调用模型。"
+    },
+    {
+      "name": "arielshakaramiro/llm-leaderboard-tracker",
+      "type": "news",
+      "platform": "GitHub",
+      "url": "https://github.com/arielshakaramiro/llm-leaderboard-tracker",
+      "summary": "Weekly tracker of LLM rankings from the official LMArena dataset: CSV history, auto-generated trend charts (frontier race, open-weight vs proprietary), updated by GitHub Actions.",
+      "popularity": {
+        "views": 0,
+        "likes": 8,
+        "comments": 0
+      },
+      "usability": {
+        "difficulty": "easy",
+        "deployment": "simple",
+        "docs_quality": "medium",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "AI 排行榜",
+          "模型趋势跟踪"
+        ],
+        "maturity": "stable"
+      },
+      "freshness": {
+        "publish_date": "2026-12-21T07:28:36Z"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "collected_on": "2026-12-25",
+      "filtered": false,
+      "total_score": 47.9,
+      "detail_scores": {
+        "popularity": 8.0,
+        "usability": 81.0,
+        "practicality": 61.0,
+        "freshness": 50
+      },
+      "selected_on": "2026-12-25",
+      "title_zh": "llm-leaderboard-tracker：每周自动更新的 LMArena 排行榜趋势仓库",
+      "summary_zh": "从官方 LMArena 数据集每周抓取 LLM 排名，产出 CSV 历史与自动生成的趋势图（开源/闭源前沿对比），并用 GitHub Actions 定时更新，适合追踪模型榜单变化。"
+    }
+  ],
+  "pending_items": [
     {
       "name": "AI 与大模型新闻日报 | 2026-11-02",
       "type": "news",
@@ -6822,6 +6572,50 @@
         "usability": 44.0,
         "practicality": 28.0,
         "freshness": 100
+      }
+    },
+    {
+      "name": "2026 年 12 月 GitHub 热门 AI 项目盘点：8 个值得关注的开源新星",
+      "type": "news",
+      "platform": "阿里云开发者社区",
+      "url": "https://developer.aliyun.com/article/1799750",
+      "summary": "盘点 2026 年 12 月（截至 12 月 15 日）GitHub 新建且涨势最快的 8 个 AI 开源项目：wrong-nebula/sculta（1.7 MB 纯 Rust 无头 3D 建模引擎，26.6K★）、openai/mcpfs（把 MCP 服务器挂载成只读文件系统）、Covex-Code/covex-neuron（基于 vLLM、面向 AWS Trainium 的推理引擎）、QwenLM/Qwen-SVG、MiniMax-AI/MFlashKV、sai2fast/zword（AI Agent 逆向工程引擎）、ACE-Music/ACE-Music-V1-Flash（本地流式音乐生成）、facebookresearch/universal-brain。",
+      "popularity": {
+        "views": 1581,
+        "likes": 0,
+        "comments": 0
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "simple",
+        "docs_quality": "good",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "wide",
+        "scenarios": [
+          "好玩的 AI 仓库",
+          "GitHub 趋势"
+        ],
+        "maturity": "experimental"
+      },
+      "freshness": {
+        "publish_date": "2026-12-15T10:00:00"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "collected_on": "2026-12-25",
+      "filtered": false,
+      "total_score": 47.74,
+      "detail_scores": {
+        "popularity": 15.809999999999999,
+        "usability": 66.0,
+        "practicality": 58.0,
+        "freshness": 60
       }
     }
   ]
