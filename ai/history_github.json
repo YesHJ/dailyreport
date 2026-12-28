@@ -1,395 +1,6 @@
 {
   "selected_items": [
     {
-      "name": "flohoeller/affectui",
-      "type": "tool",
-      "platform": "GitHub",
-      "url": "https://github.com/flohoeller/affectui",
-      "summary": "UI for AI 智能体s. React components for what 智能体s do – 智能体 trees, tool calls, traces, handoffs and approvals – and for the rest of your app. One file each, install with shadcn or via MCP. Free and 开源....",
-      "popularity": {
-        "views": 947,
-        "likes": 947,
-        "comments": 63
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "simple",
-        "docs_quality": "medium",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "AI Agent"
-        ],
-        "maturity": "stable"
-      },
-      "freshness": {
-        "publish_date": "2026-10-03T19:58:10"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "metadata": {
-        "stars": 947,
-        "forks": 63,
-        "open_issues": 0,
-        "language": "TypeScript",
-        "license": "mit",
-        "topics": [
-          "agent-ui",
-          "ai",
-          "ai-agents",
-          "ai-ui",
-          "animation",
-          "components",
-          "dark-mode",
-          "illustrations",
-          "llm",
-          "mcp",
-          "motion",
-          "nextjs",
-          "react",
-          "react-components",
-          "shadcn",
-          "shadcn-registry",
-          "shadcn-ui",
-          "typescript",
-          "ui-components",
-          "ui-library"
-        ],
-        "created_at": "2026-10-03T19:58:10Z",
-        "pushed_at": "2026-11-23T15:13:26Z"
-      },
-      "collected_on": "2026-11-02",
-      "filtered": false,
-      "total_score": 66.0,
-      "detail_scores": {
-        "popularity": 100,
-        "usability": 69.0,
-        "practicality": 59.0,
-        "freshness": 20
-      },
-      "title_zh": "affectui：面向 AI 智能体的 React UI 组件库（智能体树 / 工具调用 / 轨迹 / 审批）",
-      "summary_zh": "把智能体运行过程可视化拆成单文件 React 组件，覆盖智能体树、工具调用、执行轨迹、任务交接与人工审批，可通过 shadcn registry 或 MCP 直接安装，TypeScript + MIT 开源（947 star / 63 fork，最近推送 2026-11-23），适合快速搭建 Agent 应用前端。https://github.com/flohoeller/affectui",
-      "selected_on": "2026-11-24"
-    },
-    {
-      "name": "agentes-chat/agentes-chat",
-      "type": "tool",
-      "platform": "GitHub",
-      "url": "https://github.com/agentes-chat/agentes-chat",
-      "summary": "Open-source, 自托管 Slack alternative where your team and AI 智能体s work together in channels and DMs. 智能体s run on Claude, ChatGPT/Codex, Gemini or Grok, with MCP tools, their own computer and browser, ...",
-      "popularity": {
-        "views": 2020,
-        "likes": 2020,
-        "comments": 401
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "medium",
-        "docs_quality": "excellent",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "wide",
-        "scenarios": [
-          "AI Agent",
-          "团队协作",
-          "自托管部署"
-        ],
-        "maturity": "stable"
-      },
-      "freshness": {
-        "publish_date": "2026-11-09T00:50:28"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "metadata": {
-        "stars": 2020,
-        "forks": 401,
-        "open_issues": 492,
-        "language": "TypeScript",
-        "license": "agpl-3.0",
-        "topics": [
-          "agentic-ai",
-          "ai-agents",
-          "browser-automation",
-          "chat",
-          "claude",
-          "claude-code",
-          "codex",
-          "collaboration",
-          "computer-use",
-          "docker-compose",
-          "gemini",
-          "grok",
-          "human-in-the-loop",
-          "llm",
-          "mcp",
-          "multi-agent",
-          "openai",
-          "self-hosted",
-          "slack-alternative",
-          "team-chat"
-        ],
-        "created_at": "2026-11-09T00:50:28Z",
-        "pushed_at": "2026-11-24T23:09:36Z"
-      },
-      "collected_on": "2026-11-24",
-      "filtered": false,
-      "total_score": 78.75,
-      "detail_scores": {
-        "popularity": 100,
-        "usability": 69.0,
-        "practicality": 78.0,
-        "freshness": 60
-      },
-      "title_zh": "agentes-chat：开源自托管的 Slack 替代方案，让团队与 AI 智能体同频道协作",
-      "summary_zh": "开源团队聊天产品 https://github.com/agentes-chat/agentes-chat（TypeScript / AGPL-3.0），团队成员与 AI 智能体可在频道和私聊中共同工作；智能体可接 Claude、ChatGPT/Codex、Gemini、Grok，支持 MCP 工具、独立计算机与浏览器、定时任务、记忆与人工审批，提供 Web/桌面/移动端，Docker Compose + Postgres 自托管，当前 2020 stars。",
-      "selected_on": "2026-11-25"
-    },
-    {
-      "name": "wideeyededi/uncensored-nsfw-ai-video-api",
-      "type": "tool",
-      "platform": "GitHub",
-      "url": "https://github.com/wideeyededi/uncensored-nsfw-ai-video-api",
-      "summary": "Uncensored NSFW AI video 生成 API & generator for adults — Seedance Spicy & Wan NSFW, AI character & companion video, 18+ text-to-video / image-to-video, async tasks, webhooks, credits billing. 成人向 A...",
-      "popularity": {
-        "views": 453,
-        "likes": 453,
-        "comments": 66
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "simple",
-        "docs_quality": "medium",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "图像生成",
-          "视频生成"
-        ],
-        "maturity": "medium"
-      },
-      "freshness": {
-        "publish_date": "2026-11-02T02:15:29"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "metadata": {
-        "stars": 453,
-        "forks": 66,
-        "open_issues": 0,
-        "language": "",
-        "license": "mit",
-        "topics": [
-          "123vips",
-          "adult-ai-video",
-          "ai-api",
-          "ai-companion",
-          "ai-video-api",
-          "ai-video-generator",
-          "nsfw",
-          "nsfw-ai",
-          "nsfw-api",
-          "nsfw-character-api",
-          "nsfw-video-api",
-          "seedance",
-          "seedance-api",
-          "seedance-spicy",
-          "text-to-video",
-          "uncensored",
-          "uncensored-ai",
-          "unrestricted-video-api",
-          "wan",
-          "wan-nsfw"
-        ],
-        "created_at": "2026-11-02T02:15:29Z",
-        "pushed_at": "2026-11-21T09:26:02Z"
-      },
-      "collected_on": "2026-11-02",
-      "filtered": false,
-      "total_score": 72.25,
-      "detail_scores": {
-        "popularity": 100,
-        "usability": 69.0,
-        "practicality": 52.0,
-        "freshness": 60
-      },
-      "title_zh": "无限制成人向 AI 视频生成 API（uncensored-nsfw-ai-video-api）",
-      "summary_zh": "封装 Seedance、Wan 等模型的成人向文生图/图生视频接口，提供异步任务、Webhook 回调与 credits 计费。仓库属 API 套壳类项目且含 18+ 内容，仅适合作为多模态生成服务化形态的观察样本，商用需严格评估合规风险。",
-      "selected_on": "2026-11-26"
-    },
-    {
-      "name": "brave-plum-co/leonardo-ai-desktop",
-      "type": "tool",
-      "platform": "GitHub",
-      "url": "https://github.com/brave-plum-co/leonardo-ai-desktop",
-      "summary": "Leonardo AI 2026 desktop setup with 文生图 生成 using fine-tuned 模型s, canvas editor with inpainting and outpainting, plus 实时 生成 and image-to-motion for Windows 11 (语言: C++) [标签: ai-art-platform, ai-crea...",
-      "popularity": {
-        "views": 303,
-        "likes": 303,
-        "comments": 0
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "simple",
-        "docs_quality": "excellent",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "图像生成",
-          "自动化"
-        ],
-        "maturity": "medium"
-      },
-      "freshness": {
-        "publish_date": "2026-11-14T00:23:46"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "metadata": {
-        "stars": 303,
-        "forks": 0,
-        "open_issues": 0,
-        "language": "C++",
-        "license": "mit",
-        "topics": [
-          "ai-art-platform",
-          "ai-creative-suite",
-          "ai-generation-tools",
-          "ai-image-generator",
-          "ai-image-tools",
-          "generative-ai-art",
-          "leonardo-ai-api",
-          "leonardo-ai-api-wrapper",
-          "leonardo-ai-automation",
-          "leonardo-ai-extension",
-          "leonardo-ai-generator",
-          "leonardo-ai-integration",
-          "leonardo-ai-models",
-          "leonardo-ai-prompt-tools",
-          "leonardo-ai-scripts",
-          "leonardo-ai-style-tools",
-          "leonardo-ai-tools",
-          "leonardo-ai-utilities",
-          "leonardo-ai-workflow"
-        ],
-        "created_at": "2026-11-14T00:23:46Z",
-        "pushed_at": "2026-11-16T09:19:56Z"
-      },
-      "collected_on": "2026-11-14",
-      "filtered": false,
-      "total_score": 74.5,
-      "detail_scores": {
-        "popularity": 100,
-        "usability": 78.0,
-        "practicality": 52.0,
-        "freshness": 60
-      },
-      "title_zh": "brave-plum-co/leonardo-ai-desktop：Leonardo AI 桌面端文生图工作台",
-      "summary_zh": "开源 C++ Windows 11 桌面项目，集成 Leonardo AI 文生图、微调模型、画布修补（inpainting/outpainting）、实时生成与图生视频。仓库：https://github.com/brave-plum-co/leonardo-ai-desktop",
-      "selected_on": "2026-11-27"
-    },
-    {
-      "name": "liuharold98/chatgpt-desktop",
-      "type": "tool",
-      "platform": "GitHub",
-      "url": "https://github.com/liuharold98/chatgpt-desktop",
-      "summary": "Chatgpt Desktop for Windows 10/11. Chats with the AI 助手, drafts and edits text, answers questions and generates images, with a persistent sidebar for organizing conversations and quick access to pa...",
-      "popularity": {
-        "views": 288,
-        "likes": 288,
-        "comments": 0
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "simple",
-        "docs_quality": "excellent",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "图像生成",
-          "代码生成"
-        ],
-        "maturity": "medium"
-      },
-      "freshness": {
-        "publish_date": "2026-11-24T10:48:55"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "metadata": {
-        "stars": 288,
-        "forks": 0,
-        "open_issues": 0,
-        "language": "",
-        "license": "other",
-        "topics": [
-          "chatgpt",
-          "chatgpt-alternative",
-          "chatgpt-api",
-          "chatgpt-app",
-          "chatgpt-bot",
-          "chatgpt-codex-desktop",
-          "chatgpt-desktop",
-          "chatgpt-desktop-2026",
-          "chatgpt-desktop-app",
-          "chatgpt-desktop-app-download-windows-openai",
-          "chatgpt-desktop-application",
-          "chatgpt-desktop-dots",
-          "chatgpt-desktop-download",
-          "chatgpt-plus",
-          "chatgpt-relay",
-          "chatgpt3",
-          "chatgpt4",
-          "chatgpt4-desktop",
-          "chatgptdesktop",
-          "desktop"
-        ],
-        "created_at": "2026-11-24T10:48:55Z",
-        "pushed_at": "2026-11-25T11:55:34Z"
-      },
-      "filtered": false,
-      "total_score": 78.5,
-      "detail_scores": {
-        "popularity": 100,
-        "usability": 78.0,
-        "practicality": 52.0,
-        "freshness": 80
-      },
-      "selected_on": "2026-11-28",
-      "collected_on": "2026-11-28",
-      "title_zh": "chatgpt-desktop：Windows 10/11 的 ChatGPT 桌面客户端",
-      "summary_zh": "把 ChatGPT 做成 Windows 桌面端：对话、起草与改稿、问答和图像生成都能用，带常驻侧边栏整理历史会话；仓库 2026-11-24 创建、4 天拿到 288 star，许可为 other（非常见开源协议）。https://github.com/liuharold98/chatgpt-desktop"
-    },
-    {
       "name": "workingprototype/Fuobe",
       "type": "tool",
       "platform": "GitHub",
@@ -3566,6 +3177,359 @@
       "selected_on": "2026-12-28",
       "title_zh": "借 AI 合作传闻推广虚拟卡的营销仓库：内容需谨慎甄别",
       "summary_zh": "该仓库以「OpenAI 与 SpaceX 合作、Grok Build 继续调用 Astra」等名义起头，实际主体是引导读者注册并充值 CoreGold 虚拟卡（含邀请码、USDT TRC20 入金、开卡绑卡流程）的商业推广文案，并非 AI 工具或有价值的代码项目。文中关于厂商合作、产品更名及模型权限的说法未见可靠一手来源佐证，属于借热点关键词引流的疑似虚假或夸大宣传，仓库也未包含可复用的软件实现。收录此条仅作风险提示：阅读类似「AI 资讯 + 境外支付卡」组合的仓库时，不要把营销话术当作行业事实，更不要点击其中的邀请链接或按指引转账、提交身份与支付信息。"
+    },
+    {
+      "name": "DominikScholz/walzer",
+      "type": "tool",
+      "platform": "GitHub",
+      "url": "https://github.com/DominikScholz/walzer",
+      "summary": "The three.js of audio: write songs in a few lines of JavaScript in a live editor, then play them in any app with a small Rust/WASM engine. AI-first and MIT-licensed. (语言: TypeScript) [标签: ai, audio...",
+      "collected_on": "2026-12-28",
+      "popularity": {
+        "views": 1041,
+        "likes": 1041,
+        "comments": 92
+      },
+      "usability": {
+        "difficulty": "hard",
+        "deployment": "medium",
+        "docs_quality": "excellent",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "音频处理"
+        ],
+        "maturity": "stable"
+      },
+      "freshness": {
+        "publish_date": "2026-12-07T22:52:50"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "metadata": {
+        "stars": 1041,
+        "forks": 92,
+        "open_issues": 11,
+        "language": "TypeScript",
+        "license": "mit",
+        "topics": [
+          "ai",
+          "audio",
+          "game-audio",
+          "live-coding",
+          "music",
+          "rust",
+          "typescript",
+          "wasm",
+          "web-audio"
+        ],
+        "created_at": "2026-12-07T22:52:50Z",
+        "pushed_at": "2026-12-11T09:33:58Z",
+        "category": "fun",
+        "category_label": "好玩的 AI 仓库"
+      },
+      "filtered": false,
+      "total_score": 70.0,
+      "detail_scores": {
+        "popularity": 100,
+        "usability": 53.0,
+        "practicality": 59.0,
+        "freshness": 60
+      },
+      "selected_on": "2026-12-29",
+      "title_zh": "Walzer：JavaScript 实时编曲与 WASM 音频播放引擎",
+      "summary_zh": "提供实时编辑器，可用少量 JavaScript 代码编写歌曲，面向实时编码与音乐创作场景。配套小型 Rust/WASM 引擎，可将作品在任意应用中播放，适用于游戏音频等集成需求，项目以 AI 优先为定位并采用 MIT 许可。"
+    },
+    {
+      "name": "Claude-Guardian/Claude-Guardian",
+      "type": "tool",
+      "platform": "GitHub",
+      "url": "https://github.com/Claude-Guardian/Claude-Guardian",
+      "summary": "Claude Guardian is an all-in-one Claude account safety and risk prevention skill.Claude防封实战 It intelligently assesses your device, account history, network environment, and payment options, then pr...",
+      "collected_on": "2026-12-28",
+      "popularity": {
+        "views": 2595,
+        "likes": 2595,
+        "comments": 288
+      },
+      "usability": {
+        "difficulty": "easy",
+        "deployment": "medium",
+        "docs_quality": "excellent",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "AI Agent",
+          "代码生成"
+        ],
+        "maturity": "stable"
+      },
+      "freshness": {
+        "publish_date": "2026-10-15T06:09:53"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "metadata": {
+        "stars": 2595,
+        "forks": 288,
+        "open_issues": 8,
+        "language": "Python",
+        "license": "gpl-3.0",
+        "topics": [
+          "agent-skills",
+          "ai-tools",
+          "claude-code",
+          "claude-skills",
+          "codex-skill"
+        ],
+        "created_at": "2026-10-15T06:09:53Z",
+        "pushed_at": "2026-12-16T13:24:41Z",
+        "category": "general",
+        "category_label": "AI 通用"
+      },
+      "filtered": false,
+      "total_score": 69.5,
+      "detail_scores": {
+        "popularity": 100,
+        "usability": 81.0,
+        "practicality": 61.0,
+        "freshness": 20
+      },
+      "selected_on": "2026-12-29",
+      "title_zh": "Claude Guardian：Claude 账号安全与风险防范技能",
+      "summary_zh": "面向 Claude Code 等场景的一体化账号安全与风险预防技能包。综合评估设备、账号历史、网络环境和支付方式，用于 Claude 账号防封相关的自检与防护。"
+    },
+    {
+      "name": "brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning",
+      "type": "tool",
+      "platform": "GitHub",
+      "url": "https://github.com/brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning",
+      "summary": "Biosignal-guided 强化学习 for LLM 智能体s: offline organoid neural recordings as policy inputs in a Godot survival game, with paired 评估. (语言: Python) [标签: biorxiv, biosignals, electrophysiology, godot, la...",
+      "collected_on": "2026-12-25",
+      "popularity": {
+        "views": 1839,
+        "likes": 1839,
+        "comments": 187
+      },
+      "usability": {
+        "difficulty": "easy",
+        "deployment": "medium",
+        "docs_quality": "excellent",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "AI Agent"
+        ],
+        "maturity": "stable"
+      },
+      "freshness": {
+        "publish_date": "2026-11-24T02:39:01"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "metadata": {
+        "stars": 1839,
+        "forks": 187,
+        "open_issues": 0,
+        "language": "Python",
+        "license": "mit",
+        "topics": [
+          "biorxiv",
+          "biosignals",
+          "electrophysiology",
+          "godot",
+          "language-models",
+          "llm",
+          "llm-agents",
+          "microelectrode-arrays",
+          "neural-signals",
+          "organoid",
+          "preprint",
+          "reinforcement-learning",
+          "reproducible-research",
+          "survival-game"
+        ],
+        "created_at": "2026-11-24T02:39:01Z",
+        "pushed_at": "2026-12-24T15:35:35Z",
+        "category": "leaderboard",
+        "category_label": "AI 排行榜与评测"
+      },
+      "filtered": false,
+      "total_score": 69.0,
+      "detail_scores": {
+        "popularity": 100,
+        "usability": 81.0,
+        "practicality": 59.0,
+        "freshness": 20
+      },
+      "selected_on": "2026-12-29",
+      "title_zh": "BioSignal-Guided LLM RL：生物信号引导的大模型智能体强化学习",
+      "summary_zh": "将离线类器官神经记录作为策略输入，在 Godot 生存游戏中开展 LLM 智能体的强化学习实验，并提供配对评估。适用于生物信号、微电极阵列电生理与语言模型智能体交叉的学术研究。"
+    },
+    {
+      "name": "islandmed/SculptForge",
+      "type": "tool",
+      "platform": "GitHub",
+      "url": "https://github.com/islandmed/SculptForge",
+      "summary": "Free, open-source 3D sculpting for Windows, macOS and Linux: dense meshes, remeshing, painting, built-in AI (image/text to 3D), Send to Unreal, game-ready LODs, Gaussian splats and OpenUSD. Mobile ...",
+      "collected_on": "2026-12-28",
+      "popularity": {
+        "views": 944,
+        "likes": 944,
+        "comments": 128
+      },
+      "usability": {
+        "difficulty": "easy",
+        "deployment": "medium",
+        "docs_quality": "excellent",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "图像生成"
+        ],
+        "maturity": "stable"
+      },
+      "freshness": {
+        "publish_date": "2026-10-21T03:18:08"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "metadata": {
+        "stars": 944,
+        "forks": 128,
+        "open_issues": 25,
+        "language": "C++",
+        "license": "gpl-3.0",
+        "topics": [
+          "3d",
+          "3d-sculpting",
+          "blender",
+          "blender-addon",
+          "cpp",
+          "dear-imgui",
+          "digital-sculpting",
+          "fbx",
+          "game-development",
+          "gaussian-splatting",
+          "gltf",
+          "image-to-3d",
+          "mcp",
+          "opengl",
+          "openusd",
+          "sculpting",
+          "text-to-3d",
+          "unreal-engine"
+        ],
+        "created_at": "2026-10-21T03:18:08Z",
+        "pushed_at": "2026-12-28T23:01:00Z",
+        "category": "fun",
+        "category_label": "好玩的 AI 仓库"
+      },
+      "filtered": false,
+      "total_score": 69.0,
+      "detail_scores": {
+        "popularity": 100,
+        "usability": 81.0,
+        "practicality": 59.0,
+        "freshness": 20
+      },
+      "selected_on": "2026-12-29",
+      "title_zh": "SculptForge：跨平台开源 3D 数字雕刻工具",
+      "summary_zh": "支持密集网格、重网格化、绘制及内置图像/文本生成 3D 的 AI 功能，可在 Windows、macOS 与 Linux 上使用。提供 Send to Unreal、游戏可用 LOD、高斯泼溅与 OpenUSD 等能力，面向数字雕刻与游戏资产制作流程。"
+    },
+    {
+      "name": "MassLab-SII/WorldAAKit",
+      "type": "tool",
+      "platform": "GitHub",
+      "url": "https://github.com/MassLab-SII/WorldAAKit",
+      "summary": "WorldAA's unified 评估 工具包 for world 模型s, spanning visual understanding, video 生成, interactive world response, and robotic control. (语言: Python) [标签: ai, benchmark, embodied-ai, evaluation, evaluatio...",
+      "collected_on": "2026-12-25",
+      "popularity": {
+        "views": 922,
+        "likes": 922,
+        "comments": 20
+      },
+      "usability": {
+        "difficulty": "hard",
+        "deployment": "medium",
+        "docs_quality": "medium",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "图像理解",
+          "视频生成",
+          "机器人"
+        ],
+        "maturity": "stable"
+      },
+      "freshness": {
+        "publish_date": "2026-12-08T05:36:00"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "metadata": {
+        "stars": 922,
+        "forks": 20,
+        "open_issues": 1,
+        "language": "Python",
+        "license": "apache-2.0",
+        "topics": [
+          "ai",
+          "benchmark",
+          "embodied-ai",
+          "evaluation",
+          "evaluation-framework",
+          "robotics",
+          "video-generation",
+          "vision-language-model",
+          "world-model"
+        ],
+        "created_at": "2026-12-08T05:36:00Z",
+        "pushed_at": "2026-12-28T13:36:22Z",
+        "category": "leaderboard",
+        "category_label": "AI 排行榜与评测"
+      },
+      "filtered": false,
+      "total_score": 68.75,
+      "detail_scores": {
+        "popularity": 100,
+        "usability": 44.0,
+        "practicality": 63.0,
+        "freshness": 60
+      },
+      "selected_on": "2026-12-29",
+      "title_zh": "WorldAAKit：世界模型统一评估工具包",
+      "summary_zh": "基于 Python 的统一评估工具包，覆盖视觉理解、视频生成、交互式世界响应与机器人控制等维度。面向世界模型与具身智能的基准评测，可用于相关模型的能力评估场景。"
     }
   ],
   "pending_items": [
@@ -3928,79 +3892,6 @@
       }
     },
     {
-      "name": "iamajmeena/neonclipping",
-      "type": "tool",
-      "platform": "GitHub",
-      "url": "https://github.com/iamajmeena/neonclipping",
-      "summary": "Paste a link, get captioned 9:16 clips in ~2 min. Free, local, open-source clipping engine (audio-first, YouTube captions, local LLM). (语言: Python) [标签: ai-video-clipper, clipping, faster-whisper, ...",
-      "collected_on": "2026-12-25",
-      "popularity": {
-        "views": 3787,
-        "likes": 3787,
-        "comments": 279
-      },
-      "usability": {
-        "difficulty": "hard",
-        "deployment": "simple",
-        "docs_quality": "excellent",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "视频生成",
-          "音频处理"
-        ],
-        "maturity": "stable"
-      },
-      "freshness": {
-        "publish_date": "2026-11-19T10:00:43"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "metadata": {
-        "stars": 3787,
-        "forks": 279,
-        "open_issues": 100,
-        "language": "Python",
-        "license": "agpl-3.0",
-        "topics": [
-          "ai-video-clipper",
-          "clipping",
-          "faster-whisper",
-          "ffmpeg",
-          "gameplay-clipper",
-          "local-llm",
-          "ollama",
-          "open-source-video-editor",
-          "opusclip-alternative",
-          "shorts",
-          "twitch-clips",
-          "vertical-video",
-          "video",
-          "whisper",
-          "youtube-shorts-generator",
-          "yt-dlp"
-        ],
-        "created_at": "2026-11-19T10:00:43Z",
-        "pushed_at": "2026-12-06T05:57:51Z",
-        "category": "model",
-        "category_label": "模型 · 推理 · 训练"
-      },
-      "filtered": false,
-      "total_score": 64.75,
-      "detail_scores": {
-        "popularity": 100,
-        "usability": 62.0,
-        "practicality": 61.0,
-        "freshness": 20
-      }
-    },
-    {
       "name": "HeyChengC/wallstreet-explainer",
       "type": "tool",
       "platform": "GitHub",
@@ -4209,61 +4100,6 @@
       }
     },
     {
-      "name": "unkwsr/open-aim",
-      "type": "tool",
-      "platform": "GitHub",
-      "url": "https://github.com/unkwsr/open-aim",
-      "summary": "VALORANT aim trainer with real maps, real gun recoil and movement accuracy. Practice the actual game. (语言: JavaScript)",
-      "collected_on": "2026-12-25",
-      "popularity": {
-        "views": 684,
-        "likes": 684,
-        "comments": 155
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "medium",
-        "docs_quality": "medium",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "通用AI应用"
-        ],
-        "maturity": "stable"
-      },
-      "freshness": {
-        "publish_date": "2026-10-23T19:34:09"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "metadata": {
-        "stars": 684,
-        "forks": 155,
-        "open_issues": 57,
-        "language": "JavaScript",
-        "license": "other",
-        "topics": [],
-        "created_at": "2026-10-23T19:34:09Z",
-        "pushed_at": "2026-12-24T22:53:12Z",
-        "category": "fun",
-        "category_label": "好玩的 AI 仓库"
-      },
-      "filtered": false,
-      "total_score": 63.75,
-      "detail_scores": {
-        "popularity": 100,
-        "usability": 60.0,
-        "practicality": 59.0,
-        "freshness": 20
-      }
-    },
-    {
       "name": "xyc999-ai/go-bot",
       "type": "tool",
       "platform": "GitHub",
@@ -4448,421 +4284,6 @@
       }
     },
     {
-      "name": "DominikScholz/walzer",
-      "type": "tool",
-      "platform": "GitHub",
-      "url": "https://github.com/DominikScholz/walzer",
-      "summary": "The three.js of audio: write songs in a few lines of JavaScript in a live editor, then play them in any app with a small Rust/WASM engine. AI-first and MIT-licensed. (语言: TypeScript) [标签: ai, audio...",
-      "collected_on": "2026-12-28",
-      "popularity": {
-        "views": 1039,
-        "likes": 1039,
-        "comments": 91
-      },
-      "usability": {
-        "difficulty": "hard",
-        "deployment": "medium",
-        "docs_quality": "excellent",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "音频处理"
-        ],
-        "maturity": "stable"
-      },
-      "freshness": {
-        "publish_date": "2026-12-07T22:52:50"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "metadata": {
-        "stars": 1039,
-        "forks": 91,
-        "open_issues": 11,
-        "language": "TypeScript",
-        "license": "mit",
-        "topics": [
-          "ai",
-          "audio",
-          "game-audio",
-          "live-coding",
-          "music",
-          "rust",
-          "typescript",
-          "wasm",
-          "web-audio"
-        ],
-        "created_at": "2026-12-07T22:52:50Z",
-        "pushed_at": "2026-12-11T09:33:58Z",
-        "category": "fun",
-        "category_label": "好玩的 AI 仓库"
-      },
-      "filtered": false,
-      "total_score": 70.0,
-      "detail_scores": {
-        "popularity": 100,
-        "usability": 53.0,
-        "practicality": 59.0,
-        "freshness": 60
-      }
-    },
-    {
-      "name": "Claude-Guardian/Claude-Guardian",
-      "type": "tool",
-      "platform": "GitHub",
-      "url": "https://github.com/Claude-Guardian/Claude-Guardian",
-      "summary": "Claude Guardian is an all-in-one Claude account safety and risk prevention skill.Claude防封实战 It intelligently assesses your device, account history, network environment, and payment options, then pr...",
-      "collected_on": "2026-12-28",
-      "popularity": {
-        "views": 2591,
-        "likes": 2591,
-        "comments": 286
-      },
-      "usability": {
-        "difficulty": "easy",
-        "deployment": "medium",
-        "docs_quality": "excellent",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "AI Agent",
-          "代码生成"
-        ],
-        "maturity": "stable"
-      },
-      "freshness": {
-        "publish_date": "2026-10-15T06:09:53"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "metadata": {
-        "stars": 2591,
-        "forks": 286,
-        "open_issues": 8,
-        "language": "Python",
-        "license": "gpl-3.0",
-        "topics": [
-          "agent-skills",
-          "ai-tools",
-          "claude-code",
-          "claude-skills",
-          "codex-skill"
-        ],
-        "created_at": "2026-10-15T06:09:53Z",
-        "pushed_at": "2026-12-16T13:24:41Z",
-        "category": "general",
-        "category_label": "AI 通用"
-      },
-      "filtered": false,
-      "total_score": 69.5,
-      "detail_scores": {
-        "popularity": 100,
-        "usability": 81.0,
-        "practicality": 61.0,
-        "freshness": 20
-      }
-    },
-    {
-      "name": "brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning",
-      "type": "tool",
-      "platform": "GitHub",
-      "url": "https://github.com/brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning",
-      "summary": "Biosignal-guided 强化学习 for LLM 智能体s: offline organoid neural recordings as policy inputs in a Godot survival game, with paired 评估. (语言: Python) [标签: biorxiv, biosignals, electrophysiology, godot, la...",
-      "collected_on": "2026-12-25",
-      "popularity": {
-        "views": 1838,
-        "likes": 1838,
-        "comments": 187
-      },
-      "usability": {
-        "difficulty": "easy",
-        "deployment": "medium",
-        "docs_quality": "excellent",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "AI Agent"
-        ],
-        "maturity": "stable"
-      },
-      "freshness": {
-        "publish_date": "2026-11-24T02:39:01"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "metadata": {
-        "stars": 1838,
-        "forks": 187,
-        "open_issues": 0,
-        "language": "Python",
-        "license": "mit",
-        "topics": [
-          "biorxiv",
-          "biosignals",
-          "electrophysiology",
-          "godot",
-          "language-models",
-          "llm",
-          "llm-agents",
-          "microelectrode-arrays",
-          "neural-signals",
-          "organoid",
-          "preprint",
-          "reinforcement-learning",
-          "reproducible-research",
-          "survival-game"
-        ],
-        "created_at": "2026-11-24T02:39:01Z",
-        "pushed_at": "2026-12-24T15:35:35Z",
-        "category": "leaderboard",
-        "category_label": "AI 排行榜与评测"
-      },
-      "filtered": false,
-      "total_score": 69.0,
-      "detail_scores": {
-        "popularity": 100,
-        "usability": 81.0,
-        "practicality": 59.0,
-        "freshness": 20
-      }
-    },
-    {
-      "name": "islandmed/SculptForge",
-      "type": "tool",
-      "platform": "GitHub",
-      "url": "https://github.com/islandmed/SculptForge",
-      "summary": "Free, open-source 3D sculpting for Windows, macOS and Linux: dense meshes, remeshing, painting, built-in AI (image/text to 3D), Send to Unreal, game-ready LODs, Gaussian splats and OpenUSD. Mobile ...",
-      "collected_on": "2026-12-28",
-      "popularity": {
-        "views": 938,
-        "likes": 938,
-        "comments": 127
-      },
-      "usability": {
-        "difficulty": "easy",
-        "deployment": "medium",
-        "docs_quality": "excellent",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "图像生成"
-        ],
-        "maturity": "stable"
-      },
-      "freshness": {
-        "publish_date": "2026-10-21T03:18:08"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "metadata": {
-        "stars": 938,
-        "forks": 127,
-        "open_issues": 25,
-        "language": "C++",
-        "license": "gpl-3.0",
-        "topics": [
-          "3d",
-          "3d-sculpting",
-          "blender",
-          "blender-addon",
-          "cpp",
-          "dear-imgui",
-          "digital-sculpting",
-          "fbx",
-          "game-development",
-          "gaussian-splatting",
-          "gltf",
-          "image-to-3d",
-          "mcp",
-          "opengl",
-          "openusd",
-          "sculpting",
-          "text-to-3d",
-          "unreal-engine"
-        ],
-        "created_at": "2026-10-21T03:18:08Z",
-        "pushed_at": "2026-12-28T01:43:44Z",
-        "category": "fun",
-        "category_label": "好玩的 AI 仓库"
-      },
-      "filtered": false,
-      "total_score": 69.0,
-      "detail_scores": {
-        "popularity": 100,
-        "usability": 81.0,
-        "practicality": 59.0,
-        "freshness": 20
-      }
-    },
-    {
-      "name": "MassLab-SII/WorldAAKit",
-      "type": "tool",
-      "platform": "GitHub",
-      "url": "https://github.com/MassLab-SII/WorldAAKit",
-      "summary": "WorldAA's unified 评估 工具包 for world 模型s, spanning visual understanding, video 生成, interactive world response, and robotic control. (语言: Python) [标签: ai, benchmark, embodied-ai, evaluation, evaluatio...",
-      "collected_on": "2026-12-25",
-      "popularity": {
-        "views": 872,
-        "likes": 872,
-        "comments": 19
-      },
-      "usability": {
-        "difficulty": "hard",
-        "deployment": "medium",
-        "docs_quality": "medium",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "图像理解",
-          "视频生成",
-          "机器人"
-        ],
-        "maturity": "stable"
-      },
-      "freshness": {
-        "publish_date": "2026-12-08T05:36:00"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "metadata": {
-        "stars": 872,
-        "forks": 19,
-        "open_issues": 1,
-        "language": "Python",
-        "license": "apache-2.0",
-        "topics": [
-          "ai",
-          "benchmark",
-          "embodied-ai",
-          "evaluation",
-          "evaluation-framework",
-          "robotics",
-          "video-generation",
-          "vision-language-model",
-          "world-model"
-        ],
-        "created_at": "2026-12-08T05:36:00Z",
-        "pushed_at": "2026-12-14T14:39:40Z",
-        "category": "leaderboard",
-        "category_label": "AI 排行榜与评测"
-      },
-      "filtered": false,
-      "total_score": 68.75,
-      "detail_scores": {
-        "popularity": 100,
-        "usability": 44.0,
-        "practicality": 63.0,
-        "freshness": 60
-      }
-    },
-    {
-      "name": "erkamyaman/rust-anything",
-      "type": "tool",
-      "platform": "GitHub",
-      "url": "https://github.com/erkamyaman/rust-anything",
-      "summary": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift. (语言: Rust)...",
-      "collected_on": "2026-12-25",
-      "popularity": {
-        "views": 18566,
-        "likes": 18566,
-        "comments": 1558
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "simple",
-        "docs_quality": "excellent",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "AI Agent",
-          "代码生成"
-        ],
-        "maturity": "stable"
-      },
-      "freshness": {
-        "publish_date": "2026-11-16T12:10:36"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "metadata": {
-        "stars": 18566,
-        "forks": 1558,
-        "open_issues": 30,
-        "language": "Rust",
-        "license": "mit",
-        "topics": [
-          "agent-skills",
-          "claude-code",
-          "cli",
-          "code-migration",
-          "codex",
-          "ffi",
-          "golang",
-          "java",
-          "javascript",
-          "mcp",
-          "migration",
-          "napi",
-          "performance",
-          "porting",
-          "pyo3",
-          "python",
-          "rea",
-          "rewrite",
-          "rust",
-          "typescript"
-        ],
-        "created_at": "2026-11-16T12:10:36Z",
-        "pushed_at": "2026-12-27T22:19:19Z",
-        "category": "agent",
-        "category_label": "AI Agent 与 MCP"
-      },
-      "filtered": false,
-      "total_score": 68.75,
-      "detail_scores": {
-        "popularity": 100,
-        "usability": 78.0,
-        "practicality": 61.0,
-        "freshness": 20
-      }
-    },
-    {
       "name": "wzc520pyfm/open-intelligent-ui",
       "type": "tool",
       "platform": "GitHub",
@@ -4918,77 +4339,6 @@
         "pushed_at": "2026-12-23T11:05:06Z",
         "category": "general",
         "category_label": "AI 通用"
-      },
-      "filtered": false,
-      "total_score": 68.25,
-      "detail_scores": {
-        "popularity": 100,
-        "usability": 78.0,
-        "practicality": 59.0,
-        "freshness": 20
-      }
-    },
-    {
-      "name": "gary23w/f-ck_data_brokers",
-      "type": "tool",
-      "platform": "GitHub",
-      "url": "https://github.com/gary23w/f-ck_data_brokers",
-      "summary": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf. (语言: Python) [标签: ccpa, cli, data-brokers, data-deletion, gdpr]",
-      "collected_on": "2026-12-28",
-      "popularity": {
-        "views": 12724,
-        "likes": 12724,
-        "comments": 910
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "simple",
-        "docs_quality": "excellent",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "数据处理"
-        ],
-        "maturity": "stable"
-      },
-      "freshness": {
-        "publish_date": "2026-11-26T17:53:07"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "metadata": {
-        "stars": 12724,
-        "forks": 910,
-        "open_issues": 11,
-        "language": "Python",
-        "license": "mit",
-        "topics": [
-          "ccpa",
-          "cli",
-          "data-brokers",
-          "data-deletion",
-          "gdpr",
-          "lgpd",
-          "mcp",
-          "mcp-server",
-          "model-context-protocol",
-          "opt-out",
-          "personal-data",
-          "pipeda",
-          "privacy",
-          "privacy-tools",
-          "python"
-        ],
-        "created_at": "2026-11-26T17:53:07Z",
-        "pushed_at": "2026-12-27T18:54:23Z",
-        "category": "agent",
-        "category_label": "AI Agent 与 MCP"
       },
       "filtered": false,
       "total_score": 68.25,
@@ -5076,495 +4426,6 @@
       }
     },
     {
-      "name": "l0ng-ai/openidea",
-      "type": "tool",
-      "platform": "GitHub",
-      "url": "https://github.com/l0ng-ai/openidea",
-      "summary": "Open-source IDE with a workspace for running coding 智能体s in parallel. Code intelligence, 调试器, Git, database and HTTP clients for 60+ languages. Built in Rust for macOS, Windows and Linux. (语言: Type...",
-      "collected_on": "2026-12-28",
-      "popularity": {
-        "views": 17354,
-        "likes": 17354,
-        "comments": 1754
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "simple",
-        "docs_quality": "medium",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "AI Agent",
-          "代码生成",
-          "数据处理"
-        ],
-        "maturity": "stable"
-      },
-      "freshness": {
-        "publish_date": "2026-10-21T12:23:14"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "metadata": {
-        "stars": 17354,
-        "forks": 1754,
-        "open_issues": 622,
-        "language": "TypeScript",
-        "license": "apache-2.0",
-        "topics": [
-          "code-editor",
-          "cross-platform",
-          "dap",
-          "database-client",
-          "debugger",
-          "desktop-app",
-          "developer-tools",
-          "git",
-          "http-client",
-          "ide",
-          "intellij",
-          "lsp",
-          "rust",
-          "tauri",
-          "terminal"
-        ],
-        "created_at": "2026-10-21T12:23:14Z",
-        "pushed_at": "2026-12-28T01:11:09Z",
-        "category": "ai-coding",
-        "category_label": "AI 编程界面与工具"
-      },
-      "filtered": false,
-      "total_score": 67.0,
-      "detail_scores": {
-        "popularity": 100,
-        "usability": 69.0,
-        "practicality": 63.0,
-        "freshness": 20
-      }
-    },
-    {
-      "name": "XinaTian/MROffice",
-      "type": "tool",
-      "platform": "GitHub",
-      "url": "https://github.com/XinaTian/MROffice",
-      "summary": "MR Office is now part of MRNote → github.com/mrnote-ai/MRNote. The open-source editors closest to Microsoft Office (documents, spreadsheets, presentations, PDF, code) continue there with the MRNote...",
-      "collected_on": "2026-12-28",
-      "popularity": {
-        "views": 4527,
-        "likes": 4527,
-        "comments": 160
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "medium",
-        "docs_quality": "excellent",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "AI Agent",
-          "代码生成",
-          "数据处理"
-        ],
-        "maturity": "stable"
-      },
-      "freshness": {
-        "publish_date": "2026-11-10T17:54:07"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "metadata": {
-        "stars": 4527,
-        "forks": 160,
-        "open_issues": 2,
-        "language": "TypeScript",
-        "license": "agpl-3.0",
-        "topics": [
-          "ai",
-          "ai-agent",
-          "claude-code",
-          "codex",
-          "copilot",
-          "cursor",
-          "document-editor",
-          "docx",
-          "embed",
-          "excel",
-          "mcp",
-          "mcp-server",
-          "microsoft-office-alternative",
-          "office-suite",
-          "pdf-editor",
-          "powerpoint",
-          "pptx",
-          "spreadsheet",
-          "word",
-          "xlsx"
-        ],
-        "created_at": "2026-11-10T17:54:07Z",
-        "pushed_at": "2026-12-23T07:53:21Z",
-        "category": "ai-coding",
-        "category_label": "AI 编程界面与工具"
-      },
-      "filtered": false,
-      "total_score": 67.0,
-      "detail_scores": {
-        "popularity": 100,
-        "usability": 69.0,
-        "practicality": 63.0,
-        "freshness": 20
-      }
-    },
-    {
-      "name": "Aaryan1524/Visualize",
-      "type": "tool",
-      "platform": "GitHub",
-      "url": "https://github.com/Aaryan1524/Visualize",
-      "summary": "An 智能体 Skill that turns a one-line request into a step-through visual explanation: a figure checked against a running 模型, a voice that explains it, and a reader who predicts and practises. (语言: HTM...",
-      "collected_on": "2026-12-25",
-      "popularity": {
-        "views": 3208,
-        "likes": 3208,
-        "comments": 358
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "medium",
-        "docs_quality": "excellent",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "AI Agent",
-          "语音识别",
-          "代码生成"
-        ],
-        "maturity": "stable"
-      },
-      "freshness": {
-        "publish_date": "2026-11-11T00:46:03"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "metadata": {
-        "stars": 3208,
-        "forks": 358,
-        "open_issues": 32,
-        "language": "HTML",
-        "license": "mit",
-        "topics": [
-          "3d",
-          "agent-skill",
-          "agent-skills",
-          "algorithms",
-          "animation",
-          "claude-code",
-          "claude-skills",
-          "codex",
-          "data-structures",
-          "education",
-          "explainer",
-          "explorable-explanations",
-          "interactive-learning",
-          "svg",
-          "text-to-speech",
-          "threejs",
-          "visualization"
-        ],
-        "created_at": "2026-11-11T00:46:03Z",
-        "pushed_at": "2026-12-26T06:53:11Z",
-        "category": "media",
-        "category_label": "图像 / 视频 / 语音 / 音乐生成"
-      },
-      "filtered": false,
-      "total_score": 67.0,
-      "detail_scores": {
-        "popularity": 100,
-        "usability": 69.0,
-        "practicality": 63.0,
-        "freshness": 20
-      }
-    },
-    {
-      "name": "abdiraimov-otabek/dashboard-design-skill",
-      "type": "tool",
-      "platform": "GitHub",
-      "url": "https://github.com/abdiraimov-otabek/dashboard-design-skill",
-      "summary": "A Claude Code skill for clean, honest 仪表盘 UI: KPI tiles, charts, date pickers, ranked lists, states, layouts and a screenshot QA pass. Distilled from 127 shipped 仪表盘s. (语言: Shell) [标签: agent-skills...",
-      "collected_on": "2026-12-28",
-      "popularity": {
-        "views": 1711,
-        "likes": 1711,
-        "comments": 138
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "medium",
-        "docs_quality": "excellent",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "AI Agent",
-          "代码生成",
-          "数据处理"
-        ],
-        "maturity": "stable"
-      },
-      "freshness": {
-        "publish_date": "2026-10-20T06:20:46"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "metadata": {
-        "stars": 1711,
-        "forks": 138,
-        "open_issues": 1,
-        "language": "Shell",
-        "license": "mit",
-        "topics": [
-          "agent-skills",
-          "analytics",
-          "claude-code",
-          "claude-skill",
-          "dashboard",
-          "dashboard-design",
-          "data-visualization",
-          "tailwindcss",
-          "ui-design"
-        ],
-        "created_at": "2026-10-20T06:20:46Z",
-        "pushed_at": "2026-12-09T06:54:57Z",
-        "category": "ai-coding",
-        "category_label": "AI 编程界面与工具"
-      },
-      "filtered": false,
-      "total_score": 67.0,
-      "detail_scores": {
-        "popularity": 100,
-        "usability": 69.0,
-        "practicality": 63.0,
-        "freshness": 20
-      }
-    },
-    {
-      "name": "microsoft/TokenEconomizer",
-      "type": "tool",
-      "platform": "GitHub",
-      "url": "https://github.com/microsoft/TokenEconomizer",
-      "summary": "Experience-Driven Black-Box Cost Control for Coding 智能体s (语言: Python) [标签: agentic-ai, agentic-coding, ai-coding, ai-coding-assistant, anthropic]",
-      "collected_on": "2026-12-25",
-      "popularity": {
-        "views": 9740,
-        "likes": 9740,
-        "comments": 715
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "medium",
-        "docs_quality": "excellent",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "AI Agent",
-          "代码生成"
-        ],
-        "maturity": "stable"
-      },
-      "freshness": {
-        "publish_date": "2026-10-13T04:16:50"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "metadata": {
-        "stars": 9740,
-        "forks": 715,
-        "open_issues": 56,
-        "language": "Python",
-        "license": "mit",
-        "topics": [
-          "agentic-ai",
-          "agentic-coding",
-          "ai-coding",
-          "ai-coding-assistant",
-          "anthropic",
-          "artificial-intelligence",
-          "claude-code",
-          "codex",
-          "coding-agent",
-          "coding-agents",
-          "cost-optimization",
-          "cost-reduction",
-          "developer-tools",
-          "github-copilot",
-          "llm",
-          "open-source",
-          "openai",
-          "productivity",
-          "token-optimization"
-        ],
-        "created_at": "2026-10-13T04:16:50Z",
-        "pushed_at": "2026-12-18T23:52:36Z",
-        "category": "model",
-        "category_label": "模型 · 推理 · 训练"
-      },
-      "filtered": false,
-      "total_score": 66.5,
-      "detail_scores": {
-        "popularity": 100,
-        "usability": 69.0,
-        "practicality": 61.0,
-        "freshness": 20
-      }
-    },
-    {
-      "name": "roan-maverick/Grok-Bot-Trader",
-      "type": "tool",
-      "platform": "GitHub",
-      "url": "https://github.com/roan-maverick/Grok-Bot-Trader",
-      "summary": "多智能体 交易 System with Grok Bot. (语言: Python)",
-      "collected_on": "2026-12-28",
-      "popularity": {
-        "views": 245,
-        "likes": 245,
-        "comments": 68
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "medium",
-        "docs_quality": "poor",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "AI Agent"
-        ],
-        "maturity": "medium"
-      },
-      "freshness": {
-        "publish_date": "2026-11-30T12:02:33"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "metadata": {
-        "stars": 245,
-        "forks": 68,
-        "open_issues": 0,
-        "language": "Python",
-        "license": "mit",
-        "topics": [],
-        "created_at": "2026-11-30T12:02:33Z",
-        "pushed_at": "2026-12-01T12:43:44Z",
-        "category": "grok",
-        "category_label": "Grok 使用"
-      },
-      "filtered": false,
-      "total_score": 66.5,
-      "detail_scores": {
-        "popularity": 100,
-        "usability": 48.0,
-        "practicality": 50.0,
-        "freshness": 60
-      }
-    },
-    {
-      "name": "Zaneris/passenger",
-      "type": "tool",
-      "platform": "GitHub",
-      "url": "https://github.com/Zaneris/passenger",
-      "summary": "A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and containe...",
-      "collected_on": "2026-12-25",
-      "popularity": {
-        "views": 2594,
-        "likes": 2594,
-        "comments": 180
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "medium",
-        "docs_quality": "excellent",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "AI Agent",
-          "数据处理"
-        ],
-        "maturity": "stable"
-      },
-      "freshness": {
-        "publish_date": "2026-10-11T23:52:13"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "metadata": {
-        "stars": 2594,
-        "forks": 180,
-        "open_issues": 224,
-        "language": "C#",
-        "license": "mit",
-        "topics": [
-          "avalonia",
-          "csharp",
-          "debugger",
-          "dotnet",
-          "ide",
-          "mcp",
-          "profiler",
-          "roslyn"
-        ],
-        "created_at": "2026-10-11T23:52:13Z",
-        "pushed_at": "2026-12-27T20:33:52Z",
-        "category": "ai-coding",
-        "category_label": "AI 编程界面与工具"
-      },
-      "filtered": false,
-      "total_score": 66.5,
-      "detail_scores": {
-        "popularity": 100,
-        "usability": 69.0,
-        "practicality": 61.0,
-        "freshness": 20
-      }
-    },
-    {
       "name": "nihui/h3-ncnn-vulkan",
       "type": "tool",
       "platform": "GitHub",
@@ -5628,531 +4489,6 @@
       "detail_scores": {
         "popularity": 100,
         "usability": 69.0,
-        "practicality": 61.0,
-        "freshness": 20
-      }
-    },
-    {
-      "name": "alesha-pro/llm.asm",
-      "type": "tool",
-      "platform": "GitHub",
-      "url": "https://github.com/alesha-pro/llm.asm",
-      "summary": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot...",
-      "collected_on": "2026-12-28",
-      "popularity": {
-        "views": 9742,
-        "likes": 9742,
-        "comments": 1442
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "medium",
-        "docs_quality": "excellent",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "通用AI应用"
-        ],
-        "maturity": "stable"
-      },
-      "freshness": {
-        "publish_date": "2026-11-25T07:28:51"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "metadata": {
-        "stars": 9742,
-        "forks": 1442,
-        "open_issues": 82,
-        "language": "Assembly",
-        "license": "other",
-        "topics": [
-          "assembly",
-          "avx2",
-          "bare-metal",
-          "gpu",
-          "llm",
-          "machine-learning",
-          "nasm",
-          "nvidia",
-          "osdev",
-          "qwen",
-          "rtx3090",
-          "sass",
-          "transformer",
-          "x86-64"
-        ],
-        "created_at": "2026-11-25T07:28:51Z",
-        "pushed_at": "2026-12-27T21:49:07Z",
-        "category": "model",
-        "category_label": "模型 · 推理 · 训练"
-      },
-      "filtered": false,
-      "total_score": 66.0,
-      "detail_scores": {
-        "popularity": 100,
-        "usability": 69.0,
-        "practicality": 59.0,
-        "freshness": 20
-      }
-    },
-    {
-      "name": "anomalyco/opencode-rune",
-      "type": "tool",
-      "platform": "GitHub",
-      "url": "https://github.com/anomalyco/opencode-rune",
-      "summary": "OpenCode (Rune) desktop client and embeddable Rune session crates (语言: Rust)",
-      "collected_on": "2026-12-28",
-      "popularity": {
-        "views": 2928,
-        "likes": 2928,
-        "comments": 198
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "simple",
-        "docs_quality": "medium",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "代码生成"
-        ],
-        "maturity": "stable"
-      },
-      "freshness": {
-        "publish_date": "2026-11-04T17:45:01"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "metadata": {
-        "stars": 2928,
-        "forks": 198,
-        "open_issues": 23,
-        "language": "Rust",
-        "license": "mit",
-        "topics": [],
-        "created_at": "2026-11-04T17:45:01Z",
-        "pushed_at": "2026-12-16T01:21:15Z",
-        "category": "ai-coding",
-        "category_label": "AI 编程界面与工具"
-      },
-      "filtered": false,
-      "total_score": 66.0,
-      "detail_scores": {
-        "popularity": 100,
-        "usability": 69.0,
-        "practicality": 59.0,
-        "freshness": 20
-      }
-    },
-    {
-      "name": "sarpstar/cinecode",
-      "type": "tool",
-      "platform": "GitHub",
-      "url": "https://github.com/sarpstar/cinecode",
-      "summary": "Films made with code. Short films, long YouTube videos, ads, explainers and music videos: an AI coding 智能体 writes the script, builds every frame in code, designs the sound and hands you an MP4. (语言...",
-      "collected_on": "2026-12-28",
-      "popularity": {
-        "views": 3663,
-        "likes": 3663,
-        "comments": 600
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "medium",
-        "docs_quality": "medium",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "AI Agent",
-          "视频生成",
-          "代码生成"
-        ],
-        "maturity": "stable"
-      },
-      "freshness": {
-        "publish_date": "2026-11-03T10:08:16"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "metadata": {
-        "stars": 3663,
-        "forks": 600,
-        "open_issues": 22,
-        "language": "Python",
-        "license": "mit",
-        "topics": [],
-        "created_at": "2026-11-03T10:08:16Z",
-        "pushed_at": "2026-12-08T19:58:14Z",
-        "category": "fun",
-        "category_label": "好玩的 AI 仓库"
-      },
-      "filtered": false,
-      "total_score": 64.75,
-      "detail_scores": {
-        "popularity": 100,
-        "usability": 60.0,
-        "practicality": 63.0,
-        "freshness": 20
-      }
-    },
-    {
-      "name": "scrolltide/ai-studio-skill",
-      "type": "tool",
-      "platform": "GitHub",
-      "url": "https://github.com/scrolltide/ai-studio-skill",
-      "summary": "Free Claude skill for websites that move when you scroll: scroll films, layered parallax, self-drawing paths. Built from the real source of Scrolltide builds and checked at scroll checkpoints on de...",
-      "collected_on": "2026-12-28",
-      "popularity": {
-        "views": 2102,
-        "likes": 2102,
-        "comments": 232
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "medium",
-        "docs_quality": "medium",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "AI Agent",
-          "代码生成"
-        ],
-        "maturity": "stable"
-      },
-      "freshness": {
-        "publish_date": "2026-11-23T15:23:25"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "metadata": {
-        "stars": 2102,
-        "forks": 232,
-        "open_issues": 4,
-        "language": "JavaScript",
-        "license": "other",
-        "topics": [
-          "agent-skills",
-          "ai-website-builder",
-          "anthropic",
-          "claude-code",
-          "claude-code-plugin",
-          "claude-skills",
-          "frame-sequence",
-          "frontend",
-          "landing-page",
-          "lenis",
-          "parallax",
-          "react",
-          "scroll-animation",
-          "scrollytelling",
-          "tailwindcss",
-          "vibe-coding",
-          "vite",
-          "web-design"
-        ],
-        "created_at": "2026-11-23T15:23:25Z",
-        "pushed_at": "2026-12-22T18:23:03Z",
-        "category": "fun",
-        "category_label": "好玩的 AI 仓库"
-      },
-      "filtered": false,
-      "total_score": 64.25,
-      "detail_scores": {
-        "popularity": 100,
-        "usability": 60.0,
-        "practicality": 61.0,
-        "freshness": 20
-      }
-    },
-    {
-      "name": "kgmkm/muse-grok-x-search",
-      "type": "tool",
-      "platform": "GitHub",
-      "url": "https://github.com/kgmkm/muse-grok-x-search",
-      "summary": "kgmkm/muse-grok-x-search - GitHub 热门 AI 仓库",
-      "collected_on": "2026-12-28",
-      "popularity": {
-        "views": 776,
-        "likes": 776,
-        "comments": 98
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "medium",
-        "docs_quality": "medium",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "通用AI应用"
-        ],
-        "maturity": "stable"
-      },
-      "freshness": {
-        "publish_date": "2026-11-03T02:53:33"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "metadata": {
-        "stars": 776,
-        "forks": 98,
-        "open_issues": 1,
-        "language": "",
-        "license": "mit",
-        "topics": [],
-        "created_at": "2026-11-03T02:53:33Z",
-        "pushed_at": "2026-12-15T14:03:49Z",
-        "category": "grok",
-        "category_label": "Grok 使用"
-      },
-      "filtered": false,
-      "total_score": 63.75,
-      "detail_scores": {
-        "popularity": 100,
-        "usability": 60.0,
-        "practicality": 59.0,
-        "freshness": 20
-      }
-    },
-    {
-      "name": "zeekk0/OpenAmika",
-      "type": "tool",
-      "platform": "GitHub",
-      "url": "https://github.com/zeekk0/OpenAmika",
-      "summary": "OpenAmika: MekaHime's AI companion Amika, 开源. Live2D avatar, 实时 voice, long-term memory, OpenRouter or Ollama brain. (语言: Python) [标签: ai-companion, live2d, long-term-memory, mekahime, ollama]",
-      "collected_on": "2026-12-28",
-      "popularity": {
-        "views": 935,
-        "likes": 935,
-        "comments": 136
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "medium",
-        "docs_quality": "medium",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "语音识别"
-        ],
-        "maturity": "stable"
-      },
-      "freshness": {
-        "publish_date": "2026-11-03T17:47:08"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "metadata": {
-        "stars": 935,
-        "forks": 136,
-        "open_issues": 11,
-        "language": "Python",
-        "license": "other",
-        "topics": [
-          "ai-companion",
-          "live2d",
-          "long-term-memory",
-          "mekahime",
-          "ollama",
-          "openrouter",
-          "speech-recognition",
-          "text-to-speech"
-        ],
-        "created_at": "2026-11-03T17:47:08Z",
-        "pushed_at": "2026-12-24T09:34:26Z",
-        "category": "fun",
-        "category_label": "好玩的 AI 仓库"
-      },
-      "filtered": false,
-      "total_score": 63.75,
-      "detail_scores": {
-        "popularity": 100,
-        "usability": 60.0,
-        "practicality": 59.0,
-        "freshness": 20
-      }
-    },
-    {
-      "name": "shinyobjectz/raea",
-      "type": "tool",
-      "platform": "GitHub",
-      "url": "https://github.com/shinyobjectz/raea",
-      "summary": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows. (语言: TypeScript) [...",
-      "collected_on": "2026-12-28",
-      "popularity": {
-        "views": 6591,
-        "likes": 6591,
-        "comments": 511
-      },
-      "usability": {
-        "difficulty": "hard",
-        "deployment": "medium",
-        "docs_quality": "excellent",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "AI Agent",
-          "视频生成",
-          "代码生成"
-        ],
-        "maturity": "stable"
-      },
-      "freshness": {
-        "publish_date": "2026-10-18T18:08:48"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "metadata": {
-        "stars": 6591,
-        "forks": 511,
-        "open_issues": 9,
-        "language": "TypeScript",
-        "license": "other",
-        "topics": [
-          "3d",
-          "agent-skills",
-          "ai-agents",
-          "ai-video",
-          "bevy",
-          "claude-code",
-          "game-engine",
-          "gpu",
-          "linux",
-          "macos",
-          "motion-design",
-          "motion-graphics",
-          "react",
-          "rust",
-          "typescript",
-          "video-editing",
-          "video-rendering",
-          "wgpu",
-          "windows"
-        ],
-        "created_at": "2026-10-18T18:08:48Z",
-        "pushed_at": "2026-12-28T02:00:34Z",
-        "category": "media",
-        "category_label": "图像 / 视频 / 语音 / 音乐生成"
-      },
-      "filtered": false,
-      "total_score": 63.0,
-      "detail_scores": {
-        "popularity": 100,
-        "usability": 53.0,
-        "practicality": 63.0,
-        "freshness": 20
-      }
-    },
-    {
-      "name": "Wendystar0628/AI-All-Round-Bench",
-      "type": "tool",
-      "platform": "GitHub",
-      "url": "https://github.com/Wendystar0628/AI-All-Round-Bench",
-      "summary": "AI全能测评 | AI All-Round Bench: a 基准测试 suite evaluating AI coding 智能体s on 自主, 端到端 tasks under uniform conditions. Live: AI Decathlon (13 scored tasks in formal proof, performance engineering, algorith...",
-      "collected_on": "2026-12-25",
-      "popularity": {
-        "views": 753,
-        "likes": 753,
-        "comments": 19
-      },
-      "usability": {
-        "difficulty": "hard",
-        "deployment": "medium",
-        "docs_quality": "excellent",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "AI Agent",
-          "代码生成"
-        ],
-        "maturity": "stable"
-      },
-      "freshness": {
-        "publish_date": "2026-10-24T16:40:23"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "metadata": {
-        "stars": 753,
-        "forks": 19,
-        "open_issues": 2,
-        "language": "JavaScript",
-        "license": "mit",
-        "topics": [
-          "agentic-coding",
-          "ai-agents",
-          "ai-benchmark",
-          "benchmark",
-          "claude-code",
-          "codex",
-          "coding-agents",
-          "cuda",
-          "leaderboard",
-          "lean4",
-          "llm",
-          "llm-benchmark",
-          "llm-evaluation",
-          "threejs",
-          "webgpu"
-        ],
-        "created_at": "2026-10-24T16:40:23Z",
-        "pushed_at": "2026-12-26T15:18:01Z",
-        "category": "leaderboard",
-        "category_label": "AI 排行榜与评测"
-      },
-      "filtered": false,
-      "total_score": 62.5,
-      "detail_scores": {
-        "popularity": 100,
-        "usability": 53.0,
         "practicality": 61.0,
         "freshness": 20
       }
@@ -6229,202 +4565,6 @@
       "detail_scores": {
         "popularity": 100,
         "usability": 53.0,
-        "practicality": 59.0,
-        "freshness": 20
-      }
-    },
-    {
-      "name": "robbin/grokbot-local-agent",
-      "type": "tool",
-      "platform": "GitHub",
-      "url": "https://github.com/robbin/grokbot-local-agent",
-      "summary": "Let Grok Bot hand heavy work to a local 智能体 (Pi) on its own computer, and get woken by webhook when tasks finish. (语言: JavaScript) [标签: ai-agent, automation, grok, local-agent, nodejs]",
-      "collected_on": "2026-12-28",
-      "popularity": {
-        "views": 105,
-        "likes": 105,
-        "comments": 12
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "medium",
-        "docs_quality": "medium",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "AI Agent",
-          "自动化"
-        ],
-        "maturity": "medium"
-      },
-      "freshness": {
-        "publish_date": "2026-10-18T08:23:15"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "metadata": {
-        "stars": 105,
-        "forks": 12,
-        "open_issues": 0,
-        "language": "JavaScript",
-        "license": "mit",
-        "topics": [
-          "ai-agent",
-          "automation",
-          "grok",
-          "local-agent",
-          "nodejs",
-          "pi-agent",
-          "telegram",
-          "webhook"
-        ],
-        "created_at": "2026-10-18T08:23:15Z",
-        "pushed_at": "2026-12-22T13:00:25Z",
-        "category": "grok",
-        "category_label": "Grok 使用"
-      },
-      "filtered": false,
-      "total_score": 62.0,
-      "detail_scores": {
-        "popularity": 100,
-        "usability": 60.0,
-        "practicality": 52.0,
-        "freshness": 20
-      }
-    },
-    {
-      "name": "JuneYaooo/rea-video",
-      "type": "tool",
-      "platform": "GitHub",
-      "url": "https://github.com/JuneYaooo/rea-video",
-      "summary": "Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. Breakdowns in the open VIDEO.md format. 逆向一切视频，逐个镜头看是拍的、AI 生成的还是代码做的，再告诉你怎么复刻；拆解结果按 VIDEO.md 格式输出。 (语言...",
-      "collected_on": "2026-12-28",
-      "popularity": {
-        "views": 22318,
-        "likes": 22318,
-        "comments": 3106
-      },
-      "usability": {
-        "difficulty": "hard",
-        "deployment": "medium",
-        "docs_quality": "medium",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "AI Agent",
-          "视频生成",
-          "代码生成"
-        ],
-        "maturity": "stable"
-      },
-      "freshness": {
-        "publish_date": "2026-10-29T16:15:01"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "metadata": {
-        "stars": 22318,
-        "forks": 3106,
-        "open_issues": 7,
-        "language": "Python",
-        "license": "apache-2.0",
-        "topics": [
-          "agent-skills",
-          "ai-video",
-          "aigc-detection",
-          "claude-code",
-          "codex",
-          "ffmpeg",
-          "prompt-engineering",
-          "remotion",
-          "reverse-engineering",
-          "short-video",
-          "shot-detection",
-          "subtitles",
-          "video-analysis",
-          "video-breakdown",
-          "video-editing",
-          "video-generation",
-          "videomd",
-          "vlm"
-        ],
-        "created_at": "2026-10-29T16:15:01Z",
-        "pushed_at": "2026-12-28T01:04:26Z",
-        "category": "media",
-        "category_label": "图像 / 视频 / 语音 / 音乐生成"
-      },
-      "filtered": false,
-      "total_score": 60.75,
-      "detail_scores": {
-        "popularity": 100,
-        "usability": 44.0,
-        "practicality": 63.0,
-        "freshness": 20
-      }
-    },
-    {
-      "name": "janestreet/agent_skills",
-      "type": "tool",
-      "platform": "GitHub",
-      "url": "https://github.com/janestreet/agent_skills",
-      "summary": "智能体 skills",
-      "collected_on": "2026-12-28",
-      "popularity": {
-        "views": 21876,
-        "likes": 21876,
-        "comments": 1538
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "medium",
-        "docs_quality": "poor",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "AI Agent"
-        ],
-        "maturity": "stable"
-      },
-      "freshness": {
-        "publish_date": "2026-11-03T16:50:21"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "metadata": {
-        "stars": 21876,
-        "forks": 1538,
-        "open_issues": 6,
-        "language": "",
-        "license": "mit",
-        "topics": [],
-        "created_at": "2026-11-03T16:50:21Z",
-        "pushed_at": "2026-11-30T15:10:47Z",
-        "category": "agent",
-        "category_label": "AI Agent 与 MCP"
-      },
-      "filtered": false,
-      "total_score": 60.75,
-      "detail_scores": {
-        "popularity": 100,
-        "usability": 48.0,
         "practicality": 59.0,
         "freshness": 20
       }
@@ -6557,6 +4697,1841 @@
       "detail_scores": {
         "popularity": 100,
         "usability": 44.0,
+        "practicality": 59.0,
+        "freshness": 20
+      }
+    },
+    {
+      "name": "erkamyaman/rust-anything",
+      "type": "tool",
+      "platform": "GitHub",
+      "url": "https://github.com/erkamyaman/rust-anything",
+      "summary": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift. (语言: Rust)...",
+      "collected_on": "2026-12-25",
+      "popularity": {
+        "views": 18652,
+        "likes": 18652,
+        "comments": 1567
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "simple",
+        "docs_quality": "excellent",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "AI Agent",
+          "代码生成"
+        ],
+        "maturity": "stable"
+      },
+      "freshness": {
+        "publish_date": "2026-11-16T12:10:36"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "metadata": {
+        "stars": 18652,
+        "forks": 1567,
+        "open_issues": 28,
+        "language": "Rust",
+        "license": "mit",
+        "topics": [
+          "agent-skills",
+          "claude-code",
+          "cli",
+          "code-migration",
+          "codex",
+          "ffi",
+          "golang",
+          "java",
+          "javascript",
+          "mcp",
+          "migration",
+          "napi",
+          "performance",
+          "porting",
+          "pyo3",
+          "python",
+          "rea",
+          "rewrite",
+          "rust",
+          "typescript"
+        ],
+        "created_at": "2026-11-16T12:10:36Z",
+        "pushed_at": "2026-12-28T22:15:56Z",
+        "category": "agent",
+        "category_label": "AI Agent 与 MCP"
+      },
+      "filtered": false,
+      "total_score": 68.75,
+      "detail_scores": {
+        "popularity": 100,
+        "usability": 78.0,
+        "practicality": 61.0,
+        "freshness": 20
+      }
+    },
+    {
+      "name": "sfumato-ai/tela",
+      "type": "tool",
+      "platform": "GitHub",
+      "url": "https://github.com/sfumato-ai/tela",
+      "summary": "Bare-metal C++20/CUDA 推理 engine for MiniMax-H3 — +81% faster than ComfyUI, 3 GB VRAM streaming, native 4–16 MP stills, FL2VA & decoder-free pi-H3 1.5 (语言: C++) [标签: attention, blackwell, controlnet...",
+      "collected_on": "2026-12-29",
+      "popularity": {
+        "views": 3300,
+        "likes": 3300,
+        "comments": 365
+      },
+      "usability": {
+        "difficulty": "hard",
+        "deployment": "medium",
+        "docs_quality": "medium",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "图像生成",
+          "视频生成",
+          "代码生成"
+        ],
+        "maturity": "stable"
+      },
+      "freshness": {
+        "publish_date": "2026-11-29T20:33:26"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "metadata": {
+        "stars": 3300,
+        "forks": 365,
+        "open_issues": 61,
+        "language": "C++",
+        "license": "other",
+        "topics": [
+          "attention",
+          "blackwell",
+          "controlnet",
+          "cplusplus",
+          "cuda",
+          "diffusion-models",
+          "ideogram",
+          "image-generation",
+          "image-to-video",
+          "inference",
+          "inpainting",
+          "minimax",
+          "minimax-h3",
+          "nvfp4",
+          "quantization",
+          "seedvr2",
+          "text-to-video",
+          "upscaler",
+          "upscaling",
+          "video-generation"
+        ],
+        "created_at": "2026-11-29T20:33:26Z",
+        "pushed_at": "2026-12-26T10:16:20Z",
+        "category": "media",
+        "category_label": "图像 / 视频 / 语音 / 音乐生成"
+      },
+      "filtered": false,
+      "total_score": 68.75,
+      "detail_scores": {
+        "popularity": 100,
+        "usability": 44.0,
+        "practicality": 63.0,
+        "freshness": 60
+      }
+    },
+    {
+      "name": "dkaraush/tinyasr",
+      "type": "tool",
+      "platform": "GitHub",
+      "url": "https://github.com/dkaraush/tinyasr",
+      "summary": "轻量级 speech 识别 库 and collection of quantized INT4 模型s bringing competitive, multilingual ASR accuracy at a tiny download size (~30–38 MiB per 模型) for 75 languages to every device — mobile, desktop, ...",
+      "collected_on": "2026-12-29",
+      "popularity": {
+        "views": 3118,
+        "likes": 3118,
+        "comments": 250
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "simple",
+        "docs_quality": "excellent",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "语音识别"
+        ],
+        "maturity": "stable"
+      },
+      "freshness": {
+        "publish_date": "2026-11-09T11:36:19"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "metadata": {
+        "stars": 3118,
+        "forks": 250,
+        "open_issues": 22,
+        "language": "HTML",
+        "license": "gpl-3.0",
+        "topics": [
+          "english",
+          "farsi",
+          "italian",
+          "khmer",
+          "model",
+          "persian",
+          "portuguese",
+          "rust",
+          "spanish",
+          "speech",
+          "speech-recognition",
+          "speech-to-text",
+          "ukrainian",
+          "uzbek",
+          "zipformer"
+        ],
+        "created_at": "2026-11-09T11:36:19Z",
+        "pushed_at": "2026-12-28T22:38:40Z",
+        "category": "model",
+        "category_label": "模型 · 推理 · 训练"
+      },
+      "filtered": false,
+      "total_score": 68.25,
+      "detail_scores": {
+        "popularity": 100,
+        "usability": 78.0,
+        "practicality": 59.0,
+        "freshness": 20
+      }
+    },
+    {
+      "name": "gary23w/f-ck_data_brokers",
+      "type": "tool",
+      "platform": "GitHub",
+      "url": "https://github.com/gary23w/f-ck_data_brokers",
+      "summary": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf. (语言: Python) [标签: ccpa, cli, data-brokers, data-deletion, gdpr]",
+      "collected_on": "2026-12-28",
+      "popularity": {
+        "views": 13998,
+        "likes": 13998,
+        "comments": 985
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "simple",
+        "docs_quality": "excellent",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "数据处理"
+        ],
+        "maturity": "stable"
+      },
+      "freshness": {
+        "publish_date": "2026-11-26T17:53:07"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "metadata": {
+        "stars": 13998,
+        "forks": 985,
+        "open_issues": 12,
+        "language": "Python",
+        "license": "mit",
+        "topics": [
+          "ccpa",
+          "cli",
+          "data-brokers",
+          "data-deletion",
+          "gdpr",
+          "lgpd",
+          "mcp",
+          "mcp-server",
+          "model-context-protocol",
+          "opt-out",
+          "personal-data",
+          "pipeda",
+          "privacy",
+          "privacy-tools",
+          "python"
+        ],
+        "created_at": "2026-11-26T17:53:07Z",
+        "pushed_at": "2026-12-28T15:57:53Z",
+        "category": "agent",
+        "category_label": "AI Agent 与 MCP"
+      },
+      "filtered": false,
+      "total_score": 68.25,
+      "detail_scores": {
+        "popularity": 100,
+        "usability": 78.0,
+        "practicality": 59.0,
+        "freshness": 20
+      }
+    },
+    {
+      "name": "molly554/whiteboard-ai-tutor",
+      "type": "tool",
+      "platform": "GitHub",
+      "url": "https://github.com/molly554/whiteboard-ai-tutor",
+      "summary": "Open-source AI tutor that teaches math and science step by step on an interactive whiteboard. Try the demo without an API key. Explore a 288-run LLM 基准测试 of Claude, Gemini and DeepSeek, plus a sepa...",
+      "collected_on": "2026-12-29",
+      "popularity": {
+        "views": 670,
+        "likes": 670,
+        "comments": 38
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "simple",
+        "docs_quality": "excellent",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "通用AI应用"
+        ],
+        "maturity": "stable"
+      },
+      "freshness": {
+        "publish_date": "2026-11-11T11:22:21"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "metadata": {
+        "stars": 670,
+        "forks": 38,
+        "open_issues": 7,
+        "language": "HTML",
+        "license": "mit",
+        "topics": [
+          "ai-teacher",
+          "ai-teaching",
+          "ai-tutor",
+          "ai-tutoring",
+          "ai-whiteboard",
+          "claude",
+          "deepseek",
+          "edtech",
+          "education",
+          "educational-ai",
+          "gemini",
+          "intelligent-tutoring-systems",
+          "llm",
+          "llm-benchmark",
+          "math-tutor",
+          "skydive",
+          "teaching-tools",
+          "visual-learning",
+          "whiteboard",
+          "whiteboard-animation"
+        ],
+        "created_at": "2026-11-11T11:22:21Z",
+        "pushed_at": "2026-12-27T13:29:01Z",
+        "category": "leaderboard",
+        "category_label": "AI 排行榜与评测"
+      },
+      "filtered": false,
+      "total_score": 68.25,
+      "detail_scores": {
+        "popularity": 100,
+        "usability": 78.0,
+        "practicality": 59.0,
+        "freshness": 20
+      }
+    },
+    {
+      "name": "l0ng-ai/openidea",
+      "type": "tool",
+      "platform": "GitHub",
+      "url": "https://github.com/l0ng-ai/openidea",
+      "summary": "Open-source IDE with a workspace for running coding 智能体s in parallel. Code intelligence, 调试器, Git, database and HTTP clients for 60+ languages. Built in Rust for macOS, Windows and Linux. (语言: Type...",
+      "collected_on": "2026-12-28",
+      "popularity": {
+        "views": 17569,
+        "likes": 17569,
+        "comments": 1769
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "simple",
+        "docs_quality": "medium",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "AI Agent",
+          "代码生成",
+          "数据处理"
+        ],
+        "maturity": "stable"
+      },
+      "freshness": {
+        "publish_date": "2026-10-21T12:23:14"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "metadata": {
+        "stars": 17569,
+        "forks": 1769,
+        "open_issues": 679,
+        "language": "TypeScript",
+        "license": "apache-2.0",
+        "topics": [
+          "code-editor",
+          "cross-platform",
+          "dap",
+          "database-client",
+          "debugger",
+          "desktop-app",
+          "developer-tools",
+          "git",
+          "http-client",
+          "ide",
+          "intellij",
+          "lsp",
+          "rust",
+          "tauri",
+          "terminal"
+        ],
+        "created_at": "2026-10-21T12:23:14Z",
+        "pushed_at": "2026-12-28T20:48:47Z",
+        "category": "ai-coding",
+        "category_label": "AI 编程界面与工具"
+      },
+      "filtered": false,
+      "total_score": 67.0,
+      "detail_scores": {
+        "popularity": 100,
+        "usability": 69.0,
+        "practicality": 63.0,
+        "freshness": 20
+      }
+    },
+    {
+      "name": "XinaTian/MROffice",
+      "type": "tool",
+      "platform": "GitHub",
+      "url": "https://github.com/XinaTian/MROffice",
+      "summary": "MR Office is now part of MRNote → github.com/mrnote-ai/MRNote. The open-source editors closest to Microsoft Office (documents, spreadsheets, presentations, PDF, code) continue there with the MRNote...",
+      "collected_on": "2026-12-28",
+      "popularity": {
+        "views": 4527,
+        "likes": 4527,
+        "comments": 160
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "medium",
+        "docs_quality": "excellent",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "AI Agent",
+          "代码生成",
+          "数据处理"
+        ],
+        "maturity": "stable"
+      },
+      "freshness": {
+        "publish_date": "2026-11-10T17:54:07"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "metadata": {
+        "stars": 4527,
+        "forks": 160,
+        "open_issues": 2,
+        "language": "TypeScript",
+        "license": "agpl-3.0",
+        "topics": [
+          "ai",
+          "ai-agent",
+          "claude-code",
+          "codex",
+          "copilot",
+          "cursor",
+          "document-editor",
+          "docx",
+          "embed",
+          "excel",
+          "mcp",
+          "mcp-server",
+          "microsoft-office-alternative",
+          "office-suite",
+          "pdf-editor",
+          "powerpoint",
+          "pptx",
+          "spreadsheet",
+          "word",
+          "xlsx"
+        ],
+        "created_at": "2026-11-10T17:54:07Z",
+        "pushed_at": "2026-12-23T07:53:21Z",
+        "category": "ai-coding",
+        "category_label": "AI 编程界面与工具"
+      },
+      "filtered": false,
+      "total_score": 67.0,
+      "detail_scores": {
+        "popularity": 100,
+        "usability": 69.0,
+        "practicality": 63.0,
+        "freshness": 20
+      }
+    },
+    {
+      "name": "abdiraimov-otabek/dashboard-design-skill",
+      "type": "tool",
+      "platform": "GitHub",
+      "url": "https://github.com/abdiraimov-otabek/dashboard-design-skill",
+      "summary": "A Claude Code skill for clean, honest 仪表盘 UI: KPI tiles, charts, date pickers, ranked lists, states, layouts and a screenshot QA pass. Distilled from 127 shipped 仪表盘s. (语言: Shell) [标签: agent-skills...",
+      "collected_on": "2026-12-28",
+      "popularity": {
+        "views": 1727,
+        "likes": 1727,
+        "comments": 140
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "medium",
+        "docs_quality": "excellent",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "AI Agent",
+          "代码生成",
+          "数据处理"
+        ],
+        "maturity": "stable"
+      },
+      "freshness": {
+        "publish_date": "2026-10-20T06:20:46"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "metadata": {
+        "stars": 1727,
+        "forks": 140,
+        "open_issues": 1,
+        "language": "Shell",
+        "license": "mit",
+        "topics": [
+          "agent-skills",
+          "analytics",
+          "claude-code",
+          "claude-skill",
+          "dashboard",
+          "dashboard-design",
+          "data-visualization",
+          "tailwindcss",
+          "ui-design"
+        ],
+        "created_at": "2026-10-20T06:20:46Z",
+        "pushed_at": "2026-12-09T06:54:57Z",
+        "category": "ai-coding",
+        "category_label": "AI 编程界面与工具"
+      },
+      "filtered": false,
+      "total_score": 67.0,
+      "detail_scores": {
+        "popularity": 100,
+        "usability": 69.0,
+        "practicality": 63.0,
+        "freshness": 20
+      }
+    },
+    {
+      "name": "Aaryan1524/Visualize",
+      "type": "tool",
+      "platform": "GitHub",
+      "url": "https://github.com/Aaryan1524/Visualize",
+      "summary": "An 智能体 Skill that turns a one-line request into a step-through visual explanation: a figure checked against a running 模型, a voice that explains it, and a reader who predicts and practises. (语言: HTM...",
+      "collected_on": "2026-12-25",
+      "popularity": {
+        "views": 3287,
+        "likes": 3287,
+        "comments": 364
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "medium",
+        "docs_quality": "excellent",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "AI Agent",
+          "语音识别",
+          "代码生成"
+        ],
+        "maturity": "stable"
+      },
+      "freshness": {
+        "publish_date": "2026-11-11T00:46:03"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "metadata": {
+        "stars": 3287,
+        "forks": 364,
+        "open_issues": 33,
+        "language": "HTML",
+        "license": "mit",
+        "topics": [
+          "3d",
+          "agent-skill",
+          "agent-skills",
+          "algorithms",
+          "animation",
+          "claude-code",
+          "claude-skills",
+          "codex",
+          "data-structures",
+          "education",
+          "explainer",
+          "explorable-explanations",
+          "interactive-learning",
+          "svg",
+          "text-to-speech",
+          "threejs",
+          "visualization"
+        ],
+        "created_at": "2026-11-11T00:46:03Z",
+        "pushed_at": "2026-12-28T20:44:02Z",
+        "category": "media",
+        "category_label": "图像 / 视频 / 语音 / 音乐生成"
+      },
+      "filtered": false,
+      "total_score": 67.0,
+      "detail_scores": {
+        "popularity": 100,
+        "usability": 69.0,
+        "practicality": 63.0,
+        "freshness": 20
+      }
+    },
+    {
+      "name": "microsoft/TokenEconomizer",
+      "type": "tool",
+      "platform": "GitHub",
+      "url": "https://github.com/microsoft/TokenEconomizer",
+      "summary": "Experience-Driven Black-Box Cost Control for Coding 智能体s (语言: Python) [标签: agentic-ai, agentic-coding, ai-coding, ai-coding-assistant, anthropic]",
+      "collected_on": "2026-12-25",
+      "popularity": {
+        "views": 9769,
+        "likes": 9769,
+        "comments": 719
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "medium",
+        "docs_quality": "excellent",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "AI Agent",
+          "代码生成"
+        ],
+        "maturity": "stable"
+      },
+      "freshness": {
+        "publish_date": "2026-10-13T04:16:50"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "metadata": {
+        "stars": 9769,
+        "forks": 719,
+        "open_issues": 65,
+        "language": "Python",
+        "license": "mit",
+        "topics": [
+          "agentic-ai",
+          "agentic-coding",
+          "ai-coding",
+          "ai-coding-assistant",
+          "anthropic",
+          "artificial-intelligence",
+          "claude-code",
+          "codex",
+          "coding-agent",
+          "coding-agents",
+          "cost-optimization",
+          "cost-reduction",
+          "developer-tools",
+          "github-copilot",
+          "llm",
+          "open-source",
+          "openai",
+          "productivity",
+          "token-optimization"
+        ],
+        "created_at": "2026-10-13T04:16:50Z",
+        "pushed_at": "2026-12-18T23:52:36Z",
+        "category": "general",
+        "category_label": "AI 通用"
+      },
+      "filtered": false,
+      "total_score": 66.5,
+      "detail_scores": {
+        "popularity": 100,
+        "usability": 69.0,
+        "practicality": 61.0,
+        "freshness": 20
+      }
+    },
+    {
+      "name": "roan-maverick/Grok-Bot-Trader",
+      "type": "tool",
+      "platform": "GitHub",
+      "url": "https://github.com/roan-maverick/Grok-Bot-Trader",
+      "summary": "多智能体 交易 System with Grok Bot. (语言: Python)",
+      "collected_on": "2026-12-28",
+      "popularity": {
+        "views": 248,
+        "likes": 248,
+        "comments": 69
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "medium",
+        "docs_quality": "poor",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "AI Agent"
+        ],
+        "maturity": "medium"
+      },
+      "freshness": {
+        "publish_date": "2026-11-30T12:02:33"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "metadata": {
+        "stars": 248,
+        "forks": 69,
+        "open_issues": 0,
+        "language": "Python",
+        "license": "mit",
+        "topics": [],
+        "created_at": "2026-11-30T12:02:33Z",
+        "pushed_at": "2026-12-01T12:43:44Z",
+        "category": "grok",
+        "category_label": "Grok 使用"
+      },
+      "filtered": false,
+      "total_score": 66.5,
+      "detail_scores": {
+        "popularity": 100,
+        "usability": 48.0,
+        "practicality": 50.0,
+        "freshness": 60
+      }
+    },
+    {
+      "name": "Zaneris/passenger",
+      "type": "tool",
+      "platform": "GitHub",
+      "url": "https://github.com/Zaneris/passenger",
+      "summary": "A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and containe...",
+      "collected_on": "2026-12-25",
+      "popularity": {
+        "views": 2615,
+        "likes": 2615,
+        "comments": 184
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "medium",
+        "docs_quality": "excellent",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "AI Agent",
+          "数据处理"
+        ],
+        "maturity": "stable"
+      },
+      "freshness": {
+        "publish_date": "2026-10-11T23:52:13"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "metadata": {
+        "stars": 2615,
+        "forks": 184,
+        "open_issues": 199,
+        "language": "C#",
+        "license": "mit",
+        "topics": [
+          "avalonia",
+          "csharp",
+          "debugger",
+          "dotnet",
+          "ide",
+          "mcp",
+          "profiler",
+          "roslyn"
+        ],
+        "created_at": "2026-10-11T23:52:13Z",
+        "pushed_at": "2026-12-28T22:53:18Z",
+        "category": "ai-coding",
+        "category_label": "AI 编程界面与工具"
+      },
+      "filtered": false,
+      "total_score": 66.5,
+      "detail_scores": {
+        "popularity": 100,
+        "usability": 69.0,
+        "practicality": 61.0,
+        "freshness": 20
+      }
+    },
+    {
+      "name": "alesha-pro/llm.asm",
+      "type": "tool",
+      "platform": "GitHub",
+      "url": "https://github.com/alesha-pro/llm.asm",
+      "summary": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot...",
+      "collected_on": "2026-12-28",
+      "popularity": {
+        "views": 9806,
+        "likes": 9806,
+        "comments": 1451
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "medium",
+        "docs_quality": "excellent",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "通用AI应用"
+        ],
+        "maturity": "stable"
+      },
+      "freshness": {
+        "publish_date": "2026-11-25T07:28:51"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "metadata": {
+        "stars": 9806,
+        "forks": 1451,
+        "open_issues": 89,
+        "language": "Assembly",
+        "license": "other",
+        "topics": [
+          "assembly",
+          "avx2",
+          "bare-metal",
+          "gpu",
+          "llm",
+          "machine-learning",
+          "nasm",
+          "nvidia",
+          "osdev",
+          "qwen",
+          "rtx3090",
+          "sass",
+          "transformer",
+          "x86-64"
+        ],
+        "created_at": "2026-11-25T07:28:51Z",
+        "pushed_at": "2026-12-28T22:07:05Z",
+        "category": "general",
+        "category_label": "AI 通用"
+      },
+      "filtered": false,
+      "total_score": 66.0,
+      "detail_scores": {
+        "popularity": 100,
+        "usability": 69.0,
+        "practicality": 59.0,
+        "freshness": 20
+      }
+    },
+    {
+      "name": "anomalyco/opencode-rune",
+      "type": "tool",
+      "platform": "GitHub",
+      "url": "https://github.com/anomalyco/opencode-rune",
+      "summary": "OpenCode (Rune) desktop client and embeddable Rune session crates (语言: Rust)",
+      "collected_on": "2026-12-28",
+      "popularity": {
+        "views": 2921,
+        "likes": 2921,
+        "comments": 199
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "simple",
+        "docs_quality": "medium",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "代码生成"
+        ],
+        "maturity": "stable"
+      },
+      "freshness": {
+        "publish_date": "2026-11-04T17:45:01"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "metadata": {
+        "stars": 2921,
+        "forks": 199,
+        "open_issues": 23,
+        "language": "Rust",
+        "license": "mit",
+        "topics": [],
+        "created_at": "2026-11-04T17:45:01Z",
+        "pushed_at": "2026-12-16T01:21:15Z",
+        "category": "ai-coding",
+        "category_label": "AI 编程界面与工具"
+      },
+      "filtered": false,
+      "total_score": 66.0,
+      "detail_scores": {
+        "popularity": 100,
+        "usability": 69.0,
+        "practicality": 59.0,
+        "freshness": 20
+      }
+    },
+    {
+      "name": "sarpstar/cinecode",
+      "type": "tool",
+      "platform": "GitHub",
+      "url": "https://github.com/sarpstar/cinecode",
+      "summary": "Films made with code. Short films, long YouTube videos, ads, explainers and music videos: an AI coding 智能体 writes the script, builds every frame in code, designs the sound and hands you an MP4. (语言...",
+      "collected_on": "2026-12-28",
+      "popularity": {
+        "views": 3673,
+        "likes": 3673,
+        "comments": 601
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "medium",
+        "docs_quality": "medium",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "AI Agent",
+          "视频生成",
+          "代码生成"
+        ],
+        "maturity": "stable"
+      },
+      "freshness": {
+        "publish_date": "2026-11-03T10:08:16"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "metadata": {
+        "stars": 3673,
+        "forks": 601,
+        "open_issues": 22,
+        "language": "Python",
+        "license": "mit",
+        "topics": [],
+        "created_at": "2026-11-03T10:08:16Z",
+        "pushed_at": "2026-12-08T19:58:14Z",
+        "category": "fun",
+        "category_label": "好玩的 AI 仓库"
+      },
+      "filtered": false,
+      "total_score": 64.75,
+      "detail_scores": {
+        "popularity": 100,
+        "usability": 60.0,
+        "practicality": 63.0,
+        "freshness": 20
+      }
+    },
+    {
+      "name": "iamajmeena/neonclipping",
+      "type": "tool",
+      "platform": "GitHub",
+      "url": "https://github.com/iamajmeena/neonclipping",
+      "summary": "Paste a link, get captioned 9:16 clips in ~2 min. Free, local, open-source clipping engine (audio-first, YouTube captions, local LLM). (语言: Python) [标签: ai-video-clipper, clipping, faster-whisper, ...",
+      "collected_on": "2026-12-25",
+      "popularity": {
+        "views": 3863,
+        "likes": 3863,
+        "comments": 283
+      },
+      "usability": {
+        "difficulty": "hard",
+        "deployment": "simple",
+        "docs_quality": "excellent",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "视频生成",
+          "音频处理"
+        ],
+        "maturity": "stable"
+      },
+      "freshness": {
+        "publish_date": "2026-11-19T10:00:43"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "metadata": {
+        "stars": 3863,
+        "forks": 283,
+        "open_issues": 103,
+        "language": "Python",
+        "license": "agpl-3.0",
+        "topics": [
+          "ai-video-clipper",
+          "clipping",
+          "faster-whisper",
+          "ffmpeg",
+          "gameplay-clipper",
+          "local-llm",
+          "ollama",
+          "open-source-video-editor",
+          "opusclip-alternative",
+          "shorts",
+          "twitch-clips",
+          "vertical-video",
+          "video",
+          "whisper",
+          "youtube-shorts-generator",
+          "yt-dlp"
+        ],
+        "created_at": "2026-11-19T10:00:43Z",
+        "pushed_at": "2026-12-06T05:57:51Z",
+        "category": "model",
+        "category_label": "模型 · 推理 · 训练"
+      },
+      "filtered": false,
+      "total_score": 64.75,
+      "detail_scores": {
+        "popularity": 100,
+        "usability": 62.0,
+        "practicality": 61.0,
+        "freshness": 20
+      }
+    },
+    {
+      "name": "scrolltide/ai-studio-skill",
+      "type": "tool",
+      "platform": "GitHub",
+      "url": "https://github.com/scrolltide/ai-studio-skill",
+      "summary": "Free Claude skill for websites that move when you scroll: scroll films, layered parallax, self-drawing paths. Built from the real source of Scrolltide builds and checked at scroll checkpoints on de...",
+      "collected_on": "2026-12-28",
+      "popularity": {
+        "views": 2174,
+        "likes": 2174,
+        "comments": 241
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "medium",
+        "docs_quality": "medium",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "AI Agent",
+          "代码生成"
+        ],
+        "maturity": "stable"
+      },
+      "freshness": {
+        "publish_date": "2026-11-23T15:23:25"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "metadata": {
+        "stars": 2174,
+        "forks": 241,
+        "open_issues": 4,
+        "language": "JavaScript",
+        "license": "other",
+        "topics": [
+          "agent-skills",
+          "ai-website-builder",
+          "anthropic",
+          "claude-code",
+          "claude-code-plugin",
+          "claude-skills",
+          "frame-sequence",
+          "frontend",
+          "landing-page",
+          "lenis",
+          "parallax",
+          "react",
+          "scroll-animation",
+          "scrollytelling",
+          "tailwindcss",
+          "vibe-coding",
+          "vite",
+          "web-design"
+        ],
+        "created_at": "2026-11-23T15:23:25Z",
+        "pushed_at": "2026-12-22T18:23:03Z",
+        "category": "fun",
+        "category_label": "好玩的 AI 仓库"
+      },
+      "filtered": false,
+      "total_score": 64.25,
+      "detail_scores": {
+        "popularity": 100,
+        "usability": 60.0,
+        "practicality": 61.0,
+        "freshness": 20
+      }
+    },
+    {
+      "name": "N1nEmAn/sapper-v2",
+      "type": "tool",
+      "platform": "GitHub",
+      "url": "https://github.com/N1nEmAn/sapper-v2",
+      "summary": "The first fruit of the Nüwa tree — an 自主 AI pentest legion (634-team champion, 8h unattended, 1B tokens beat 4.5B). Not just a tool: evolvable by design. Grow your own fruit on the Nüwa Foundation ...",
+      "collected_on": "2026-12-29",
+      "popularity": {
+        "views": 3241,
+        "likes": 3241,
+        "comments": 1549
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "medium",
+        "docs_quality": "medium",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "AI Agent",
+          "代码生成"
+        ],
+        "maturity": "stable"
+      },
+      "freshness": {
+        "publish_date": "2026-10-30T15:12:35"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "metadata": {
+        "stars": 3241,
+        "forks": 1549,
+        "open_issues": 5,
+        "language": "Python",
+        "license": "other",
+        "topics": [
+          "agentic-workflows",
+          "ai-agents",
+          "ai-security",
+          "autonomous-agents",
+          "claude-code",
+          "ctf",
+          "cybersecurity",
+          "fact-graph",
+          "llm",
+          "multi-agent",
+          "pentest",
+          "swarm-intelligence"
+        ],
+        "created_at": "2026-10-30T15:12:35Z",
+        "pushed_at": "2026-12-22T04:13:28Z",
+        "category": "general",
+        "category_label": "AI 通用"
+      },
+      "filtered": false,
+      "total_score": 64.25,
+      "detail_scores": {
+        "popularity": 100,
+        "usability": 60.0,
+        "practicality": 61.0,
+        "freshness": 20
+      }
+    },
+    {
+      "name": "kgmkm/muse-grok-x-search",
+      "type": "tool",
+      "platform": "GitHub",
+      "url": "https://github.com/kgmkm/muse-grok-x-search",
+      "summary": "kgmkm/muse-grok-x-search - GitHub 热门 AI 仓库",
+      "collected_on": "2026-12-28",
+      "popularity": {
+        "views": 780,
+        "likes": 780,
+        "comments": 98
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "medium",
+        "docs_quality": "medium",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "通用AI应用"
+        ],
+        "maturity": "stable"
+      },
+      "freshness": {
+        "publish_date": "2026-11-03T02:53:33"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "metadata": {
+        "stars": 780,
+        "forks": 98,
+        "open_issues": 1,
+        "language": "",
+        "license": "mit",
+        "topics": [],
+        "created_at": "2026-11-03T02:53:33Z",
+        "pushed_at": "2026-12-15T14:03:49Z",
+        "category": "grok",
+        "category_label": "Grok 使用"
+      },
+      "filtered": false,
+      "total_score": 63.75,
+      "detail_scores": {
+        "popularity": 100,
+        "usability": 60.0,
+        "practicality": 59.0,
+        "freshness": 20
+      }
+    },
+    {
+      "name": "RongleCat/grok-bot-anywhere",
+      "type": "tool",
+      "platform": "GitHub",
+      "url": "https://github.com/RongleCat/grok-bot-anywhere",
+      "summary": "Grok Bot Anywhere: Electron desktop client with macOS native composer and dynamic WeChat share destinations (语言: JavaScript)",
+      "collected_on": "2026-12-29",
+      "popularity": {
+        "views": 92,
+        "likes": 92,
+        "comments": 24
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "simple",
+        "docs_quality": "medium",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "通用AI应用"
+        ],
+        "maturity": "medium"
+      },
+      "freshness": {
+        "publish_date": "2026-10-29T10:35:11"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "metadata": {
+        "stars": 92,
+        "forks": 24,
+        "open_issues": 0,
+        "language": "JavaScript",
+        "license": "mit",
+        "topics": [],
+        "created_at": "2026-10-29T10:35:11Z",
+        "pushed_at": "2026-12-24T07:48:10Z",
+        "category": "grok",
+        "category_label": "Grok 使用"
+      },
+      "filtered": false,
+      "total_score": 63.75,
+      "detail_scores": {
+        "popularity": 100,
+        "usability": 69.0,
+        "practicality": 50.0,
+        "freshness": 20
+      }
+    },
+    {
+      "name": "zeekk0/OpenAmika",
+      "type": "tool",
+      "platform": "GitHub",
+      "url": "https://github.com/zeekk0/OpenAmika",
+      "summary": "OpenAmika: MekaHime's AI companion Amika, 开源. Live2D avatar, 实时 voice, long-term memory, OpenRouter or Ollama brain. (语言: Python) [标签: ai-companion, live2d, long-term-memory, mekahime, ollama]",
+      "collected_on": "2026-12-28",
+      "popularity": {
+        "views": 937,
+        "likes": 937,
+        "comments": 137
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "medium",
+        "docs_quality": "medium",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "语音识别"
+        ],
+        "maturity": "stable"
+      },
+      "freshness": {
+        "publish_date": "2026-11-03T17:47:08"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "metadata": {
+        "stars": 937,
+        "forks": 137,
+        "open_issues": 11,
+        "language": "Python",
+        "license": "other",
+        "topics": [
+          "ai-companion",
+          "live2d",
+          "long-term-memory",
+          "mekahime",
+          "ollama",
+          "openrouter",
+          "speech-recognition",
+          "text-to-speech"
+        ],
+        "created_at": "2026-11-03T17:47:08Z",
+        "pushed_at": "2026-12-24T09:34:26Z",
+        "category": "fun",
+        "category_label": "好玩的 AI 仓库"
+      },
+      "filtered": false,
+      "total_score": 63.75,
+      "detail_scores": {
+        "popularity": 100,
+        "usability": 60.0,
+        "practicality": 59.0,
+        "freshness": 20
+      }
+    },
+    {
+      "name": "unkwsr/open-aim",
+      "type": "tool",
+      "platform": "GitHub",
+      "url": "https://github.com/unkwsr/open-aim",
+      "summary": "VALORANT aim trainer with real maps, real gun recoil and movement accuracy. Practice the actual game. (语言: JavaScript)",
+      "collected_on": "2026-12-25",
+      "popularity": {
+        "views": 759,
+        "likes": 759,
+        "comments": 172
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "medium",
+        "docs_quality": "medium",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "通用AI应用"
+        ],
+        "maturity": "stable"
+      },
+      "freshness": {
+        "publish_date": "2026-10-23T19:34:09"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "metadata": {
+        "stars": 759,
+        "forks": 172,
+        "open_issues": 79,
+        "language": "JavaScript",
+        "license": "other",
+        "topics": [],
+        "created_at": "2026-10-23T19:34:09Z",
+        "pushed_at": "2026-12-24T22:53:12Z",
+        "category": "fun",
+        "category_label": "好玩的 AI 仓库"
+      },
+      "filtered": false,
+      "total_score": 63.75,
+      "detail_scores": {
+        "popularity": 100,
+        "usability": 60.0,
+        "practicality": 59.0,
+        "freshness": 20
+      }
+    },
+    {
+      "name": "shinyobjectz/raea",
+      "type": "tool",
+      "platform": "GitHub",
+      "url": "https://github.com/shinyobjectz/raea",
+      "summary": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows. (语言: TypeScript) [...",
+      "collected_on": "2026-12-28",
+      "popularity": {
+        "views": 6922,
+        "likes": 6922,
+        "comments": 554
+      },
+      "usability": {
+        "difficulty": "hard",
+        "deployment": "medium",
+        "docs_quality": "excellent",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "AI Agent",
+          "视频生成",
+          "代码生成"
+        ],
+        "maturity": "stable"
+      },
+      "freshness": {
+        "publish_date": "2026-10-18T18:08:48"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "metadata": {
+        "stars": 6922,
+        "forks": 554,
+        "open_issues": 9,
+        "language": "TypeScript",
+        "license": "other",
+        "topics": [
+          "3d",
+          "agent-skills",
+          "ai-agents",
+          "ai-video",
+          "bevy",
+          "claude-code",
+          "game-engine",
+          "gpu",
+          "linux",
+          "macos",
+          "motion-design",
+          "motion-graphics",
+          "react",
+          "rust",
+          "typescript",
+          "video-editing",
+          "video-rendering",
+          "wgpu",
+          "windows"
+        ],
+        "created_at": "2026-10-18T18:08:48Z",
+        "pushed_at": "2026-12-28T22:25:05Z",
+        "category": "media",
+        "category_label": "图像 / 视频 / 语音 / 音乐生成"
+      },
+      "filtered": false,
+      "total_score": 63.0,
+      "detail_scores": {
+        "popularity": 100,
+        "usability": 53.0,
+        "practicality": 63.0,
+        "freshness": 20
+      }
+    },
+    {
+      "name": "Wendystar0628/AI-All-Round-Bench",
+      "type": "tool",
+      "platform": "GitHub",
+      "url": "https://github.com/Wendystar0628/AI-All-Round-Bench",
+      "summary": "AI全能测评 | AI All-Round Bench: a 基准测试 suite evaluating AI coding 智能体s on 自主, 端到端 tasks under uniform conditions. Live: AI Decathlon (13 scored tasks in formal proof, performance engineering, algorith...",
+      "collected_on": "2026-12-25",
+      "popularity": {
+        "views": 772,
+        "likes": 772,
+        "comments": 20
+      },
+      "usability": {
+        "difficulty": "hard",
+        "deployment": "medium",
+        "docs_quality": "excellent",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "AI Agent",
+          "代码生成"
+        ],
+        "maturity": "stable"
+      },
+      "freshness": {
+        "publish_date": "2026-10-24T16:40:23"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "metadata": {
+        "stars": 772,
+        "forks": 20,
+        "open_issues": 3,
+        "language": "JavaScript",
+        "license": "mit",
+        "topics": [
+          "agentic-coding",
+          "ai-agents",
+          "ai-benchmark",
+          "benchmark",
+          "claude-code",
+          "codex",
+          "coding-agents",
+          "cuda",
+          "leaderboard",
+          "lean4",
+          "llm",
+          "llm-benchmark",
+          "llm-evaluation",
+          "threejs",
+          "webgpu"
+        ],
+        "created_at": "2026-10-24T16:40:23Z",
+        "pushed_at": "2026-12-28T22:03:29Z",
+        "category": "leaderboard",
+        "category_label": "AI 排行榜与评测"
+      },
+      "filtered": false,
+      "total_score": 62.5,
+      "detail_scores": {
+        "popularity": 100,
+        "usability": 53.0,
+        "practicality": 61.0,
+        "freshness": 20
+      }
+    },
+    {
+      "name": "robbin/grokbot-local-agent",
+      "type": "tool",
+      "platform": "GitHub",
+      "url": "https://github.com/robbin/grokbot-local-agent",
+      "summary": "Let Grok Bot hand heavy work to a local 智能体 (Pi) on its own computer, and get woken by webhook when tasks finish. (语言: JavaScript) [标签: ai-agent, automation, grok, local-agent, nodejs]",
+      "collected_on": "2026-12-28",
+      "popularity": {
+        "views": 105,
+        "likes": 105,
+        "comments": 12
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "medium",
+        "docs_quality": "medium",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "AI Agent",
+          "自动化"
+        ],
+        "maturity": "medium"
+      },
+      "freshness": {
+        "publish_date": "2026-10-18T08:23:15"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "metadata": {
+        "stars": 105,
+        "forks": 12,
+        "open_issues": 0,
+        "language": "JavaScript",
+        "license": "mit",
+        "topics": [
+          "ai-agent",
+          "automation",
+          "grok",
+          "local-agent",
+          "nodejs",
+          "pi-agent",
+          "telegram",
+          "webhook"
+        ],
+        "created_at": "2026-10-18T08:23:15Z",
+        "pushed_at": "2026-12-22T13:00:25Z",
+        "category": "grok",
+        "category_label": "Grok 使用"
+      },
+      "filtered": false,
+      "total_score": 62.0,
+      "detail_scores": {
+        "popularity": 100,
+        "usability": 60.0,
+        "practicality": 52.0,
+        "freshness": 20
+      }
+    },
+    {
+      "name": "JuneYaooo/rea-video",
+      "type": "tool",
+      "platform": "GitHub",
+      "url": "https://github.com/JuneYaooo/rea-video",
+      "summary": "Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. Breakdowns in the open VIDEO.md format. 逆向一切视频，逐个镜头看是拍的、AI 生成的还是代码做的，再告诉你怎么复刻；拆解结果按 VIDEO.md 格式输出。 (语言...",
+      "collected_on": "2026-12-28",
+      "popularity": {
+        "views": 22572,
+        "likes": 22572,
+        "comments": 3134
+      },
+      "usability": {
+        "difficulty": "hard",
+        "deployment": "medium",
+        "docs_quality": "medium",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "AI Agent",
+          "视频生成",
+          "代码生成"
+        ],
+        "maturity": "stable"
+      },
+      "freshness": {
+        "publish_date": "2026-10-29T16:15:01"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "metadata": {
+        "stars": 22572,
+        "forks": 3134,
+        "open_issues": 10,
+        "language": "Python",
+        "license": "apache-2.0",
+        "topics": [
+          "agent-skills",
+          "ai-video",
+          "aigc-detection",
+          "claude-code",
+          "codex",
+          "ffmpeg",
+          "prompt-engineering",
+          "remotion",
+          "reverse-engineering",
+          "short-video",
+          "shot-detection",
+          "subtitles",
+          "video-analysis",
+          "video-breakdown",
+          "video-editing",
+          "video-generation",
+          "videomd",
+          "vlm"
+        ],
+        "created_at": "2026-10-29T16:15:01Z",
+        "pushed_at": "2026-12-28T17:20:18Z",
+        "category": "media",
+        "category_label": "图像 / 视频 / 语音 / 音乐生成"
+      },
+      "filtered": false,
+      "total_score": 60.75,
+      "detail_scores": {
+        "popularity": 100,
+        "usability": 44.0,
+        "practicality": 63.0,
+        "freshness": 20
+      }
+    },
+    {
+      "name": "janestreet/agent_skills",
+      "type": "tool",
+      "platform": "GitHub",
+      "url": "https://github.com/janestreet/agent_skills",
+      "summary": "智能体 skills",
+      "collected_on": "2026-12-28",
+      "popularity": {
+        "views": 22096,
+        "likes": 22096,
+        "comments": 1558
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "medium",
+        "docs_quality": "poor",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "AI Agent"
+        ],
+        "maturity": "stable"
+      },
+      "freshness": {
+        "publish_date": "2026-11-03T16:50:21"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "metadata": {
+        "stars": 22096,
+        "forks": 1558,
+        "open_issues": 6,
+        "language": "",
+        "license": "mit",
+        "topics": [],
+        "created_at": "2026-11-03T16:50:21Z",
+        "pushed_at": "2026-11-30T15:10:47Z",
+        "category": "agent",
+        "category_label": "AI Agent 与 MCP"
+      },
+      "filtered": false,
+      "total_score": 60.75,
+      "detail_scores": {
+        "popularity": 100,
+        "usability": 48.0,
         "practicality": 59.0,
         "freshness": 20
       }
