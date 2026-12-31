@@ -1,41 +1,6 @@
 {
   "selected_items": [
     {
-      "name": "中科慧远亮相WAIC2026：AI重构工业质检，发布L1-L4分级体系",
-      "url": "https://baijiahao.baidu.com/s?id=1871212725357181284&wfr=spider&for=pc",
-      "date": "2026-10-24T08:15:19.910928",
-      "platform": "雷锋网",
-      "type": "news"
-    },
-    {
-      "name": "首个轮胎AI质检智能体发布，缺陷检出率近100%",
-      "url": "https://m.lenovo.com.cn/wiki/article-48746.html",
-      "date": "2026-10-25T07:32:56.011927",
-      "platform": "联想",
-      "type": "news"
-    },
-    {
-      "name": "海康机器人全阵容登陆德国VISION 2026，2D/3D视觉与智能相机新品亮相",
-      "url": "https://www.chinaagv.com/news/detail/202610/37345.html",
-      "date": "2026-10-25T07:32:56.011927",
-      "platform": "海康机器人",
-      "type": "news"
-    },
-    {
-      "name": "国产大模型落地工业质检，机器视觉缺陷检出率突破99.7%",
-      "url": "https://news.sohu.com/a/1085576931_122955102",
-      "date": "2026-10-25T07:32:56.011927",
-      "platform": "搜狐",
-      "type": "news"
-    },
-    {
-      "name": "YOLO + 视觉大模型级联质检架构：误报率从25%压到3%",
-      "url": "https://xunsdai.blog.csdn.net/article/details/166467878",
-      "date": "2026-10-25T07:32:56.011927",
-      "platform": "CSDN",
-      "type": "tutorial"
-    },
-    {
       "name": "具身智能大脑路线之争：世界模型、VLA与类脑架构的公司分布",
       "url": "https://www.ithome.com/1/016/522.htm",
       "date": "2026-10-25T07:32:56.011927",
@@ -2159,6 +2124,236 @@
       "selected_on": "2026-12-30",
       "title_zh": "个元科技发布 DeteX AI 智能相机，把五类视觉工具集成到产线工位",
       "summary_zh": "新华报业网 12 月 28 日消息，个元科技（UnitX）面向中国市场发布 DeteX AI 智能相机，将成像、AI 模型推理与结果输出集成在紧凑机身内，一台设备涵盖 AI 分割、尺寸测量、AI 分类、AI OCR 字符识别与读码、AI 计数五类工具，可用于汽车零部件漏装检查、医疗器械几何尺寸核验、包装批号条码校验及 PCBA 元器件错漏反与外观缺陷检测。相机支持 800 万像素成像与 70 TOPS 端侧算力，图像无需上云；现场人员通过浏览器引导式配置，典型任务约 1 分钟完成基础设置，内置预训练模型仅需 5 张样本即可训练，并支持 EtherNet/IP、PROFINET、TCP/IP 向 PLC 输出结果及多相机集中管理与项目复用。该产品填补了低成本基础传感器与重型 AI 视觉系统之间的空白，缩短产线增设 AI 质检工位的部署周期。"
+    },
+    {
+      "name": "量子位：清华类脑团队发布时空稀疏视觉大模型 XeeAGI-Vision，4K 下视觉 Token 省近九成",
+      "type": "news",
+      "platform": "量子位",
+      "url": "https://www.qbitai.com/2026/12/520348.html",
+      "summary": "12 月 31 日，孵化自清华大学类脑计算研究中心的晰见科技推出 XeeAGI-Vision 及实时电脑操作智能体 Xeedive。模型以时间差分与空间差分做时空稀疏采样，只对变化区域和关键细节高频、细粒度编码，原生支持 4K 30FPS 视频理解：21 项视频评测平均 66.6 分、开源第一，高帧率运动理解、时序定位与三维空间理解居首；4K 下视觉 Token 从 14080 降至 1478，首 Token 延迟 116 毫秒。XeeAGI 系列计划后续在 Hugging Face 开源，为降低实时视觉算力成本提供了新路径。",
+      "collected_on": "2027-01-01",
+      "popularity": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0
+      },
+      "usability": {
+        "difficulty": "easy",
+        "deployment": "simple",
+        "docs_quality": "medium",
+        "requires_coding": false
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "视觉资讯"
+        ],
+        "maturity": "stable"
+      },
+      "freshness": {
+        "publish_date": "2026-12-31T00:00:00"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "filtered": false,
+      "total_score": 55.0,
+      "detail_scores": {
+        "popularity": 0.0,
+        "usability": 81.0,
+        "practicality": 59.0,
+        "freshness": 100
+      },
+      "selected_on": "2027-01-01",
+      "title_zh": "量子位：清华类脑团队发布时空稀疏视觉大模型 XeeAGI-Vision，4K 下视觉 Token 省近九成",
+      "summary_zh": "12 月 31 日，孵化自清华大学类脑计算研究中心的晰见科技推出 XeeAGI-Vision 及实时电脑操作智能体 Xeedive。模型以时间差分与空间差分做时空稀疏采样，只对变化区域和关键细节高频、细粒度编码，原生支持 4K 30FPS 视频理解：21 项视频评测平均 66.6 分、开源第一，高帧率运动理解、时序定位与三维空间理解居首；4K 下视觉 Token 从 14080 降至 1478，首 Token 延迟 116 毫秒。XeeAGI 系列计划后续在 Hugging Face 开源，为降低实时视觉算力成本提供了新路径。"
+    },
+    {
+      "name": "机器之心：Meta 发布 RoLT，用标准 VLM 刷新 VLA 机器人学习范式",
+      "type": "news",
+      "platform": "163.com",
+      "url": "https://www.163.com/dy/article/LFG8FMEM0511AQHO.html",
+      "summary": "12 月 31 日机器之心报道 Meta 的 RoLT（Robot Learning with Text）研究：标准视觉语言模型配合稀疏动作表示与多帧历史即可实现实时机器人控制，无需动作头、特殊动作 token 或专用损失，在 LIBERO 达 99.1%、RoboTwin 2.0 达 88.9%、RoboCasa GR-1 达 61.0%，超越同期 SOTA VLA。该工作主张 System-1 与 System-2 都可回归通用 VLM，简化具身基础模型构建并与视觉语言预训练统一，代码已开源于 facebookresearch/RoLT。",
+      "collected_on": "2027-01-01",
+      "popularity": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0
+      },
+      "usability": {
+        "difficulty": "easy",
+        "deployment": "simple",
+        "docs_quality": "medium",
+        "requires_coding": false
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "视觉资讯"
+        ],
+        "maturity": "stable"
+      },
+      "freshness": {
+        "publish_date": "2026-12-31T00:00:00"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "filtered": false,
+      "total_score": 55.0,
+      "detail_scores": {
+        "popularity": 0.0,
+        "usability": 81.0,
+        "practicality": 59.0,
+        "freshness": 100
+      },
+      "selected_on": "2027-01-01",
+      "title_zh": "机器之心：Meta 发布 RoLT，用标准 VLM 刷新 VLA 机器人学习范式",
+      "summary_zh": "12 月 31 日机器之心报道 Meta 的 RoLT（Robot Learning with Text）研究：标准视觉语言模型配合稀疏动作表示与多帧历史即可实现实时机器人控制，无需动作头、特殊动作 token 或专用损失，在 LIBERO 达 99.1%、RoboTwin 2.0 达 88.9%、RoboCasa GR-1 达 61.0%，超越同期 SOTA VLA。该工作主张 System-1 与 System-2 都可回归通用 VLM，简化具身基础模型构建并与视觉语言预训练统一，代码已开源于 facebookresearch/RoLT。"
+    },
+    {
+      "name": "机器之心：MAGI-2 正式开源，4800 亿参数音画同步视频模型权重与推理代码开放",
+      "type": "news",
+      "platform": "机器之心",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-30-5",
+      "summary": "12 月 29 日 Sand.ai 开放 MAGI-2 基础模型权重及推理代码，机器之心于 12 月 30 日报道。该模型总参数 4800 亿、单次推理激活约 270 亿，BF16 主权重约 965 GB，支持多模态参考与音画同步生成；此前其 MagiAttention 已被英伟达 NeMoAutoModel 集成、并被 MiniMax 用于训练框架。开放权重让推理加速与视频生成研究不必从零训练，标志着前沿视频模型进入更开放的生态竞争阶段。",
+      "collected_on": "2027-01-01",
+      "popularity": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0
+      },
+      "usability": {
+        "difficulty": "easy",
+        "deployment": "simple",
+        "docs_quality": "medium",
+        "requires_coding": false
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "视觉资讯"
+        ],
+        "maturity": "stable"
+      },
+      "freshness": {
+        "publish_date": "2026-12-30T00:00:00"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "filtered": false,
+      "total_score": 51.0,
+      "detail_scores": {
+        "popularity": 0.0,
+        "usability": 81.0,
+        "practicality": 59.0,
+        "freshness": 80
+      },
+      "selected_on": "2027-01-01",
+      "title_zh": "机器之心：MAGI-2 正式开源，4800 亿参数音画同步视频模型权重与推理代码开放",
+      "summary_zh": "12 月 29 日 Sand.ai 开放 MAGI-2 基础模型权重及推理代码，机器之心于 12 月 30 日报道。该模型总参数 4800 亿、单次推理激活约 270 亿，BF16 主权重约 965 GB，支持多模态参考与音画同步生成；此前其 MagiAttention 已被英伟达 NeMoAutoModel 集成、并被 MiniMax 用于训练框架。开放权重让推理加速与视频生成研究不必从零训练，标志着前沿视频模型进入更开放的生态竞争阶段。"
+    },
+    {
+      "name": "雷峰网：662 页、3049 篇文献的空间智能全景研究手册发布",
+      "type": "news",
+      "platform": "雷峰网",
+      "url": "https://www.leiphone.com/category/academic/503Ep6AHRam3f5Il.html",
+      "summary": "12 月 30 日雷峰网报道，牛津大学、新加坡国立大学、斯坦福大学、MIT、微软研究院等机构学者在 arXiv 发布 662 页综述《Spatial Intelligence: Foundations, Architectures, Methodologies, Applications and Challenges》，以空间表征为主线梳理七十余年演进，涵盖三维视觉、世界模型、具身智能与 AR/VR 等应用，整理 3049 篇文献、574 个数据集与基准、124 个工具平台及 104 项代表成果并提供配套检索网站。它为三维视觉与空间智能研究者提供了系统化的资料索引与统一框架参考。",
+      "collected_on": "2027-01-01",
+      "popularity": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0
+      },
+      "usability": {
+        "difficulty": "easy",
+        "deployment": "simple",
+        "docs_quality": "medium",
+        "requires_coding": false
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "视觉资讯"
+        ],
+        "maturity": "stable"
+      },
+      "freshness": {
+        "publish_date": "2026-12-30T00:00:00"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "filtered": false,
+      "total_score": 51.0,
+      "detail_scores": {
+        "popularity": 0.0,
+        "usability": 81.0,
+        "practicality": 59.0,
+        "freshness": 80
+      },
+      "selected_on": "2027-01-01",
+      "title_zh": "雷峰网：662 页、3049 篇文献的空间智能全景研究手册发布",
+      "summary_zh": "12 月 30 日雷峰网报道，牛津大学、新加坡国立大学、斯坦福大学、MIT、微软研究院等机构学者在 arXiv 发布 662 页综述《Spatial Intelligence: Foundations, Architectures, Methodologies, Applications and Challenges》，以空间表征为主线梳理七十余年演进，涵盖三维视觉、世界模型、具身智能与 AR/VR 等应用，整理 3049 篇文献、574 个数据集与基准、124 个工具平台及 104 项代表成果并提供配套检索网站。它为三维视觉与空间智能研究者提供了系统化的资料索引与统一框架参考。"
+    },
+    {
+      "name": "量子位：速腾聚创发布原生 RGB-D 空间相机 SC1，打通具身数采、三维重建与本体感知",
+      "type": "news",
+      "platform": "163.com",
+      "url": "https://www.163.com/dy/article/LFE61HQN0511DSSR.html",
+      "summary": "12 月 30 日量子位报道，速腾聚创发布空间相机 SC1：鸡蛋大小、典型功耗不超过 5 瓦，以 30 帧/秒输出像素级对齐的彩色图像与实测深度，全局测距精度 5mm 并同步记录运动信息，已进入硅谷多家 AI 企业供应链。头戴可采集第一视角手部三维轨迹，工位周围布设 2 至 8 台可实时融合点云做无标记动捕，也可扫描现场结合 3DGS 重建带真实尺度的仿真工位，配合开源的 RoboCap LiDAR-100 数据集缓解高质量三维真值数据稀缺与 Sim2Real 感知偏差问题。",
+      "collected_on": "2027-01-01",
+      "popularity": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0
+      },
+      "usability": {
+        "difficulty": "easy",
+        "deployment": "simple",
+        "docs_quality": "medium",
+        "requires_coding": false
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "视觉资讯"
+        ],
+        "maturity": "stable"
+      },
+      "freshness": {
+        "publish_date": "2026-12-30T00:00:00"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "filtered": false,
+      "total_score": 51.0,
+      "detail_scores": {
+        "popularity": 0.0,
+        "usability": 81.0,
+        "practicality": 59.0,
+        "freshness": 80
+      },
+      "selected_on": "2027-01-01",
+      "title_zh": "量子位：速腾聚创发布原生 RGB-D 空间相机 SC1，打通具身数采、三维重建与本体感知",
+      "summary_zh": "12 月 30 日量子位报道，速腾聚创发布空间相机 SC1：鸡蛋大小、典型功耗不超过 5 瓦，以 30 帧/秒输出像素级对齐的彩色图像与实测深度，全局测距精度 5mm 并同步记录运动信息，已进入硅谷多家 AI 企业供应链。头戴可采集第一视角手部三维轨迹，工位周围布设 2 至 8 台可实时融合点云做无标记动捕，也可扫描现场结合 3DGS 重建带真实尺度的仿真工位，配合开源的 RoboCap LiDAR-100 数据集缓解高质量三维真值数据稀缺与 Sim2Real 感知偏差问题。"
     }
   ],
   "pending_items": [
