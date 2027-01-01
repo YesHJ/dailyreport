@@ -1,318 +1,6 @@
 {
   "selected_items": [
     {
-      "name": "beita6969/BaseRSI",
-      "type": "tool",
-      "platform": "GitHub",
-      "url": "https://github.com/beita6969/BaseRSI",
-      "summary": "BaseRSI: Recursive Self-Improvement of a Base 视觉语言模型 via 训练-Free Harness Internalization (语言: Python)",
-      "collected_on": "2026-12-08",
-      "popularity": {
-        "views": 67,
-        "likes": 67,
-        "comments": 12
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "medium",
-        "docs_quality": "excellent",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "视觉语言模型"
-        ],
-        "maturity": "medium"
-      },
-      "freshness": {
-        "publish_date": "2026-11-18T09:23:30"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "metadata": {
-        "stars": 67,
-        "forks": 12,
-        "open_issues": 0,
-        "language": "Python",
-        "license": "",
-        "topics": [],
-        "created_at": "2026-11-18T09:23:30Z",
-        "pushed_at": "2026-11-30T04:03:33Z"
-      },
-      "filtered": false,
-      "total_score": 71.75,
-      "detail_scores": {
-        "popularity": 100,
-        "usability": 69.0,
-        "practicality": 50.0,
-        "freshness": 60
-      },
-      "selected_on": "2026-12-08",
-      "title_zh": "BaseRSI：无需训练地让基座视觉语言模型自我改进并内化 Harness",
-      "summary_zh": "BaseRSI 让基座视觉语言模型自行提出提示与图像视图改进，再用无梯度权重编辑把收益写入模型，最终无需外部 harness 即可直接回答原始视觉语言请求。"
-    },
-    {
-      "name": "tuanminh26596/Genshin-helper",
-      "type": "tool",
-      "platform": "GitHub",
-      "url": "https://github.com/tuanminh26596/Genshin-helper",
-      "summary": "100% passive 计算机视觉 map sync, 60 fps Live Radar, M-Map route overlay & 360° Mini-HUD for Genshin Impact — HoYoLAB, AppSample & Kongying Tavern (Pure Rust + MV3 Extension) (语言: Rust) [标签: appsample, ...",
-      "collected_on": "2026-12-08",
-      "popularity": {
-        "views": 63,
-        "likes": 63,
-        "comments": 13
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "medium",
-        "docs_quality": "excellent",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "机器视觉应用"
-        ],
-        "maturity": "medium"
-      },
-      "freshness": {
-        "publish_date": "2026-11-20T18:40:53"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "metadata": {
-        "stars": 63,
-        "forks": 13,
-        "open_issues": 3,
-        "language": "Rust",
-        "license": "mit",
-        "topics": [
-          "appsample",
-          "chrome-extension",
-          "computer-vision",
-          "firefox-extension",
-          "genshin-impact",
-          "hoyolab",
-          "interactive-map",
-          "overlay",
-          "rust",
-          "windows"
-        ],
-        "created_at": "2026-11-20T18:40:53Z",
-        "pushed_at": "2026-12-07T20:28:42Z"
-      },
-      "filtered": false,
-      "total_score": 71.75,
-      "detail_scores": {
-        "popularity": 100,
-        "usability": 69.0,
-        "practicality": 50.0,
-        "freshness": 60
-      },
-      "selected_on": "2026-12-08",
-      "title_zh": "Genshin-Helper：纯视觉的游戏地图同步与实时导航叠层",
-      "summary_zh": "该项目用纯 Rust 实现被动计算机视觉定位，不读取游戏内存，提供 60fps 实时雷达、地图路线叠加与 360° 小地图 HUD。"
-    },
-    {
-      "name": "hokindeng/omni-reason",
-      "type": "tool",
-      "platform": "GitHub",
-      "url": "https://github.com/hokindeng/omni-reason",
-      "summary": "Omni-Reason: one 视频 模型, 300+ 计算机视觉 tasks (语言: Python)",
-      "collected_on": "2026-12-08",
-      "popularity": {
-        "views": 435,
-        "likes": 435,
-        "comments": 15
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "medium",
-        "docs_quality": "medium",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "视频理解"
-        ],
-        "maturity": "medium"
-      },
-      "freshness": {
-        "publish_date": "2026-11-25T15:16:47"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "metadata": {
-        "stars": 435,
-        "forks": 15,
-        "open_issues": 3,
-        "language": "Python",
-        "license": "apache-2.0",
-        "topics": [],
-        "created_at": "2026-11-25T15:16:47Z",
-        "pushed_at": "2026-12-01T13:02:30Z"
-      },
-      "filtered": false,
-      "total_score": 69.5,
-      "detail_scores": {
-        "popularity": 100,
-        "usability": 60.0,
-        "practicality": 50.0,
-        "freshness": 60
-      },
-      "selected_on": "2026-12-08",
-      "title_zh": "Omni-Reason-1：用一个视频模型处理 300 多种计算机视觉任务",
-      "summary_zh": "Omni-Reason 将目标跟踪、视频修复编辑、视觉约束推理和目标动作预测统一为视频到视频接口，开源 340 类任务数据、基准与训练代码；主评测通过 101/170 类任务。"
-    },
-    {
-      "name": "google-research/x-as-policies",
-      "type": "tool",
-      "platform": "GitHub",
-      "url": "https://github.com/google-research/x-as-policies",
-      "summary": "Official codebase for \"Toward Agentic 机器人: A Large-Scale Study of Harness Design for Robot-Use Agents\" (arXiv:2611.34778) — X-Harness, a modular policy-harness 框架 and 评估 suite across 8 simulation 基...",
-      "collected_on": "2026-12-08",
-      "popularity": {
-        "views": 92,
-        "likes": 92,
-        "comments": 2
-      },
-      "usability": {
-        "difficulty": "hard",
-        "deployment": "medium",
-        "docs_quality": "excellent",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "视觉语言模型",
-          "视觉-语言-动作",
-          "机器人视觉"
-        ],
-        "maturity": "medium"
-      },
-      "freshness": {
-        "publish_date": "2026-11-08T05:32:13"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "metadata": {
-        "stars": 92,
-        "forks": 2,
-        "open_issues": 0,
-        "language": "Python",
-        "license": "apache-2.0",
-        "topics": [
-          "agentic-robotics",
-          "embodied-ai",
-          "harness-engineering",
-          "manipulation",
-          "robot-learning",
-          "robotics",
-          "vision-language-action",
-          "vla",
-          "vlm",
-          "x-harness"
-        ],
-        "created_at": "2026-11-08T05:32:13Z",
-        "pushed_at": "2026-12-07T04:50:17Z"
-      },
-      "filtered": false,
-      "total_score": 68.75,
-      "detail_scores": {
-        "popularity": 100,
-        "usability": 53.0,
-        "practicality": 54.0,
-        "freshness": 60
-      },
-      "selected_on": "2026-12-08",
-      "title_zh": "X-Harness：47 万次机器人实验总结的 VLA 外层工程",
-      "summary_zh": "Google Research 开源 X-Harness，用视觉语言模型生成可审计策略代码，调度冻结的 VLA/WAM、感知工具和 3D 动作；8 个基准 267 项任务中最高提升 42.8 个百分点。"
-    },
-    {
-      "name": "InSync-robotics/InSync",
-      "type": "tool",
-      "platform": "GitHub",
-      "url": "https://github.com/InSync-robotics/InSync",
-      "summary": "Code release for \"InSync: Aligning System 1 and System 2 in Agentic 机器人 via 强化学习\" (语言: Python) [标签: agentic-robotics, computer-vision, reinforcement-learning, vision-language-action, vision-languag...",
-      "collected_on": "2026-12-08",
-      "popularity": {
-        "views": 64,
-        "likes": 64,
-        "comments": 4
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "medium",
-        "docs_quality": "medium",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "视觉语言模型",
-          "机器人视觉"
-        ],
-        "maturity": "medium"
-      },
-      "freshness": {
-        "publish_date": "2026-11-29T16:28:59"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "metadata": {
-        "stars": 64,
-        "forks": 4,
-        "open_issues": 1,
-        "language": "Python",
-        "license": "apache-2.0",
-        "topics": [
-          "agentic-robotics",
-          "computer-vision",
-          "reinforcement-learning",
-          "vision-language-action",
-          "vision-language-model",
-          "world-action-model"
-        ],
-        "created_at": "2026-11-29T16:28:59Z",
-        "pushed_at": "2026-12-04T18:21:27Z"
-      },
-      "filtered": false,
-      "total_score": 65.39,
-      "detail_scores": {
-        "popularity": 84.64,
-        "usability": 60.0,
-        "practicality": 52.0,
-        "freshness": 60
-      },
-      "selected_on": "2026-12-08",
-      "title_zh": "InSync：用强化学习对齐机器人 System 2 规划与 System 1 执行",
-      "summary_zh": "InSync 用世界状态验证器惩罚规划与执行不一致，在 EB-ALFRED 上以 Qwen3.5-4B 取得 83.7% 成功率、规划不一致率 2.18，并支持冻结 π0.5 与 Cosmos3 作为底层策略。"
-    },
-    {
       "name": "kyutai-labs/reki",
       "type": "tool",
       "platform": "GitHub",
@@ -3326,6 +3014,379 @@
       "selected_on": "2027-01-01",
       "title_zh": "RoLT：用标准视觉语言模型以文本输出实现机器人学习",
       "summary_zh": "RoLT（Robot Learning with Text）是 Meta 研究团队（arXiv:2612.30082）官方开源的机器人学习实现，核心结论是机器人学习只需标准视觉语言模型加文本输出，无论是 System-1 的实时控制还是 System-2 的规划策略，都不必依赖专用 VLA 架构：无需动作头或专家模块、特殊动作 token、动作归一化、复杂损失、重型数据增强或独立的 VLA 预训练。方法关键在于稀疏动作表示与多帧历史输入，从而把动作建模统一回视觉语言建模框架。仓库给出 LIBERO、RoboTwin 2.0、RoboCasa GR-1 三套基准的一键训练与评测脚本（scripts/train.sh、scripts/eval.sh），报告成功率分别为 99.1%、88.9%、61.0%，均超过同期 SOTA VLA；代码为 CC BY-NC 4.0，模型权重标注即将发布。它之所以值得关注，是因为在统一、公平的开源对比下简化了具身基础模型构建，并让视觉感知与机器人操作可在同一 VLM 预训练体系内扩展，对 VLA 路线提出了有力挑战。"
+    },
+    {
+      "name": "tensorforger/ComfyUI-Steppe",
+      "type": "tool",
+      "platform": "GitHub",
+      "url": "https://github.com/tensorforger/ComfyUI-Steppe",
+      "summary": "Generative latent upscaler for ComfyUI: 2×/4× image and 视频 upscaling and 2× frame rate in Wan 2.1 / Qwen-Image latent space. One step, decoded directly by the VAE, no second sampling pass. (语言: Pyt...",
+      "collected_on": "2026-12-30",
+      "popularity": {
+        "views": 305,
+        "likes": 305,
+        "comments": 22
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "medium",
+        "docs_quality": "excellent",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "超分辨率",
+          "视频理解"
+        ],
+        "maturity": "medium"
+      },
+      "freshness": {
+        "publish_date": "2026-11-21T01:26:14"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "metadata": {
+        "description": "Generative latent upscaler for ComfyUI: 2×/4× image and video upscaling and 2× frame rate in Wan 2.1 / Qwen-Image latent space. One step, decoded directly by the VAE, no second sampling pass.",
+        "stars": 305,
+        "forks": 22,
+        "open_issues": 0,
+        "language": "Python",
+        "license": "mit",
+        "topics": [
+          "comfyui",
+          "comfyui-custom-nodes",
+          "comfyui-nodes",
+          "frame-interpolation",
+          "image-upscaling",
+          "krea",
+          "latent-upscaler",
+          "super-resolution",
+          "upscaler",
+          "video-super-resolution",
+          "video-upscaling",
+          "wan",
+          "wan2-1"
+        ],
+        "created_at": "2026-11-21T01:26:14Z",
+        "pushed_at": "2026-12-26T13:01:55Z",
+        "category": "super-resolution",
+        "category_label": "超分辨率"
+      },
+      "filtered": false,
+      "total_score": 64.25,
+      "detail_scores": {
+        "popularity": 100,
+        "usability": 69.0,
+        "practicality": 52.0,
+        "freshness": 20
+      },
+      "selected_on": "2027-01-02",
+      "title_zh": "ComfyUI-Steppe：ComfyUI 潜空间生成式放大与视频补帧节点",
+      "summary_zh": "面向 ComfyUI 的生成式潜空间放大器，可在 Wan 2.1、Qwen-Image 等潜空间中对图像与视频做 2×/4× 空间放大（repeats 重复可达 8×），并对视频做 2× 帧率提升；一步放大后直接由 VAE 解码，无需二次高分辨率扩散采样。2.1 版默认 Recursive 500M 模型，配合 AyVAE-2D 与 11 个潜空间翻译器覆盖 FLUX、SDXL、SD 3.5、MiniMax-H3 等生成器，支持 RGBA 透明通道与独立 Python 包。其在潜空间生成缺失细节而非像素插值，官方测得 4× patch FID 由 13.621 降至 6.968，大幅降低高清化与视频超分补帧成本；但文字、小脸等细节可能被重绘。"
+    },
+    {
+      "name": "ben-dlwlrma/DRA-Pillars",
+      "type": "tool",
+      "platform": "GitHub",
+      "url": "https://github.com/ben-dlwlrma/DRA-Pillars",
+      "summary": "Code and KITTI results for DRA-Pillars, a study of pillar-based LiDAR 三维 检测 (JEI 2026). (语言: Python) [标签: 3d-object-detection, autonomous-driving, kitti, lidar, paddlepaddle]",
+      "collected_on": "2026-12-30",
+      "popularity": {
+        "views": 67,
+        "likes": 67,
+        "comments": 0
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "medium",
+        "docs_quality": "excellent",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "自动驾驶",
+          "激光雷达感知",
+          "目标检测"
+        ],
+        "maturity": "medium"
+      },
+      "freshness": {
+        "publish_date": "2026-12-21T00:36:23"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "metadata": {
+        "description": "Code and KITTI results for DRA-Pillars, a study of pillar-based LiDAR 3D detection (JEI 2026).",
+        "stars": 67,
+        "forks": 0,
+        "open_issues": 0,
+        "language": "Python",
+        "license": "apache-2.0",
+        "topics": [
+          "3d-object-detection",
+          "autonomous-driving",
+          "kitti",
+          "lidar",
+          "paddlepaddle",
+          "point-cloud",
+          "pointpillars",
+          "reproducible-research"
+        ],
+        "created_at": "2026-12-21T00:36:23Z",
+        "pushed_at": "2026-12-28T11:35:54Z",
+        "category": "object-detection",
+        "category_label": "目标检测"
+      },
+      "filtered": false,
+      "total_score": 63.05,
+      "detail_scores": {
+        "popularity": 67.67,
+        "usability": 69.0,
+        "practicality": 54.0,
+        "freshness": 60
+      },
+      "selected_on": "2027-01-02",
+      "title_zh": "DRA-Pillars：基于柱状体素的激光雷达三维检测研究代码",
+      "summary_zh": "发布 DRA-Pillars 的实现代码与 KITTI 数据集上的结果，面向基于 pillar 表示的激光雷达三维目标检测研究（JEI 2026）。可用于自动驾驶点云感知算法的复现与结果对照，项目使用 Python 与 PaddlePaddle。"
+    },
+    {
+      "name": "sunmodza/picgrep",
+      "type": "tool",
+      "platform": "GitHub",
+      "url": "https://github.com/sunmodza/picgrep",
+      "summary": "Grep for local images in Rust — search by objects, layout, OCR & CLIP for terminals and AI agents. (语言: Rust) [标签: agent-skills, ai-agents, claude-code, cli, clip]",
+      "collected_on": "2027-01-02",
+      "popularity": {
+        "views": 420,
+        "likes": 420,
+        "comments": 13
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "simple",
+        "docs_quality": "excellent",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "文字识别",
+          "数据集"
+        ],
+        "maturity": "medium"
+      },
+      "freshness": {
+        "publish_date": "2026-12-29T18:36:56"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "metadata": {
+        "description": "Grep for local images in Rust — search by objects, layout, OCR & CLIP for terminals and AI agents.",
+        "stars": 420,
+        "forks": 13,
+        "open_issues": 2,
+        "language": "Rust",
+        "license": "mit",
+        "topics": [
+          "agent-skills",
+          "ai-agents",
+          "claude-code",
+          "cli",
+          "clip",
+          "computer-vision",
+          "dataset-curation",
+          "developer-tools",
+          "gemini-cli-extension",
+          "grep",
+          "image-search",
+          "mcp",
+          "mcp-server",
+          "model-context-protocol",
+          "ocr",
+          "onnx",
+          "playwright",
+          "rust",
+          "semantic-search",
+          "yolo"
+        ],
+        "created_at": "2026-12-29T18:36:56Z",
+        "pushed_at": "2027-01-01T18:28:41Z",
+        "category": "ocr-doc",
+        "category_label": "OCR 与文档解析"
+      },
+      "filtered": false,
+      "total_score": 78.5,
+      "detail_scores": {
+        "popularity": 100,
+        "usability": 78.0,
+        "practicality": 52.0,
+        "freshness": 80
+      },
+      "selected_on": "2027-01-02",
+      "title_zh": "picgrep：本地图片内容检索命令行工具",
+      "summary_zh": "用 Rust 编写的本地图片检索工具，支持按物体、版面布局、OCR 文字和 CLIP 语义在终端中搜索图片。面向命令行与 AI 智能体工作流，也可用于视觉数据集的整理与筛选。"
+    },
+    {
+      "name": "AlibabaResearch/SparkDiffusion",
+      "type": "tool",
+      "platform": "GitHub",
+      "url": "https://github.com/AlibabaResearch/SparkDiffusion",
+      "summary": "Unified acceleration for 视频 and streaming audio-visual 生成. SparkDiffusion: RoLA × CrossDistill × FP8, up to 265× on Wan. SparkStreamer: 33B MiniMax-H3 streaming 视频 + stereo audio on RTX 5090. (语言: ...",
+      "collected_on": "2027-01-01",
+      "popularity": {
+        "views": 616,
+        "likes": 616,
+        "comments": 67
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "medium",
+        "docs_quality": "excellent",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "多模态",
+          "视频理解"
+        ],
+        "maturity": "stable"
+      },
+      "freshness": {
+        "publish_date": "2026-12-17T04:48:23"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "metadata": {
+        "description": "Unified acceleration for video and streaming audio-visual generation. SparkDiffusion: RoLA × CrossDistill × FP8, up to 265× on Wan. SparkStreamer: 33B MiniMax-H3 streaming video + stereo audio on RTX 5090.",
+        "stars": 616,
+        "forks": 67,
+        "open_issues": 0,
+        "language": "Python",
+        "license": "apache-2.0",
+        "topics": [
+          "comfyui",
+          "diffusion-models",
+          "efficient-inference",
+          "fp8",
+          "generative-ai",
+          "image-to-video",
+          "inference-optimization",
+          "model-acceleration",
+          "multimodal",
+          "sparse-attention",
+          "step-distillation",
+          "streaming",
+          "text-to-video",
+          "video-audio-generation",
+          "video-diffusion",
+          "video-generation",
+          "wan"
+        ],
+        "created_at": "2026-12-17T04:48:23Z",
+        "pushed_at": "2026-12-31T04:05:24Z",
+        "category": "gen-media",
+        "category_label": "图像 / 视频生成与编辑"
+      },
+      "filtered": false,
+      "total_score": 74.5,
+      "detail_scores": {
+        "popularity": 100,
+        "usability": 69.0,
+        "practicality": 61.0,
+        "freshness": 60
+      },
+      "selected_on": "2027-01-02",
+      "title_zh": "SparkDiffusion：视频与流式音视频生成统一加速框架",
+      "summary_zh": "整合 RoLA、CrossDistill 与 FP8 等技术，为视频及流式视听生成提供统一推理加速，资料称在 Wan 上最高可达 265 倍加速。配套的 SparkStreamer 基于 33B MiniMax-H3 在 RTX 5090 上实现流式视频与立体声音频生成，适用于扩散模型推理优化和 ComfyUI 相关工作流。"
+    },
+    {
+      "name": "Gamma-Robot/Gamma-Zero",
+      "type": "tool",
+      "platform": "GitHub",
+      "url": "https://github.com/Gamma-Robot/Gamma-Zero",
+      "summary": "Official implementation of Gamma-Zero (γ₀, Gamma0), a coarse-to-fine world-action 模型 for humanoid loco-manipulation by Gamma 机器人 and TeleAI. Includes 推理 code and 基准测试 results. (语言: Python) [标签: emb...",
+      "collected_on": "2027-01-01",
+      "popularity": {
+        "views": 68,
+        "likes": 68,
+        "comments": 6
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "medium",
+        "docs_quality": "medium",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "人形机器人",
+          "机器人视觉"
+        ],
+        "maturity": "medium"
+      },
+      "freshness": {
+        "publish_date": "2026-12-29T06:40:35"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "metadata": {
+        "description": "Official implementation of Gamma-Zero (γ₀, Gamma0), a coarse-to-fine world-action model for humanoid loco-manipulation by Gamma Robotics and TeleAI. Includes inference code and benchmark results.",
+        "stars": 68,
+        "forks": 6,
+        "open_issues": 0,
+        "language": "Python",
+        "license": "other",
+        "topics": [
+          "embodied-ai",
+          "gamma-zero",
+          "gamma0",
+          "humanoid-robotics",
+          "loco-manipulation",
+          "robot-learning",
+          "unitree-g1",
+          "whole-body-control",
+          "world-action-model"
+        ],
+        "created_at": "2026-12-29T06:40:35Z",
+        "pushed_at": "2026-12-31T05:20:24Z",
+        "category": "robotics",
+        "category_label": "机器人视觉与操作"
+      },
+      "filtered": false,
+      "total_score": 73.6,
+      "detail_scores": {
+        "popularity": 98.68,
+        "usability": 60.0,
+        "practicality": 52.0,
+        "freshness": 80
+      },
+      "selected_on": "2027-01-02",
+      "title_zh": "Gamma-Zero：人形机器人移动操作的世界—动作模型",
+      "summary_zh": "Gamma-Zero（γ₀ / Gamma0）由 Gamma 机器人与 TeleAI 提出，是面向人形机器人移动操作（loco-manipulation）的由粗到细世界—动作模型。仓库提供官方推理代码与基准测试结果，服务于具身智能、机器人学习、全身控制及 Unitree G1 等平台的研究。"
     }
   ],
   "pending_items": [
@@ -6300,33 +6361,32 @@
       }
     },
     {
-      "name": "AlibabaResearch/SparkDiffusion",
+      "name": "wangyinbo-gif/zh-book-pipeline",
       "type": "tool",
       "platform": "GitHub",
-      "url": "https://github.com/AlibabaResearch/SparkDiffusion",
-      "summary": "Unified acceleration for 视频 and streaming audio-visual 生成. SparkDiffusion: RoLA × CrossDistill × FP8, up to 265× on Wan. SparkStreamer: 33B MiniMax-H3 streaming 视频 + stereo audio on RTX 5090. (语言: ...",
+      "url": "https://github.com/wangyinbo-gif/zh-book-pipeline",
+      "summary": "中文扫描书→结构化可读书稿全流水线：OCR 双通道（横/竖排+页级去倾斜）· 块级结构与章节重建 · 三态质检 · 零依赖本地阅读器/离线包/题库 · 会话认证 · 公版原文抽样数据集(v1.0.9)。CPU-only，CI 端到端可复现。 (语言: Python) [标签: book-pipeline, chinese, digitization, ebook, ocr]",
       "collected_on": "2027-01-01",
       "popularity": {
-        "views": 605,
-        "likes": 605,
-        "comments": 67
+        "views": 401,
+        "likes": 401,
+        "comments": 36
       },
       "usability": {
         "difficulty": "medium",
-        "deployment": "medium",
+        "deployment": "simple",
         "docs_quality": "excellent",
         "requires_coding": true
       },
       "practicality": {
         "scope": "medium",
         "scenarios": [
-          "多模态",
-          "视频理解"
+          "文字识别"
         ],
-        "maturity": "stable"
+        "maturity": "medium"
       },
       "freshness": {
-        "publish_date": "2026-12-17T04:48:23"
+        "publish_date": "2026-11-20T15:26:07"
       },
       "pricing": {
         "has_paid_features": false
@@ -6335,43 +6395,106 @@
         "blocked_in_china": false
       },
       "metadata": {
-        "description": "Unified acceleration for video and streaming audio-visual generation. SparkDiffusion: RoLA × CrossDistill × FP8, up to 265× on Wan. SparkStreamer: 33B MiniMax-H3 streaming video + stereo audio on RTX 5090.",
-        "stars": 605,
-        "forks": 67,
+        "description": "中文扫描书→结构化可读书稿全流水线：OCR 双通道（横/竖排+页级去倾斜）· 块级结构与章节重建 · 三态质检 · 零依赖本地阅读器/离线包/题库 · 会话认证 · 公版原文抽样数据集(v1.0.9)。CPU-only，CI 端到端可复现。",
+        "stars": 401,
+        "forks": 36,
+        "open_issues": 0,
+        "language": "Python",
+        "license": "mit",
+        "topics": [
+          "book-pipeline",
+          "chinese",
+          "digitization",
+          "ebook",
+          "ocr",
+          "pdf",
+          "rapidocr"
+        ],
+        "created_at": "2026-11-20T15:26:07Z",
+        "pushed_at": "2026-12-25T11:25:40Z",
+        "category": "ocr-doc",
+        "category_label": "OCR 与文档解析"
+      },
+      "filtered": false,
+      "total_score": 66.0,
+      "detail_scores": {
+        "popularity": 100,
+        "usability": 78.0,
+        "practicality": 50.0,
+        "freshness": 20
+      }
+    },
+    {
+      "name": "kleinicke/fastforks",
+      "type": "tool",
+      "platform": "GitHub",
+      "url": "https://github.com/kleinicke/fastforks",
+      "summary": "Faster versions of published vision 模型s behind one API. With optional custom kernels for even bigger speedup (语言: Python) [标签: comfyui, computer-vision, cuda, depth-estimation, dinov3]",
+      "collected_on": "2027-01-01",
+      "popularity": {
+        "views": 97,
+        "likes": 97,
+        "comments": 5
+      },
+      "usability": {
+        "difficulty": "hard",
+        "deployment": "simple",
+        "docs_quality": "medium",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "目标检测",
+          "姿态估计",
+          "深度估计"
+        ],
+        "maturity": "medium"
+      },
+      "freshness": {
+        "publish_date": "2026-11-03T17:21:42"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "metadata": {
+        "description": "Faster versions of published vision models behind one API. With optional custom kernels for even bigger speedup",
+        "stars": 97,
+        "forks": 5,
         "open_issues": 0,
         "language": "Python",
         "license": "apache-2.0",
         "topics": [
           "comfyui",
-          "diffusion-models",
-          "efficient-inference",
-          "fp8",
-          "generative-ai",
-          "image-to-video",
-          "inference-optimization",
-          "model-acceleration",
-          "multimodal",
-          "sparse-attention",
-          "step-distillation",
-          "streaming",
-          "text-to-video",
-          "video-audio-generation",
-          "video-diffusion",
-          "video-generation",
-          "wan"
+          "computer-vision",
+          "cuda",
+          "depth-estimation",
+          "dinov3",
+          "inference",
+          "matting",
+          "metal",
+          "mlx",
+          "object-detection",
+          "pose-estimation",
+          "pytorch",
+          "segment-anything",
+          "stereo-matching"
         ],
-        "created_at": "2026-12-17T04:48:23Z",
-        "pushed_at": "2026-12-31T04:05:24Z",
-        "category": "gen-media",
-        "category_label": "图像 / 视频生成与编辑"
+        "created_at": "2026-11-03T17:21:42Z",
+        "pushed_at": "2026-12-31T18:55:38Z",
+        "category": "general",
+        "category_label": "深度学习与视觉通用"
       },
       "filtered": false,
-      "total_score": 74.5,
+      "total_score": 60.75,
       "detail_scores": {
         "popularity": 100,
-        "usability": 69.0,
-        "practicality": 61.0,
-        "freshness": 60
+        "usability": 53.0,
+        "practicality": 54.0,
+        "freshness": 20
       }
     },
     {
@@ -6382,9 +6505,9 @@
       "summary": "27,036 AI image prompts with real previews across 14 categories & 100 subcategories — searchable zero-login static gallery & open data | AI 图像提示词在线画廊 (语言: JavaScript) [标签: ai-art, ai-prompts, aweso...",
       "collected_on": "2027-01-01",
       "popularity": {
-        "views": 679,
-        "likes": 679,
-        "comments": 132
+        "views": 752,
+        "likes": 752,
+        "comments": 149
       },
       "usability": {
         "difficulty": "hard",
@@ -6410,8 +6533,8 @@
       },
       "metadata": {
         "description": "27,036 AI image prompts with real previews across 14 categories & 100 subcategories — searchable zero-login static gallery & open data | AI 图像提示词在线画廊",
-        "stars": 679,
-        "forks": 132,
+        "stars": 752,
+        "forks": 149,
         "open_issues": 0,
         "language": "JavaScript",
         "license": "mit",
@@ -6438,7 +6561,7 @@
           "text-to-image"
         ],
         "created_at": "2026-12-24T03:18:41Z",
-        "pushed_at": "2026-12-31T08:49:07Z",
+        "pushed_at": "2027-01-01T12:56:25Z",
         "category": "gen-media",
         "category_label": "图像 / 视频生成与编辑"
       },
@@ -6452,6 +6575,151 @@
       }
     },
     {
+      "name": "pandaJS404/ViewRS",
+      "type": "tool",
+      "platform": "GitHub",
+      "url": "https://github.com/pandaJS404/ViewRS",
+      "summary": "纯原生极简 GPU 加速跨平台图片查看器 | Fast, minimalist GPU-accelerated image viewer (Rust + GPUI, MIT, ~7 MB installer, 30 MB RAM, 24 RAW/SVG/JXL/AVIF, native OCR, EXIF/AI metadata, crop/convert/print) (语言: Rust)...",
+      "collected_on": "2027-01-02",
+      "popularity": {
+        "views": 970,
+        "likes": 970,
+        "comments": 34
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "medium",
+        "docs_quality": "medium",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "文字识别"
+        ],
+        "maturity": "stable"
+      },
+      "freshness": {
+        "publish_date": "2026-12-20T10:46:49"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "metadata": {
+        "description": "纯原生极简 GPU 加速跨平台图片查看器 | Fast, minimalist GPU-accelerated image viewer (Rust + GPUI, MIT, ~7 MB installer, 30 MB RAM, 24 RAW/SVG/JXL/AVIF, native OCR, EXIF/AI metadata, crop/convert/print)",
+        "stars": 970,
+        "forks": 34,
+        "open_issues": 11,
+        "language": "Rust",
+        "license": "mit",
+        "topics": [
+          "ai-metadata",
+          "batch-convert",
+          "cross-platform",
+          "desktop-app",
+          "exif",
+          "exif-viewer",
+          "gpu-accelerated",
+          "gpui",
+          "image-viewer",
+          "jpeg-xl",
+          "lightweight",
+          "linux",
+          "macos",
+          "minimalist",
+          "open-source",
+          "photo-viewer",
+          "rust",
+          "svg",
+          "windows",
+          "windows-11"
+        ],
+        "created_at": "2026-12-20T10:46:49Z",
+        "pushed_at": "2027-01-01T18:00:25Z",
+        "category": "ocr-doc",
+        "category_label": "OCR 与文档解析"
+      },
+      "filtered": false,
+      "total_score": 71.75,
+      "detail_scores": {
+        "popularity": 100,
+        "usability": 60.0,
+        "practicality": 59.0,
+        "freshness": 60
+      }
+    },
+    {
+      "name": "fursonek/wingmode",
+      "type": "tool",
+      "platform": "GitHub",
+      "url": "https://github.com/fursonek/wingmode",
+      "summary": "Wingmode: the open-source agent that flies your desktop. Voice and vision computer use for Windows. An open alternative to OpenAI Skydive. (语言: Rust) [标签: ai-agent, computer-use, desktop-automation...",
+      "collected_on": "2027-01-02",
+      "popularity": {
+        "views": 99,
+        "likes": 99,
+        "comments": 17
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "medium",
+        "docs_quality": "excellent",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "机器视觉应用"
+        ],
+        "maturity": "medium"
+      },
+      "freshness": {
+        "publish_date": "2026-12-19T23:44:56"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "metadata": {
+        "description": "Wingmode: the open-source agent that flies your desktop. Voice and vision computer use for Windows. An open alternative to OpenAI Skydive.",
+        "stars": 99,
+        "forks": 17,
+        "open_issues": 13,
+        "language": "Rust",
+        "license": "apache-2.0",
+        "topics": [
+          "ai-agent",
+          "computer-use",
+          "desktop-automation",
+          "llm",
+          "local-first",
+          "mcp",
+          "open-source",
+          "rust",
+          "skydive-alternative",
+          "voice-assistant",
+          "windows"
+        ],
+        "created_at": "2026-12-19T23:44:56Z",
+        "pushed_at": "2026-12-25T22:46:44Z",
+        "category": "general",
+        "category_label": "深度学习与视觉通用"
+      },
+      "filtered": false,
+      "total_score": 71.75,
+      "detail_scores": {
+        "popularity": 100,
+        "usability": 69.0,
+        "practicality": 50.0,
+        "freshness": 60
+      }
+    },
+    {
       "name": "Wang-pengfei/WorldMirror-3",
       "type": "tool",
       "platform": "GitHub",
@@ -6459,9 +6727,9 @@
       "summary": "Official implementation of WorldMirror 3 and Delta3R for scalable, accurate 三维重建 from unordered images and streaming 视频. (语言: Python)",
       "collected_on": "2026-12-30",
       "popularity": {
-        "views": 200,
-        "likes": 200,
-        "comments": 5
+        "views": 211,
+        "likes": 211,
+        "comments": 6
       },
       "usability": {
         "difficulty": "medium",
@@ -6488,8 +6756,8 @@
       },
       "metadata": {
         "description": "Official implementation of WorldMirror 3 and Delta3R for scalable, accurate 3D reconstruction from unordered images and streaming video.",
-        "stars": 200,
-        "forks": 5,
+        "stars": 211,
+        "forks": 6,
         "open_issues": 1,
         "language": "Python",
         "license": "apache-2.0",
@@ -6516,9 +6784,9 @@
       "summary": "⚡ Sub-second CUDA-accelerated SfM meets InstantGS. Reconstruct 三维 scenes from unposed images in seconds, with offline reconstruction and 实时 incremental mapping from your smartphone. (语言: Python)",
       "collected_on": "2027-01-01",
       "popularity": {
-        "views": 117,
-        "likes": 117,
-        "comments": 3
+        "views": 122,
+        "likes": 122,
+        "comments": 5
       },
       "usability": {
         "difficulty": "hard",
@@ -6545,9 +6813,9 @@
       },
       "metadata": {
         "description": "⚡ Sub-second CUDA-accelerated SfM meets InstantGS. Reconstruct 3D scenes from unposed images in seconds, with offline reconstruction and real-time incremental mapping from your smartphone.",
-        "stars": 117,
-        "forks": 3,
-        "open_issues": 0,
+        "stars": 122,
+        "forks": 5,
+        "open_issues": 1,
         "language": "Python",
         "license": "apache-2.0",
         "topics": [],
@@ -6629,9 +6897,9 @@
       "summary": "DMap: Efficient Dense Matching and Bundle Adjustment for Accurate 三维重建 (ICLR 2027) (语言: Python)",
       "collected_on": "2026-12-30",
       "popularity": {
-        "views": 225,
-        "likes": 225,
-        "comments": 14
+        "views": 228,
+        "likes": 228,
+        "comments": 15
       },
       "usability": {
         "difficulty": "medium",
@@ -6657,8 +6925,8 @@
       },
       "metadata": {
         "description": "DMap: Efficient Dense Matching and Bundle Adjustment for Accurate 3D Reconstruction (ICLR 2027)",
-        "stars": 225,
-        "forks": 14,
+        "stars": 228,
+        "forks": 15,
         "open_issues": 2,
         "language": "Python",
         "license": "apache-2.0",
@@ -6685,8 +6953,8 @@
       "summary": "WorldAA's unified 评估 工具包 for world 模型s, spanning visual understanding, 视频 生成, interactive world response, and robotic control. (语言: Python) [标签: ai, benchmark, embodied-ai, evaluation, evaluation-f...",
       "collected_on": "2027-01-01",
       "popularity": {
-        "views": 1086,
-        "likes": 1086,
+        "views": 1150,
+        "likes": 1150,
         "comments": 22
       },
       "usability": {
@@ -6715,7 +6983,7 @@
       },
       "metadata": {
         "description": "WorldAA's unified evaluation toolkit for world models, spanning visual understanding, video generation, interactive world response, and robotic control.",
-        "stars": 1086,
+        "stars": 1150,
         "forks": 22,
         "open_issues": 3,
         "language": "Python",
@@ -6743,73 +7011,6 @@
         "usability": 44.0,
         "practicality": 63.0,
         "freshness": 60
-      }
-    },
-    {
-      "name": "Gamma-Robot/Gamma-Zero",
-      "type": "tool",
-      "platform": "GitHub",
-      "url": "https://github.com/Gamma-Robot/Gamma-Zero",
-      "summary": "Official implementation of Gamma-Zero (γ₀, Gamma0), a coarse-to-fine world-action 模型 for humanoid loco-manipulation by Gamma 机器人 and TeleAI. Includes 推理 code and 基准测试 results. (语言: Python) [标签: emb...",
-      "collected_on": "2027-01-01",
-      "popularity": {
-        "views": 49,
-        "likes": 49,
-        "comments": 6
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "medium",
-        "docs_quality": "medium",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "人形机器人",
-          "机器人视觉"
-        ],
-        "maturity": "medium"
-      },
-      "freshness": {
-        "publish_date": "2026-12-29T06:40:35"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "metadata": {
-        "description": "Official implementation of Gamma-Zero (γ₀, Gamma0), a coarse-to-fine world-action model for humanoid loco-manipulation by Gamma Robotics and TeleAI. Includes inference code and benchmark results.",
-        "stars": 49,
-        "forks": 6,
-        "open_issues": 0,
-        "language": "Python",
-        "license": "other",
-        "topics": [
-          "embodied-ai",
-          "gamma-zero",
-          "gamma0",
-          "humanoid-robotics",
-          "loco-manipulation",
-          "robot-learning",
-          "unitree-g1",
-          "whole-body-control",
-          "world-action-model"
-        ],
-        "created_at": "2026-12-29T06:40:35Z",
-        "pushed_at": "2026-12-31T05:20:24Z",
-        "category": "robotics",
-        "category_label": "机器人视觉与操作"
-      },
-      "filtered": false,
-      "total_score": 67.85,
-      "detail_scores": {
-        "popularity": 79.49000000000001,
-        "usability": 60.0,
-        "practicality": 52.0,
-        "freshness": 80
       }
     },
     {
@@ -6888,9 +7089,9 @@
       "summary": "ncnn implementation of MiniMax-H3 for 视频 and stereo audio 生成 from text, keyframes or 多模态 references (语言: C++) [标签: amd, apple, h3, intel, linux]",
       "collected_on": "2026-12-30",
       "popularity": {
-        "views": 3203,
-        "likes": 3203,
-        "comments": 352
+        "views": 3273,
+        "likes": 3273,
+        "comments": 361
       },
       "usability": {
         "difficulty": "medium",
@@ -6917,8 +7118,8 @@
       },
       "metadata": {
         "description": "ncnn implementation of MiniMax-H3 for video and stereo audio generation from text, keyframes or multimodal references",
-        "stars": 3203,
-        "forks": 352,
+        "stars": 3273,
+        "forks": 361,
         "open_issues": 45,
         "language": "C++",
         "license": "apache-2.0",
@@ -6957,8 +7158,8 @@
       "summary": "MSnip is a ~3 MB native Mac screenshot and translation tool built in Swift, an alternative to CleanShot X and Shottr. Supports 标注s, pinning, auto-scrolling capture, recording, offline OCR, screensh...",
       "collected_on": "2027-01-01",
       "popularity": {
-        "views": 781,
-        "likes": 781,
+        "views": 782,
+        "likes": 782,
         "comments": 73
       },
       "usability": {
@@ -6986,9 +7187,9 @@
       },
       "metadata": {
         "description": "MSnip is a ~3 MB native Mac screenshot and translation tool built in Swift, an alternative to CleanShot X and Shottr. Supports annotations, pinning, auto-scrolling capture, recording, offline OCR, screenshot and selected-text translation, and in-place translation. | 麦截是一款约 3 MB 的 Swift 原生 Mac 截图与翻译工具，支持标注、贴图、自动滚动长截图、录屏、离线 OCR、截图翻译、划词翻译及译文原位替换。",
-        "stars": 781,
+        "stars": 782,
         "forks": 73,
-        "open_issues": 18,
+        "open_issues": 15,
         "language": "Swift",
         "license": "other",
         "topics": [
@@ -7008,7 +7209,7 @@
           "translation"
         ],
         "created_at": "2026-11-12T06:40:07Z",
-        "pushed_at": "2026-12-31T10:10:35Z",
+        "pushed_at": "2027-01-01T14:52:32Z",
         "category": "ocr-doc",
         "category_label": "OCR 与文档解析"
       },
@@ -7029,9 +7230,9 @@
       "summary": "Remake viral 视频s and image posts with AI agents. Turn links from 10+ 平台s, including TikTok, Instagram, and YouTube, into editable projects. 200+ templates and support for 20+ agents including Codex...",
       "collected_on": "2026-12-30",
       "popularity": {
-        "views": 14047,
-        "likes": 14047,
-        "comments": 941
+        "views": 14341,
+        "likes": 14341,
+        "comments": 969
       },
       "usability": {
         "difficulty": "medium",
@@ -7057,8 +7258,8 @@
       },
       "metadata": {
         "description": "Remake viral videos and image posts with AI agents. Turn links from 10+ platforms, including TikTok, Instagram, and YouTube, into editable projects. 200+ templates and support for 20+ agents including Codex and Claude Code. Free to run locally.",
-        "stars": 14047,
-        "forks": 941,
+        "stars": 14341,
+        "forks": 969,
         "open_issues": 4,
         "language": "TypeScript",
         "license": "other",
@@ -7106,8 +7307,8 @@
       "summary": "👆 Point at a step on paper, ask out loud, get a hint for that step. A nonintrusive multi-modal AI tutor · 会看纸面的无感多模态AI 学习伙伴 (语言: Rust) [标签: ai-tutor, computer-vision, deepseek, edtech, education]",
       "collected_on": "2026-12-30",
       "popularity": {
-        "views": 214,
-        "likes": 214,
+        "views": 221,
+        "likes": 221,
         "comments": 12
       },
       "usability": {
@@ -7135,7 +7336,7 @@
       },
       "metadata": {
         "description": "👆 Point at a step on paper, ask out loud, get a hint for that step. A nonintrusive multi-modal AI tutor · 会看纸面的无感多模态AI 学习伙伴",
-        "stars": 214,
+        "stars": 221,
         "forks": 12,
         "open_issues": 0,
         "language": "Rust",
@@ -7174,141 +7375,6 @@
       }
     },
     {
-      "name": "wangyinbo-gif/zh-book-pipeline",
-      "type": "tool",
-      "platform": "GitHub",
-      "url": "https://github.com/wangyinbo-gif/zh-book-pipeline",
-      "summary": "中文扫描书→结构化可读书稿全流水线：OCR 双通道（横/竖排+页级去倾斜）· 块级结构与章节重建 · 三态质检 · 零依赖本地阅读器/离线包/题库 · 会话认证 · 公版原文抽样数据集(v1.0.9)。CPU-only，CI 端到端可复现。 (语言: Python) [标签: book-pipeline, chinese, digitization, ebook, ocr]",
-      "collected_on": "2027-01-01",
-      "popularity": {
-        "views": 401,
-        "likes": 401,
-        "comments": 36
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "simple",
-        "docs_quality": "excellent",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "文字识别"
-        ],
-        "maturity": "medium"
-      },
-      "freshness": {
-        "publish_date": "2026-11-20T15:26:07"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "metadata": {
-        "description": "中文扫描书→结构化可读书稿全流水线：OCR 双通道（横/竖排+页级去倾斜）· 块级结构与章节重建 · 三态质检 · 零依赖本地阅读器/离线包/题库 · 会话认证 · 公版原文抽样数据集(v1.0.9)。CPU-only，CI 端到端可复现。",
-        "stars": 401,
-        "forks": 36,
-        "open_issues": 0,
-        "language": "Python",
-        "license": "mit",
-        "topics": [
-          "book-pipeline",
-          "chinese",
-          "digitization",
-          "ebook",
-          "ocr",
-          "pdf",
-          "rapidocr"
-        ],
-        "created_at": "2026-11-20T15:26:07Z",
-        "pushed_at": "2026-12-25T11:25:40Z",
-        "category": "ocr-doc",
-        "category_label": "OCR 与文档解析"
-      },
-      "filtered": false,
-      "total_score": 66.0,
-      "detail_scores": {
-        "popularity": 100,
-        "usability": 78.0,
-        "practicality": 50.0,
-        "freshness": 20
-      }
-    },
-    {
-      "name": "tensorforger/ComfyUI-Steppe",
-      "type": "tool",
-      "platform": "GitHub",
-      "url": "https://github.com/tensorforger/ComfyUI-Steppe",
-      "summary": "Generative latent upscaler for ComfyUI: 2×/4× image and 视频 upscaling and 2× frame rate in Wan 2.1 / Qwen-Image latent space. One step, decoded directly by the VAE, no second sampling pass. (语言: Pyt...",
-      "collected_on": "2026-12-30",
-      "popularity": {
-        "views": 303,
-        "likes": 303,
-        "comments": 21
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "medium",
-        "docs_quality": "excellent",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "超分辨率",
-          "视频理解"
-        ],
-        "maturity": "medium"
-      },
-      "freshness": {
-        "publish_date": "2026-11-21T01:26:14"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "metadata": {
-        "description": "Generative latent upscaler for ComfyUI: 2×/4× image and video upscaling and 2× frame rate in Wan 2.1 / Qwen-Image latent space. One step, decoded directly by the VAE, no second sampling pass.",
-        "stars": 303,
-        "forks": 21,
-        "open_issues": 0,
-        "language": "Python",
-        "license": "mit",
-        "topics": [
-          "comfyui",
-          "comfyui-custom-nodes",
-          "comfyui-nodes",
-          "frame-interpolation",
-          "image-upscaling",
-          "krea",
-          "latent-upscaler",
-          "super-resolution",
-          "upscaler",
-          "video-super-resolution",
-          "video-upscaling",
-          "wan",
-          "wan2-1"
-        ],
-        "created_at": "2026-11-21T01:26:14Z",
-        "pushed_at": "2026-12-26T13:01:55Z",
-        "category": "super-resolution",
-        "category_label": "超分辨率"
-      },
-      "filtered": false,
-      "total_score": 64.25,
-      "detail_scores": {
-        "popularity": 100,
-        "usability": 69.0,
-        "practicality": 52.0,
-        "freshness": 20
-      }
-    },
-    {
       "name": "sqwishai/ippon",
       "type": "tool",
       "platform": "GitHub",
@@ -7316,8 +7382,8 @@
       "summary": "Run decision 模型s on your Mac, down to 15 ms for 100 tokens of text, 39 ms for 10 s of audio, 249 ms for a 1 MP image and under 1 s for a 4 s 720p 视频, on an M5 Pro. No PyTorch or cloud API. (语言: Pyt...",
       "collected_on": "2026-12-30",
       "popularity": {
-        "views": 165,
-        "likes": 165,
+        "views": 166,
+        "likes": 166,
         "comments": 11
       },
       "usability": {
@@ -7345,9 +7411,9 @@
       },
       "metadata": {
         "description": "Run decision models on your Mac, down to 15 ms for 100 tokens of text, 39 ms for 10 s of audio, 249 ms for a 1 MP image and under 1 s for a 4 s 720p video, on an M5 Pro. No PyTorch or cloud API.",
-        "stars": 165,
+        "stars": 166,
         "forks": 11,
-        "open_issues": 1,
+        "open_issues": 0,
         "language": "Python",
         "license": "apache-2.0",
         "topics": [
@@ -7372,7 +7438,7 @@
           "systemone"
         ],
         "created_at": "2026-11-24T22:18:56Z",
-        "pushed_at": "2026-12-31T19:23:02Z",
+        "pushed_at": "2027-01-01T21:13:18Z",
         "category": "vlm",
         "category_label": "视觉大模型（VLM）"
       },
@@ -7386,16 +7452,72 @@
       }
     },
     {
-      "name": "ben-dlwlrma/DRA-Pillars",
+      "name": "inclusionAI/CodeWorldModel",
       "type": "tool",
       "platform": "GitHub",
-      "url": "https://github.com/ben-dlwlrma/DRA-Pillars",
-      "summary": "Code and KITTI results for DRA-Pillars, a study of pillar-based LiDAR 三维 检测 (JEI 2026). (语言: Python) [标签: 3d-object-detection, autonomous-driving, kitti, lidar, paddlepaddle]",
-      "collected_on": "2026-12-30",
+      "url": "https://github.com/inclusionAI/CodeWorldModel",
+      "summary": "Towards Infinite Controllable 视频 生成 (语言: Python)",
+      "collected_on": "2027-01-02",
       "popularity": {
-        "views": 67,
-        "likes": 67,
-        "comments": 0
+        "views": 559,
+        "likes": 559,
+        "comments": 10
+      },
+      "usability": {
+        "difficulty": "medium",
+        "deployment": "medium",
+        "docs_quality": "medium",
+        "requires_coding": true
+      },
+      "practicality": {
+        "scope": "medium",
+        "scenarios": [
+          "视频理解"
+        ],
+        "maturity": "stable"
+      },
+      "freshness": {
+        "publish_date": "2026-11-11T06:19:08"
+      },
+      "pricing": {
+        "has_paid_features": false
+      },
+      "accessibility": {
+        "blocked_in_china": false
+      },
+      "metadata": {
+        "description": "Towards Infinite Controllable Video Generation",
+        "stars": 559,
+        "forks": 10,
+        "open_issues": 8,
+        "language": "Python",
+        "license": "apache-2.0",
+        "topics": [],
+        "created_at": "2026-11-11T06:19:08Z",
+        "pushed_at": "2026-12-31T20:12:26Z",
+        "category": "gen-media",
+        "category_label": "图像 / 视频生成与编辑"
+      },
+      "filtered": false,
+      "total_score": 63.75,
+      "detail_scores": {
+        "popularity": 100,
+        "usability": 60.0,
+        "practicality": 59.0,
+        "freshness": 20
+      }
+    },
+    {
+      "name": "TarunTomar122/open-pi",
+      "type": "tool",
+      "platform": "GitHub",
+      "url": "https://github.com/TarunTomar122/open-pi",
+      "summary": "open-π: an unofficial, small, open rebuild of the π1 robot recipe. One idea per stage, with a plain-words note for each. (语言: Python) [标签: flow-matching, imitation-learning, robot-learning, robotic...",
+      "collected_on": "2027-01-01",
+      "popularity": {
+        "views": 53,
+        "likes": 53,
+        "comments": 3
       },
       "usability": {
         "difficulty": "medium",
@@ -7406,14 +7528,13 @@
       "practicality": {
         "scope": "medium",
         "scenarios": [
-          "自动驾驶",
-          "激光雷达感知",
-          "目标检测"
+          "视觉-语言-动作",
+          "机器人视觉"
         ],
         "maturity": "medium"
       },
       "freshness": {
-        "publish_date": "2026-12-21T00:36:23"
+        "publish_date": "2026-12-20T06:37:18"
       },
       "pricing": {
         "has_paid_features": false
@@ -7422,33 +7543,30 @@
         "blocked_in_china": false
       },
       "metadata": {
-        "description": "Code and KITTI results for DRA-Pillars, a study of pillar-based LiDAR 3D detection (JEI 2026).",
-        "stars": 67,
-        "forks": 0,
-        "open_issues": 0,
+        "description": "open-π: an unofficial, small, open rebuild of the π1 robot recipe. One idea per stage, with a plain-words note for each.",
+        "stars": 53,
+        "forks": 3,
+        "open_issues": 5,
         "language": "Python",
         "license": "apache-2.0",
         "topics": [
-          "3d-object-detection",
-          "autonomous-driving",
-          "kitti",
-          "lidar",
-          "paddlepaddle",
-          "point-cloud",
-          "pointpillars",
-          "reproducible-research"
+          "flow-matching",
+          "imitation-learning",
+          "robot-learning",
+          "robotics",
+          "vla"
         ],
-        "created_at": "2026-12-21T00:36:23Z",
-        "pushed_at": "2026-12-28T11:35:54Z",
-        "category": "object-detection",
-        "category_label": "目标检测"
+        "created_at": "2026-12-20T06:37:18Z",
+        "pushed_at": "2027-01-01T23:12:14Z",
+        "category": "vla",
+        "category_label": "视觉-语言-动作与机器人"
       },
       "filtered": false,
-      "total_score": 63.05,
+      "total_score": 62.81,
       "detail_scores": {
-        "popularity": 67.67,
+        "popularity": 68.53,
         "usability": 69.0,
-        "practicality": 54.0,
+        "practicality": 52.0,
         "freshness": 60
       }
     },
@@ -7586,69 +7704,6 @@
       }
     },
     {
-      "name": "TarunTomar122/open-pi",
-      "type": "tool",
-      "platform": "GitHub",
-      "url": "https://github.com/TarunTomar122/open-pi",
-      "summary": "open-π: an unofficial, small, open rebuild of the π1 robot recipe. One idea per stage, with a plain-words note for each. (语言: Python) [标签: flow-matching, imitation-learning, robot-learning, robotic...",
-      "collected_on": "2027-01-01",
-      "popularity": {
-        "views": 49,
-        "likes": 49,
-        "comments": 3
-      },
-      "usability": {
-        "difficulty": "medium",
-        "deployment": "medium",
-        "docs_quality": "excellent",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "视觉-语言-动作",
-          "机器人视觉"
-        ],
-        "maturity": "medium"
-      },
-      "freshness": {
-        "publish_date": "2026-12-20T06:37:18"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "metadata": {
-        "description": "open-π: an unofficial, small, open rebuild of the π1 robot recipe. One idea per stage, with a plain-words note for each.",
-        "stars": 49,
-        "forks": 3,
-        "open_issues": 5,
-        "language": "Python",
-        "license": "apache-2.0",
-        "topics": [
-          "flow-matching",
-          "imitation-learning",
-          "robot-learning",
-          "robotics",
-          "vla"
-        ],
-        "created_at": "2026-12-20T06:37:18Z",
-        "pushed_at": "2026-12-31T23:12:54Z",
-        "category": "vla",
-        "category_label": "视觉-语言-动作与机器人"
-      },
-      "filtered": false,
-      "total_score": 61.6,
-      "detail_scores": {
-        "popularity": 64.49000000000001,
-        "usability": 69.0,
-        "practicality": 52.0,
-        "freshness": 60
-      }
-    },
-    {
       "name": "molinx-ai/Neso",
       "type": "tool",
       "platform": "GitHub",
@@ -7711,79 +7766,6 @@
       }
     },
     {
-      "name": "kleinicke/fastforks",
-      "type": "tool",
-      "platform": "GitHub",
-      "url": "https://github.com/kleinicke/fastforks",
-      "summary": "Faster versions of published vision 模型s behind one API. With optional custom kernels for even bigger speedup (语言: Python) [标签: comfyui, computer-vision, cuda, depth-estimation, dinov3]",
-      "collected_on": "2027-01-01",
-      "popularity": {
-        "views": 97,
-        "likes": 97,
-        "comments": 5
-      },
-      "usability": {
-        "difficulty": "hard",
-        "deployment": "simple",
-        "docs_quality": "medium",
-        "requires_coding": true
-      },
-      "practicality": {
-        "scope": "medium",
-        "scenarios": [
-          "目标检测",
-          "姿态估计",
-          "深度估计"
-        ],
-        "maturity": "medium"
-      },
-      "freshness": {
-        "publish_date": "2026-11-03T17:21:42"
-      },
-      "pricing": {
-        "has_paid_features": false
-      },
-      "accessibility": {
-        "blocked_in_china": false
-      },
-      "metadata": {
-        "description": "Faster versions of published vision models behind one API. With optional custom kernels for even bigger speedup",
-        "stars": 97,
-        "forks": 5,
-        "open_issues": 0,
-        "language": "Python",
-        "license": "apache-2.0",
-        "topics": [
-          "comfyui",
-          "computer-vision",
-          "cuda",
-          "depth-estimation",
-          "dinov3",
-          "inference",
-          "matting",
-          "metal",
-          "mlx",
-          "object-detection",
-          "pose-estimation",
-          "pytorch",
-          "segment-anything",
-          "stereo-matching"
-        ],
-        "created_at": "2026-11-03T17:21:42Z",
-        "pushed_at": "2026-12-31T18:55:38Z",
-        "category": "general",
-        "category_label": "深度学习与视觉通用"
-      },
-      "filtered": false,
-      "total_score": 60.75,
-      "detail_scores": {
-        "popularity": 100,
-        "usability": 53.0,
-        "practicality": 54.0,
-        "freshness": 20
-      }
-    },
-    {
       "name": "mohamedddinhooo-art/mem-ai-labs",
       "type": "tool",
       "platform": "GitHub",
@@ -7835,7 +7817,7 @@
           "windows-app"
         ],
         "created_at": "2026-11-30T18:51:23Z",
-        "pushed_at": "2026-12-31T23:22:53Z",
+        "pushed_at": "2027-01-01T22:03:29Z",
         "category": "super-resolution",
         "category_label": "超分辨率"
       },
@@ -7987,8 +7969,8 @@
       "summary": "[ICLR 2027] Angle-Scheduled Muon (ASM) — An explicit relative step-size schedule for Muon that improves language and vision 模型 训练. (语言: Python) [标签: cuda-graphs, deep-learning, llm-training, muon, ...",
       "collected_on": "2027-01-01",
       "popularity": {
-        "views": 66,
-        "likes": 66,
+        "views": 67,
+        "likes": 67,
         "comments": 0
       },
       "usability": {
@@ -8015,7 +7997,7 @@
       },
       "metadata": {
         "description": "[ICLR 2027] Angle-Scheduled Muon (ASM) — An explicit relative step-size schedule for Muon that improves language and vision model training.",
-        "stars": 66,
+        "stars": 67,
         "forks": 0,
         "open_issues": 1,
         "language": "Python",
@@ -8035,9 +8017,9 @@
         "category_label": "视觉大模型（VLM）"
       },
       "filtered": false,
-      "total_score": 55.5,
+      "total_score": 55.8,
       "detail_scores": {
-        "popularity": 66.66,
+        "popularity": 67.67,
         "usability": 44.0,
         "practicality": 50.0,
         "freshness": 60
